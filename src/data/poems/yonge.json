@@ -135,15 +135,5 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-24",
-  "images": {
-    "cover": {
-      "src": "/assets/img/poems/yonge-story.jpg",
-      "width": 2560,
-      "height": 1440,
-      "alt": "《咏鹅》四格分镜：村里有个池塘、客人来考孩子、白鹅仰头唱歌、红掌拨着水波",
-      "credit": "AI 辅助生成 · up999.cn",
-      "aiGenerated": true
-    }
-  },
   "no": 2
 }

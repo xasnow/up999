@@ -138,15 +138,5 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "images": {
-    "cover": {
-      "src": "/assets/img/poems/zhouyeshujian-cover.jpg",
-      "width": 2240,
-      "height": 1680,
-      "alt": "《舟夜书所见》场景插画",
-      "credit": "AI 辅助生成 · up999.cn",
-      "aiGenerated": true
-    }
-  },
   "no": 167
 }

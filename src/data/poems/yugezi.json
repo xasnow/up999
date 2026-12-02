@@ -179,15 +179,5 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-24",
-  "images": {
-    "cover": {
-      "src": "/assets/img/poems/yugezi-cover.jpg",
-      "width": 2240,
-      "height": 1680,
-      "alt": "《渔歌子》场景插画",
-      "credit": "AI 辅助生成 · up999.cn",
-      "aiGenerated": true
-    }
-  },
   "no": 65
 }

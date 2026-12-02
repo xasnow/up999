@@ -1,0 +1,211 @@
+# -*- coding: utf-8 -*-
+"""长篇诗词朗读生成：分段调用豆包 TTS 3.0 -> ffmpeg 拼停顿 -> 统一 24kHz/64kbps 单声道 mp3。
+
+用法：
+  python scripts/gen-audio-long.py --ids changhenge --speaker multi_male_youyoujunzi_v3_uranus_bigtts \
+      --out D:\\tmp\\audio-test --chunk-lines 12 --gap-ms 500
+"""
+import argparse, asyncio, base64, json, re, subprocess, sys, tempfile, uuid
+from pathlib import Path
+
+import aiohttp
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from pron_fix import fix_line  # noqa: E402
+
+ROOT = Path(__file__).resolve().parent.parent
+POEMS_DIR = ROOT / "src" / "data" / "poems"
+AUTHORS_DIR = ROOT / "src" / "data" / "authors"
+CONFIG_FILE = ROOT / "scripts" / "volc-config.local.json"
+MODEL = "doubao-seed-tts-3.0"
+
+# 站内定稿口径（2026-12-01）：两条音轨
+#   女声 = 英语教学女声 3.0 + 正常语速 1.0
+#   男声 = 一直偏男 3.0 + 0.85（与女声对齐到同一节奏线 2.45 字/秒）
+VOICE_PROFILES = {
+    "female": ("multi_female_yingyujiaoxue_v3_uranus_bigtts", 1.0),
+    "male": ("multi_male_yizhipiannan_v3_uranus_bigtts", 0.85),
+}
+DEFAULT_PROFILE = "female"
+
+
+def load_config():
+    return json.loads(CONFIG_FILE.read_text(encoding="utf-8"))
+
+
+def load_poem(slug: str):
+    poem = json.loads((POEMS_DIR / f"{slug}.json").read_text(encoding="utf-8"))
+    author = json.loads((AUTHORS_DIR / f"{poem['authorId']}.json").read_text(encoding="utf-8"))
+    return poem, author["name"]
+
+
+def build_text(poem, author_name, fix_pronunciation=True) -> str:
+    body = [ln["text"].strip() for ln in poem.get("lines", []) if ln["text"].strip()]
+    raw = "\n".join(body)
+    return f"{poem['title']}。\n{author_name}。\n{raw}"
+
+
+async def synth(session, api_key, speaker, speed, text, out_file: Path):
+    url = f"https://voice.cn-beijing.volces.com/api/v3/text-to-speech/{speaker}/streaming"
+    payload = {"text": text, "model_id": MODEL, "enable_subtitle": False,
+               "voice_settings": {"speed": speed}}
+    headers = {"X-Api-Key": api_key, "X-Api-Request-Id": str(uuid.uuid4()),
+               "Content-Type": "application/json", "Accept": "text/event-stream"}
+    chunks = []
+    async with session.post(url, headers=headers, json=payload) as resp:
+        if resp.status != 200:
+            raise RuntimeError(f"HTTP {resp.status}: {(await resp.text())[:200]}")
+        async for raw in resp.content:
+            line = raw.decode("utf-8").strip()
+            if not line or line.startswith("event:"):
+                continue
+            obj_text = line[5:].strip() if line.startswith("data:") else line
+            try:
+                obj = json.loads(obj_text)
+            except json.JSONDecodeError:
+                continue
+            if obj.get("event") == "audio" and obj.get("audio"):
+                chunks.append(base64.b64decode(obj["audio"]))
+            elif obj.get("event") == "error" or obj.get("code") not in (0, None, 20000000):
+                raise RuntimeError(f"接口错误：{json.dumps(obj, ensure_ascii=False)[:200]}")
+    if not chunks:
+        raise RuntimeError("未收到音频数据")
+    out_file.write_bytes(b"".join(chunks))
+    return len(chunks)
+
+
+def ffmpeg_bin():
+    import imageio_ffmpeg
+    return imageio_ffmpeg.get_ffmpeg_exe()
+
+
+def normalize_part(src: Path, dst: Path, sample_rate=24000):
+    """单段响度归一：loudnorm I=-16 LUFS / TP=-1.5dB，压平段间音量差。"""
+    ff = ffmpeg_bin()
+    subprocess.run([ff, "-y", "-loglevel", "error", "-i", str(src),
+                    "-af", "loudnorm=I=-16:TP=-1.5:LRA=11",
+                    "-ar", str(sample_rate), "-ac", "1",
+                    "-c:a", "libmp3lame", "-b:a", "64k", str(dst)], check=True)
+
+
+def concat_with_gap(parts, out_file: Path, gaps, sample_rate=24000, normalize=True):
+    """在每段之间插入静音（gaps[i] 为第 i 段之后的静音毫秒数），统一重采样后 concat。"""
+    ff = ffmpeg_bin()
+    tmp_dir = Path(tempfile.mkdtemp())
+
+    def make_silence(ms: int) -> Path:
+        p = tmp_dir / f"gap_{ms}.mp3"
+        if not p.exists():
+            subprocess.run([ff, "-y", "-loglevel", "error", "-f", "lavfi",
+                            "-i", f"anullsrc=r={sample_rate}:cl=mono", "-t", f"{ms/1000:.3f}",
+                            "-c:a", "libmp3lame", "-b:a", "64k", str(p)], check=True)
+        return p
+
+    listing = tmp_dir / "list.txt"
+    norm_dir = tmp_dir / "norm"
+    norm_dir.mkdir(exist_ok=True)
+    sources = []
+    for i, p in enumerate(parts):
+        if normalize:
+            np_ = norm_dir / f"n{i:02d}.mp3"
+            normalize_part(p, np_, sample_rate)
+            sources.append(np_)
+        else:
+            sources.append(p)
+    lines = []
+    for i, p in enumerate(sources):
+        lines.append(f"file '{p.resolve().as_posix()}'")
+        if gaps[i] > 0 and i != len(sources) - 1:
+            lines.append(f"file '{make_silence(gaps[i]).resolve().as_posix()}'")
+    listing.write_text("\n".join(lines), encoding="utf-8")
+    subprocess.run([ff, "-y", "-loglevel", "error", "-f", "concat", "-safe", "0",
+                    "-i", str(listing), "-ar", str(sample_rate), "-ac", "1",
+                    "-c:a", "libmp3lame", "-b:a", "64k", str(Path(out_file).resolve())], check=True)
+
+
+async def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--ids", required=True, help="slug，多个用逗号分隔")
+    ap.add_argument("--voice", default=DEFAULT_PROFILE, choices=list(VOICE_PROFILES),
+                    help="音色口径：female=女声1.0 / male=男声0.85")
+    ap.add_argument("--speaker", default=None, help="覆盖音色 ID（调试用）")
+    ap.add_argument("--speed", type=float, default=None, help="覆盖语速（调试用）")
+    ap.add_argument("--chunk-lines", type=int, default=12)
+    ap.add_argument("--gap-ms", type=int, default=500, help="正文段之间的静音")
+    ap.add_argument("--head-speed", type=float, default=0.75, help="标题/作者语速（比正文慢，避免抢读）")
+    ap.add_argument("--title-gap-ms", type=int, default=400, help="标题与作者之间静音")
+    ap.add_argument("--head-gap-ms", type=int, default=1200, help="作者与正文之间静音")
+    ap.add_argument("--out", required=True)
+    ap.add_argument("--no-fix", action="store_true", help="不做多音字校正（对比用）")
+    ap.add_argument("--force", action="store_true", help="强制重生成分段（缺省复用已存在的分段）")
+    args = ap.parse_args()
+    speaker, speed = VOICE_PROFILES[args.voice]
+    if args.speaker:
+        speaker = args.speaker
+    if args.speed:
+        speed = args.speed
+
+    api_key = load_config()["apiKey"]
+    ok, fail = [], []
+    async with aiohttp.ClientSession(timeout=aiohttp.ClientTimeout(total=240)) as s:
+        for slug in [x.strip() for x in args.ids.split(",") if x.strip()]:
+            try:
+                out = await gen_one(s, api_key, slug, Path(args.out), speaker, speed, args)
+                ok.append(slug)
+                print(f"完成 -> {out}（{out.stat().st_size//1024} KB）")
+            except Exception as e:
+                fail.append((slug, str(e)))
+                print(f"✗ {slug} 失败：{e}")
+    if fail:
+        print("失败清单：" + ", ".join(f"{a}({b})" for a, b in fail))
+        sys.exit(1)
+
+
+async def gen_one(session, api_key, slug, out_dir: Path, speaker, speed, args) -> Path:
+    poem, author_name = load_poem(slug)
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    # 标题、作者各自单独成段（短文本合在一起读容易被赶快），正文再按 chunk_lines 分组
+    chunks = [
+        {"text": f"{poem['title']}。", "speed": args.head_speed, "gap": args.title_gap_ms},
+        {"text": f"{author_name}。", "speed": args.head_speed, "gap": args.head_gap_ms},
+    ]
+
+    body_lines = []
+    fix_log = []
+    for ln in poem["lines"]:
+        txt = ln["text"].strip()
+        if not txt:
+            continue
+        if args.no_fix:
+            body_lines.append(txt)
+            continue
+        fixed, log = fix_line(txt, ln.get("pinyin") or [])
+        body_lines.append(fixed)
+        fix_log.extend(f"L{len(body_lines)} {x}" for x in log)
+    if fix_log:
+        (out_dir / "pron-fix.log").write_text("\n".join(fix_log), encoding="utf-8")
+        print(f"  {slug}: 读音校正 {len(fix_log)} 处")
+    for i in range(0, len(body_lines), args.chunk_lines):
+        seg = "\n".join(body_lines[i:i + args.chunk_lines])
+        chunks.append({"text": seg, "speed": speed, "gap": args.gap_ms})
+
+    part_dir = out_dir / "_parts"
+    part_dir.mkdir(exist_ok=True)
+
+    parts = []
+    for idx, ck in enumerate(chunks):
+        p = part_dir / f"p{idx:02d}.mp3"
+        if p.exists() and not args.force:
+            parts.append(p)
+            continue
+        await synth(session, api_key, speaker, ck["speed"], ck["text"], p)
+        parts.append(p)
+    final = out_dir / f"{poem['slug']}.mp3"
+    concat_with_gap(parts, final, [ck["gap"] for ck in chunks])
+    return final
+
+
+if __name__ == "__main__":
+    asyncio.run(main())
+

@@ -39,8 +39,14 @@ const readText = `${poem.title}，${author.name}。${fullText}`;
 // 朗读音频：按约定读取 public/assets/audio/poems/{slug}.mp3（构建期检查存在性）
 // 有预生成音频则用真人朗读，缺失时 AudioButton 自动降级浏览器机器朗读
 import { existsSync } from 'node:fs';
-const audioFile = new URL(`../../public/assets/audio/poems/${poem.slug}.mp3`, import.meta.url);
-const audioSrc = existsSync(audioFile) ? `/assets/audio/poems/${poem.slug}.mp3` : null;
+import path from 'node:path';
+// 注意：不能用 import.meta.url 拼路径——Astro 构建时它指向编译产物目录，不是 src/components，
+// 会导致 existsSync 恒为 false（线上一直没渲染 <audio>，点击朗读走的是浏览器 TTS 降级）。
+// 以构建工作目录（仓库根）为准定位 public 目录最稳。
+const AUDIO_DIR = path.join(process.cwd(), 'public', 'assets', 'audio', 'poems');
+const audioSrc = existsSync(path.join(AUDIO_DIR, `${poem.slug}.mp3`))
+  ? `/assets/audio/poems/${poem.slug}.mp3`
+  : null;
 ---
 
 <div class="container">

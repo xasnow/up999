@@ -910,6 +910,15 @@ body.hide-pinyin .line-text rt {
   display: none;
 }
 
+/* 标题拼音同样受开关控制：ruby 注音 + 无拼音数据时的独立拼音行 */
+body.hide-pinyin .poem-header h1 rt {
+  display: none;
+}
+
+body.hide-pinyin .poem-title-pinyin {
+  display: none;
+}
+
 .note-word {
   border-bottom: 2px dashed var(--moon-deep);
   cursor: pointer;

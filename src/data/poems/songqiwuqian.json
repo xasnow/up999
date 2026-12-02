@@ -372,5 +372,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1172
+  "no": 1172,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/songqiwuqian-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《送綦毋潜落第还乡》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

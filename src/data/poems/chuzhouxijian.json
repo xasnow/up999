@@ -160,10 +160,10 @@
   "updatedAt": "2026-11-26",
   "images": {
     "cover": {
-      "src": "/assets/img/poems/chuzhouxijian-story.jpg",
-      "width": 2560,
-      "height": 1440,
-      "alt": "《滁州西涧》四格分镜：涧边散步、看见小草、听见鸟叫、渡口小船",
+      "src": "/assets/img/poems/chuzhouxijian-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《滁州西涧》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true
     }

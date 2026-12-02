@@ -9,7 +9,12 @@
   "form": "七言律诗",
   "authorId": "lulun",
   "gradeBand": "ext",
-  "tags": ["思乡", "七言律诗", "明月", "秋色"],
+  "tags": [
+    "思乡",
+    "七言律诗",
+    "明月",
+    "秋色"
+  ],
   "difficulty": 3,
   "writtenYear": 757,
   "writtenLabel": "约公元 757 年（卢纶约 18 岁，安史之乱中避乱南行，夜泊鄂州）",
@@ -21,51 +26,127 @@
   "lines": [
     {
       "text": "云开远见汉阳城，",
-      "pinyin": ["yún", "kāi", "yuǎn", "jiàn", "hàn", "yáng", "chéng"],
+      "pinyin": [
+        "yún",
+        "kāi",
+        "yuǎn",
+        "jiàn",
+        "hàn",
+        "yáng",
+        "chéng"
+      ],
       "translation": "云散开了，远远望见汉阳城，",
-      "noteIds": ["n-hancheng"]
+      "noteIds": [
+        "n-hancheng"
+      ]
     },
     {
       "text": "犹是孤帆一日程。",
-      "pinyin": ["yóu", "shì", "gū", "fān", "yī", "rì", "chéng"],
+      "pinyin": [
+        "yóu",
+        "shì",
+        "gū",
+        "fān",
+        "yī",
+        "rì",
+        "chéng"
+      ],
       "translation": "可孤帆还要再走一整天的水路。",
       "noteIds": []
     },
     {
       "text": "估客昼眠知浪静，",
-      "pinyin": ["gū", "kè", "zhòu", "mián", "zhī", "làng", "jìng"],
+      "pinyin": [
+        "gū",
+        "kè",
+        "zhòu",
+        "mián",
+        "zhī",
+        "làng",
+        "jìng"
+      ],
       "translation": "白天商人在船舱里安睡，知道江上风平浪静，",
-      "noteIds": ["n-guke"]
+      "noteIds": [
+        "n-guke"
+      ]
     },
     {
       "text": "舟人夜语觉潮生。",
-      "pinyin": ["zhōu", "rén", "yè", "yǔ", "jué", "cháo", "shēng"],
+      "pinyin": [
+        "zhōu",
+        "rén",
+        "yè",
+        "yǔ",
+        "jué",
+        "cháo",
+        "shēng"
+      ],
       "translation": "夜里听见船夫们低声说话，就知道涨潮了。",
-      "noteIds": ["n-zhouren"]
+      "noteIds": [
+        "n-zhouren"
+      ]
     },
     {
       "text": "三湘愁鬓逢秋色，",
-      "pinyin": ["sān", "xiāng", "chóu", "bìn", "féng", "qiū", "sè"],
+      "pinyin": [
+        "sān",
+        "xiāng",
+        "chóu",
+        "bìn",
+        "féng",
+        "qiū",
+        "sè"
+      ],
       "translation": "我这漂泊三湘的人愁白了鬓发，又碰上萧瑟的秋色，",
-      "noteIds": ["n-sanxiang"]
+      "noteIds": [
+        "n-sanxiang"
+      ]
     },
     {
       "text": "万里归心对月明。",
-      "pinyin": ["wàn", "lǐ", "guī", "xīn", "duì", "yuè", "míng"],
+      "pinyin": [
+        "wàn",
+        "lǐ",
+        "guī",
+        "xīn",
+        "duì",
+        "yuè",
+        "míng"
+      ],
       "translation": "万里之外的归乡之心，对着明月更难平静。",
       "noteIds": []
     },
     {
       "text": "旧业已随征战尽，",
-      "pinyin": ["jiù", "yè", "yǐ", "suí", "zhēng", "zhàn", "jìn"],
+      "pinyin": [
+        "jiù",
+        "yè",
+        "yǐ",
+        "suí",
+        "zhēng",
+        "zhàn",
+        "jìn"
+      ],
       "translation": "家中的产业已经在战乱中荡然无存，",
-      "noteIds": ["n-jiuye"]
+      "noteIds": [
+        "n-jiuye"
+      ]
     },
     {
       "text": "更堪江上鼓鼙声。",
-      "pinyin": ["gèng", "kān", "jiāng", "shàng", "gǔ", "pí", "shēng"],
+      "pinyin": [
+        "gèng",
+        "kān",
+        "jiāng",
+        "shàng",
+        "gǔ",
+        "pí",
+        "shēng"
+      ],
       "translation": "哪还受得了江上又传来战鼓的声音。",
-      "noteIds": ["n-gupi"]
+      "noteIds": [
+        "n-gupi"
+      ]
     }
   ],
   "notes": [
@@ -144,8 +225,21 @@
       "reason": "鼙是一种战鼓，读 pí。"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "no": 1163,
   "status": "published",
-  "updatedAt": "2026-11-26"
+  "updatedAt": "2026-11-26",
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/wanciezhou-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《晚次鄂州》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

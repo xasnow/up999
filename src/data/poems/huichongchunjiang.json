@@ -160,8 +160,8 @@
   "images": {
     "cover": {
       "src": "/assets/img/poems/huichongchunjiang-cover.jpg",
-      "width": 2240,
-      "height": 1680,
+      "width": 1120,
+      "height": 840,
       "alt": "《惠崇春江晚景》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

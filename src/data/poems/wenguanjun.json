@@ -243,10 +243,10 @@
   "updatedAt": "2026-11-26",
   "images": {
     "cover": {
-      "src": "/assets/img/poems/wenguanjun-story.jpg",
-      "width": 2560,
-      "height": 1440,
-      "alt": "《闻官军收河南河北》四格分镜：好消息来了、又哭又笑、全家开心、想回家",
+      "src": "/assets/img/poems/wenguanjun-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《闻官军收河南河北》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true
     }

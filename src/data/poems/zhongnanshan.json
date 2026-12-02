@@ -234,5 +234,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1048
+  "no": 1048,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/zhongnanshan-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《终南山》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

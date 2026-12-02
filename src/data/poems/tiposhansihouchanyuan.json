@@ -10,7 +10,12 @@
   "authorId": "changjian",
   "gradeBand": "ext",
   "difficulty": 3,
-  "tags": ["山水", "五言律诗", "古寺", "钟声"],
+  "tags": [
+    "山水",
+    "五言律诗",
+    "古寺",
+    "钟声"
+  ],
   "writtenYear": 732,
   "writtenLabel": "约公元 732 年（常建 25 岁，弃官后漫游吴中）",
   "orderInAuthor": 1,
@@ -20,51 +25,111 @@
   "lines": [
     {
       "text": "清晨入古寺，",
-      "pinyin": ["qīng", "chén", "rù", "gǔ", "sì"],
+      "pinyin": [
+        "qīng",
+        "chén",
+        "rù",
+        "gǔ",
+        "sì"
+      ],
       "translation": "清晨走进古老的破山寺，",
       "noteIds": []
     },
     {
       "text": "初日照高林。",
-      "pinyin": ["chū", "rì", "zhào", "gāo", "lín"],
+      "pinyin": [
+        "chū",
+        "rì",
+        "zhào",
+        "gāo",
+        "lín"
+      ],
       "translation": "初升的太阳照着高高的树林。",
       "noteIds": []
     },
     {
       "text": "曲径通幽处，",
-      "pinyin": ["qū", "jìng", "tōng", "yōu", "chù"],
+      "pinyin": [
+        "qū",
+        "jìng",
+        "tōng",
+        "yōu",
+        "chù"
+      ],
       "translation": "弯弯的小路通向幽静之处，",
-      "noteIds": ["n-qujing"]
+      "noteIds": [
+        "n-qujing"
+      ]
     },
     {
       "text": "禅房花木深。",
-      "pinyin": ["chán", "fáng", "huā", "mù", "shēn"],
+      "pinyin": [
+        "chán",
+        "fáng",
+        "huā",
+        "mù",
+        "shēn"
+      ],
       "translation": "禅房藏在花木深处。",
-      "noteIds": ["n-chanfang"]
+      "noteIds": [
+        "n-chanfang"
+      ]
     },
     {
       "text": "山光悦鸟性，",
-      "pinyin": ["shān", "guāng", "yuè", "niǎo", "xìng"],
+      "pinyin": [
+        "shān",
+        "guāng",
+        "yuè",
+        "niǎo",
+        "xìng"
+      ],
       "translation": "山色让鸟儿欢悦，",
-      "noteIds": ["n-yue"]
+      "noteIds": [
+        "n-yue"
+      ]
     },
     {
       "text": "潭影空人心。",
-      "pinyin": ["tán", "yǐng", "kōng", "rén", "xīn"],
+      "pinyin": [
+        "tán",
+        "yǐng",
+        "kōng",
+        "rén",
+        "xīn"
+      ],
       "translation": "潭影让人心中的杂念都消散。",
-      "noteIds": ["n-kong"]
+      "noteIds": [
+        "n-kong"
+      ]
     },
     {
       "text": "万籁此都寂，",
-      "pinyin": ["wàn", "lài", "cǐ", "dōu", "jì"],
+      "pinyin": [
+        "wàn",
+        "lài",
+        "cǐ",
+        "dōu",
+        "jì"
+      ],
       "translation": "这时万物声响全都沉寂，",
-      "noteIds": ["n-wanlai"]
+      "noteIds": [
+        "n-wanlai"
+      ]
     },
     {
       "text": "但余钟磬音。",
-      "pinyin": ["dàn", "yú", "zhōng", "qìng", "yīn"],
+      "pinyin": [
+        "dàn",
+        "yú",
+        "zhōng",
+        "qìng",
+        "yīn"
+      ],
       "translation": "只剩下钟磬的余音在回荡。",
-      "noteIds": ["n-zhongqing"]
+      "noteIds": [
+        "n-zhongqing"
+      ]
     }
   ],
   "notes": [
@@ -134,8 +199,7 @@
     {
       "char": "曲径",
       "reading": "qū jìng",
-      "reason": "“曲”指弯曲，读 qū。"
-      ,
+      "reason": "“曲”指弯曲，读 qū。",
       "standard": "不要读成 qǔ"
     },
     {
@@ -146,13 +210,25 @@
     {
       "char": "磬",
       "reading": "qìng",
-      "reason": "磬是寺里用的打击乐器。"
-      ,
+      "reason": "磬是寺里用的打击乐器。",
       "standard": "注意与“馨”（xīn）区分"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1099
+  "no": 1099,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/tiposhansihouchanyuan-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《题破山寺后禅院》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

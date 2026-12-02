@@ -9,7 +9,11 @@
   "form": "七言古诗",
   "authorId": "liqi",
   "gradeBand": "ext",
-  "tags": ["音乐", "七言古诗", "月亮"],
+  "tags": [
+    "音乐",
+    "七言古诗",
+    "月亮"
+  ],
   "difficulty": 3,
   "writtenYear": 736,
   "writtenLabel": "约公元736年前后（李颀在一次夜宴听琴后所作）",
@@ -20,63 +24,154 @@
   "lines": [
     {
       "text": "主人有酒欢今夕，",
-      "pinyin": ["zhǔ", "rén", "yǒu", "jiǔ", "huān", "jīn", "xī"],
+      "pinyin": [
+        "zhǔ",
+        "rén",
+        "yǒu",
+        "jiǔ",
+        "huān",
+        "jīn",
+        "xī"
+      ],
       "translation": "主人备好了酒，今晚大家欢聚，",
       "noteIds": []
     },
     {
       "text": "请奏鸣琴广陵客。",
-      "pinyin": ["qǐng", "zòu", "míng", "qín", "guǎng", "líng", "kè"],
+      "pinyin": [
+        "qǐng",
+        "zòu",
+        "míng",
+        "qín",
+        "guǎng",
+        "líng",
+        "kè"
+      ],
       "translation": "请来一位善弹琴的高手奏琴。",
-      "noteIds": ["n-guanglingke"]
+      "noteIds": [
+        "n-guanglingke"
+      ]
     },
     {
       "text": "月照城头乌半飞，",
-      "pinyin": ["yuè", "zhào", "chéng", "tóu", "wū", "bàn", "fēi"],
+      "pinyin": [
+        "yuè",
+        "zhào",
+        "chéng",
+        "tóu",
+        "wū",
+        "bàn",
+        "fēi"
+      ],
       "translation": "月光照着城头，乌鸦被惊起飞散，",
-      "noteIds": ["n-wu"]
+      "noteIds": [
+        "n-wu"
+      ]
     },
     {
       "text": "霜凄万木风入衣。",
-      "pinyin": ["shuāng", "qī", "wàn", "mù", "fēng", "rù", "yī"],
+      "pinyin": [
+        "shuāng",
+        "qī",
+        "wàn",
+        "mù",
+        "fēng",
+        "rù",
+        "yī"
+      ],
       "translation": "寒霜让万木凄清，冷风钻进了衣裳。",
       "noteIds": []
     },
     {
       "text": "铜炉华烛烛增辉，",
-      "pinyin": ["tóng", "lú", "huá", "zhú", "zhú", "zēng", "huī"],
+      "pinyin": [
+        "tóng",
+        "lú",
+        "huá",
+        "zhú",
+        "zhú",
+        "zēng",
+        "huī"
+      ],
       "translation": "铜香炉和华丽蜡烛的火光越烧越亮，",
       "noteIds": []
     },
     {
       "text": "初弹渌水后楚妃。",
-      "pinyin": ["chū", "tán", "lù", "shuǐ", "hòu", "chǔ", "fēi"],
+      "pinyin": [
+        "chū",
+        "tán",
+        "lù",
+        "shuǐ",
+        "hòu",
+        "chǔ",
+        "fēi"
+      ],
       "translation": "琴师先弹《渌水》，又弹《楚妃》。",
-      "noteIds": ["n-lvshui", "n-chufei"]
+      "noteIds": [
+        "n-lvshui",
+        "n-chufei"
+      ]
     },
     {
       "text": "一声已动物皆静，",
-      "pinyin": ["yī", "shēng", "yǐ", "dòng", "wù", "jiē", "jìng"],
+      "pinyin": [
+        "yī",
+        "shēng",
+        "yǐ",
+        "dòng",
+        "wù",
+        "jiē",
+        "jìng"
+      ],
       "translation": "琴声一响，万物都安静下来，",
       "noteIds": []
     },
     {
       "text": "四座无言星欲稀。",
-      "pinyin": ["sì", "zuò", "wú", "yán", "xīng", "yù", "xī"],
+      "pinyin": [
+        "sì",
+        "zuò",
+        "wú",
+        "yán",
+        "xīng",
+        "yù",
+        "xī"
+      ],
       "translation": "满座的人不说话，天上的星星也渐渐稀疏了。",
       "noteIds": []
     },
     {
       "text": "清淮奉使千余里，",
-      "pinyin": ["qīng", "huái", "fèng", "shǐ", "qiān", "yú", "lǐ"],
+      "pinyin": [
+        "qīng",
+        "huái",
+        "fèng",
+        "shǐ",
+        "qiān",
+        "yú",
+        "lǐ"
+      ],
       "translation": "我奉命出使，要沿淮河走上千余里，",
-      "noteIds": ["n-qinghuai"]
+      "noteIds": [
+        "n-qinghuai"
+      ]
     },
     {
       "text": "敢告云山从此始。",
-      "pinyin": ["gǎn", "gào", "yún", "shān", "cóng", "cǐ", "shǐ"],
+      "pinyin": [
+        "gǎn",
+        "gào",
+        "yún",
+        "shān",
+        "cóng",
+        "cǐ",
+        "shǐ"
+      ],
       "translation": "请让我说一句：归隐云山的心愿，就从今晚这琴声开始吧。",
-      "noteIds": ["n-yunshan"]
+      "noteIds": [
+        "n-yunshan"
+      ]
     }
   ],
   "notes": [
@@ -150,8 +245,21 @@
       "standard": "不要读成 lǜ"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1214
+  "no": 1214,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/qinge-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《琴歌》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

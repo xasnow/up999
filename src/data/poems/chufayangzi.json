@@ -9,7 +9,12 @@
   "form": "五言古诗",
   "authorId": "weiyingwu",
   "gradeBand": "ext",
-  "tags": ["友情", "五言古诗", "江雾", "钟声"],
+  "tags": [
+    "友情",
+    "五言古诗",
+    "江雾",
+    "钟声"
+  ],
   "difficulty": 3,
   "writtenYear": 763,
   "writtenLabel": "公元 763 年（韦应物 26 岁，获任洛阳丞，离开扬子江边时寄别好友元大）",
@@ -21,51 +26,107 @@
   "lines": [
     {
       "text": "凄凄去亲爱，",
-      "pinyin": ["qī", "qī", "qù", "qīn", "ài"],
+      "pinyin": [
+        "qī",
+        "qī",
+        "qù",
+        "qīn",
+        "ài"
+      ],
       "translation": "凄然告别亲近的朋友，",
-      "noteIds": ["n-qinai"]
+      "noteIds": [
+        "n-qinai"
+      ]
     },
     {
       "text": "泛泛入烟雾。",
-      "pinyin": ["fàn", "fàn", "rù", "yān", "wù"],
+      "pinyin": [
+        "fàn",
+        "fàn",
+        "rù",
+        "yān",
+        "wù"
+      ],
       "translation": "小船慢慢驶进江上的烟雾。",
       "noteIds": []
     },
     {
       "text": "归棹洛阳人，",
-      "pinyin": ["guī", "zhào", "luò", "yáng", "rén"],
+      "pinyin": [
+        "guī",
+        "zhào",
+        "luò",
+        "yáng",
+        "rén"
+      ],
       "translation": "乘着归船回洛阳的是我，",
-      "noteIds": ["n-zhao"]
+      "noteIds": [
+        "n-zhao"
+      ]
     },
     {
       "text": "残钟广陵树。",
-      "pinyin": ["cán", "zhōng", "guǎng", "líng", "shù"],
+      "pinyin": [
+        "cán",
+        "zhōng",
+        "guǎng",
+        "líng",
+        "shù"
+      ],
       "translation": "耳边是余音未尽的钟声，眼里是广陵朦胧的树影。",
-      "noteIds": ["n-guangling"]
+      "noteIds": [
+        "n-guangling"
+      ]
     },
     {
       "text": "今朝此为别，",
-      "pinyin": ["jīn", "zhāo", "cǐ", "wéi", "bié"],
+      "pinyin": [
+        "jīn",
+        "zhāo",
+        "cǐ",
+        "wéi",
+        "bié"
+      ],
       "translation": "今天在这里分别，",
       "noteIds": []
     },
     {
       "text": "何处还相遇。",
-      "pinyin": ["hé", "chù", "hái", "xiāng", "yù"],
+      "pinyin": [
+        "hé",
+        "chù",
+        "hái",
+        "xiāng",
+        "yù"
+      ],
       "translation": "以后还能在哪里相遇呢？",
       "noteIds": []
     },
     {
       "text": "世事波上舟，",
-      "pinyin": ["shì", "shì", "bō", "shàng", "zhōu"],
+      "pinyin": [
+        "shì",
+        "shì",
+        "bō",
+        "shàng",
+        "zhōu"
+      ],
       "translation": "世间的事就像波浪上的小船，",
       "noteIds": []
     },
     {
       "text": "沿洄安得住。",
-      "pinyin": ["yán", "huí", "ān", "dé", "zhù"],
+      "pinyin": [
+        "yán",
+        "huí",
+        "ān",
+        "dé",
+        "zhù"
+      ],
       "translation": "顺流逆流都由不得自己，哪里停得住呢。",
-      "noteIds": ["n-yanhui"]
+      "noteIds": [
+        "n-yanhui"
+      ]
     }
   ],
   "notes": [
@@ -139,7 +200,20 @@
       "standard": "生僻字，注意读音"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "status": "published",
-  "updatedAt": "2026-11-26"
+  "updatedAt": "2026-11-26",
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/chufayangzi-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《初发扬子寄元大校书》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

@@ -166,5 +166,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 116
+  "no": 116,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/shuhuyinxianshengbi-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《书湖阴先生壁》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

@@ -215,5 +215,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1139
+  "no": 1139,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/yonghuaiguji-1-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《咏怀古迹·其一》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

@@ -9,7 +9,12 @@
   "form": "七言古诗",
   "authorId": "canshen",
   "gradeBand": "ext",
-  "tags": ["边塞", "七言古诗", "冬天", "雪"],
+  "tags": [
+    "边塞",
+    "七言古诗",
+    "冬天",
+    "雪"
+  ],
   "difficulty": 3,
   "writtenYear": 754,
   "writtenLabel": "约公元 754 年（岑参 40 岁左右，与《走马川行》同时，在轮台军中送封常清西征）",
@@ -20,109 +25,280 @@
   "lines": [
     {
       "text": "轮台城头夜吹角，",
-      "pinyin": ["lún", "tái", "chéng", "tóu", "yè", "chuī", "jiǎo"],
+      "pinyin": [
+        "lún",
+        "tái",
+        "chéng",
+        "tóu",
+        "yè",
+        "chuī",
+        "jiǎo"
+      ],
       "translation": "轮台城头，夜里吹响了号角，",
-      "noteIds": ["n-chuijiao"]
+      "noteIds": [
+        "n-chuijiao"
+      ]
     },
     {
       "text": "轮台城北旄头落。",
-      "pinyin": ["lún", "tái", "chéng", "běi", "máo", "tóu", "luò"],
+      "pinyin": [
+        "lún",
+        "tái",
+        "chéng",
+        "běi",
+        "máo",
+        "tóu",
+        "luò"
+      ],
       "translation": "轮台城北，旄头星正在隐落。",
-      "noteIds": ["n-maotou"]
+      "noteIds": [
+        "n-maotou"
+      ]
     },
     {
       "text": "羽书昨夜过渠黎，",
-      "pinyin": ["yǔ", "shū", "zuó", "yè", "guò", "qú", "lí"],
+      "pinyin": [
+        "yǔ",
+        "shū",
+        "zuó",
+        "yè",
+        "guò",
+        "qú",
+        "lí"
+      ],
       "translation": "紧急的军书昨夜经过渠黎，",
-      "noteIds": ["n-yushu", "n-quli"]
+      "noteIds": [
+        "n-yushu",
+        "n-quli"
+      ]
     },
     {
       "text": "单于已在金山西。",
-      "pinyin": ["chán", "yú", "yǐ", "zài", "jīn", "shān", "xī"],
+      "pinyin": [
+        "chán",
+        "yú",
+        "yǐ",
+        "zài",
+        "jīn",
+        "shān",
+        "xī"
+      ],
       "translation": "敌军首领已在金山的西面。",
-      "noteIds": ["n-chanyu", "n-jinshan"]
+      "noteIds": [
+        "n-chanyu",
+        "n-jinshan"
+      ]
     },
     {
       "text": "戍楼西望烟尘黑，",
-      "pinyin": ["shù", "lóu", "xī", "wàng", "yān", "chén", "hēi"],
+      "pinyin": [
+        "shù",
+        "lóu",
+        "xī",
+        "wàng",
+        "yān",
+        "chén",
+        "hēi"
+      ],
       "translation": "登上戍楼向西望，烟尘一片漆黑，",
-      "noteIds": ["n-shulou"]
+      "noteIds": [
+        "n-shulou"
+      ]
     },
     {
       "text": "汉军屯在轮台北。",
-      "pinyin": ["hàn", "jūn", "tún", "zài", "lún", "tái", "běi"],
+      "pinyin": [
+        "hàn",
+        "jūn",
+        "tún",
+        "zài",
+        "lún",
+        "tái",
+        "běi"
+      ],
       "translation": "汉家的军队驻扎在轮台北面。",
       "noteIds": []
     },
     {
       "text": "上将拥旄西出征，",
-      "pinyin": ["shàng", "jiàng", "yōng", "máo", "xī", "chū", "zhēng"],
+      "pinyin": [
+        "shàng",
+        "jiàng",
+        "yōng",
+        "máo",
+        "xī",
+        "chū",
+        "zhēng"
+      ],
       "translation": "主将手持旄节向西出征，",
-      "noteIds": ["n-yongmao"]
+      "noteIds": [
+        "n-yongmao"
+      ]
     },
     {
       "text": "平明吹笛大军行。",
-      "pinyin": ["píng", "míng", "chuī", "dí", "dà", "jūn", "xíng"],
+      "pinyin": [
+        "píng",
+        "míng",
+        "chuī",
+        "dí",
+        "dà",
+        "jūn",
+        "xíng"
+      ],
       "translation": "天亮时笛声响起，大军开拔。",
       "noteIds": []
     },
     {
       "text": "四边伐鼓雪海涌，",
-      "pinyin": ["sì", "biān", "fá", "gǔ", "xuě", "hǎi", "yǒng"],
+      "pinyin": [
+        "sì",
+        "biān",
+        "fá",
+        "gǔ",
+        "xuě",
+        "hǎi",
+        "yǒng"
+      ],
       "translation": "四面战鼓擂动，像雪海在翻涌，",
-      "noteIds": ["n-xuehai"]
+      "noteIds": [
+        "n-xuehai"
+      ]
     },
     {
       "text": "三军大呼阴山动。",
-      "pinyin": ["sān", "jūn", "dà", "hū", "yīn", "shān", "dòng"],
+      "pinyin": [
+        "sān",
+        "jūn",
+        "dà",
+        "hū",
+        "yīn",
+        "shān",
+        "dòng"
+      ],
       "translation": "三军齐声呐喊，连阴山都震动了。",
-      "noteIds": ["n-yinshan"]
+      "noteIds": [
+        "n-yinshan"
+      ]
     },
     {
       "text": "虏塞兵气连云屯，",
-      "pinyin": ["lǔ", "sài", "bīng", "qì", "lián", "yún", "tún"],
+      "pinyin": [
+        "lǔ",
+        "sài",
+        "bīng",
+        "qì",
+        "lián",
+        "yún",
+        "tún"
+      ],
       "translation": "敌人的要塞上，兵气冲天连着云，",
-      "noteIds": ["n-lusai"]
+      "noteIds": [
+        "n-lusai"
+      ]
     },
     {
       "text": "战场白骨缠草根。",
-      "pinyin": ["zhàn", "chǎng", "bái", "gǔ", "chán", "cǎo", "gēn"],
+      "pinyin": [
+        "zhàn",
+        "chǎng",
+        "bái",
+        "gǔ",
+        "chán",
+        "cǎo",
+        "gēn"
+      ],
       "translation": "战场上白骨缠绕着草根。",
       "noteIds": []
     },
     {
       "text": "剑河风急雪片阔，",
-      "pinyin": ["jiàn", "hé", "fēng", "jí", "xuě", "piàn", "kuò"],
+      "pinyin": [
+        "jiàn",
+        "hé",
+        "fēng",
+        "jí",
+        "xuě",
+        "piàn",
+        "kuò"
+      ],
       "translation": "剑河上风急雪大片，",
-      "noteIds": ["n-jianhe"]
+      "noteIds": [
+        "n-jianhe"
+      ]
     },
     {
       "text": "沙口石冻马蹄脱。",
-      "pinyin": ["shā", "kǒu", "shí", "dòng", "mǎ", "tí", "tuō"],
+      "pinyin": [
+        "shā",
+        "kǒu",
+        "shí",
+        "dòng",
+        "mǎ",
+        "tí",
+        "tuō"
+      ],
       "translation": "沙口的石头冻裂，马蹄都脱落。",
       "noteIds": []
     },
     {
       "text": "亚相勤王甘苦辛，",
-      "pinyin": ["yà", "xiàng", "qín", "wáng", "gān", "kǔ", "xīn"],
+      "pinyin": [
+        "yà",
+        "xiàng",
+        "qín",
+        "wáng",
+        "gān",
+        "kǔ",
+        "xīn"
+      ],
       "translation": "亚相封常清为王事甘愿辛苦，",
-      "noteIds": ["n-yaxiang", "n-qinwang"]
+      "noteIds": [
+        "n-yaxiang",
+        "n-qinwang"
+      ]
     },
     {
       "text": "誓将报主静边尘。",
-      "pinyin": ["shì", "jiāng", "bào", "zhǔ", "jìng", "biān", "chén"],
+      "pinyin": [
+        "shì",
+        "jiāng",
+        "bào",
+        "zhǔ",
+        "jìng",
+        "biān",
+        "chén"
+      ],
       "translation": "发誓报答君主，扫平边地的烟尘。",
       "noteIds": []
     },
     {
       "text": "古来青史谁不见，",
-      "pinyin": ["gǔ", "lái", "qīng", "shǐ", "shuí", "bú", "jiàn"],
+      "pinyin": [
+        "gǔ",
+        "lái",
+        "qīng",
+        "shǐ",
+        "shuí",
+        "bú",
+        "jiàn"
+      ],
       "translation": "自古史书上的功名谁没见过？",
-      "noteIds": ["n-qingshi"]
+      "noteIds": [
+        "n-qingshi"
+      ]
     },
     {
       "text": "今见功名胜古人。",
-      "pinyin": ["jīn", "jiàn", "gōng", "míng", "shèng", "gǔ", "rén"],
+      "pinyin": [
+        "jīn",
+        "jiàn",
+        "gōng",
+        "míng",
+        "shèng",
+        "gǔ",
+        "rén"
+      ],
       "translation": "如今看见的功名，胜过了古人。",
       "noteIds": []
     }
@@ -223,10 +399,26 @@
   "appreciation": "与《走马川行》一样写西征，这首诗改从大处落笔：夜角、羽书、大军、伐鼓、呐喊，写出千军万马的气势。鼓声震动雪海、喊声撼动阴山，豪壮惊人。中间插入白骨缠草根的战场描写，豪情里带着悲凉。结尾以功名盖过古人相送，是送给主帅最好的壮行词。",
   "background": "与《走马川行》写于同一次出征。约公元754年，封常清率军西征，岑参在轮台军中写下此诗相送。诗中夜角、羽书、伐鼓的描写，都来自他在军营里的亲身见闻。",
   "storyline": [
-    { "step": 1, "title": "夜传羽书", "text": "轮台夜里吹响号角，紧急军书连夜传过渠黎。" },
-    { "step": 2, "title": "大军出征", "text": "天亮笛声响起，主将持旄节率大军向西开拔。" },
-    { "step": 3, "title": "擂鼓进兵", "text": "四面战鼓擂动，雪海翻涌，三军呐喊震撼阴山。" },
-    { "step": 4, "title": "预祝功名", "text": "风雪路上石冻马蹄脱，主帅将建立胜过古人的功名。" }
+    {
+      "step": 1,
+      "title": "夜传羽书",
+      "text": "轮台夜里吹响号角，紧急军书连夜传过渠黎。"
+    },
+    {
+      "step": 2,
+      "title": "大军出征",
+      "text": "天亮笛声响起，主将持旄节率大军向西开拔。"
+    },
+    {
+      "step": 3,
+      "title": "擂鼓进兵",
+      "text": "四面战鼓擂动，雪海翻涌，三军呐喊震撼阴山。"
+    },
+    {
+      "step": 4,
+      "title": "预祝功名",
+      "text": "风雪路上石冻马蹄脱，主帅将建立胜过古人的功名。"
+    }
   ],
   "pinyinNotes": [
     {
@@ -247,8 +439,21 @@
       "standard": "不要读成 sè"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1204
+  "no": 1204,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/luntaige-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《轮台歌奉送封大夫出师西征》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

@@ -26,27 +26,68 @@
   "lines": [
     {
       "text": "瑶池阿母绮窗开，",
-      "pinyin": ["yáo", "chí", "ā", "mǔ", "qǐ", "chuāng", "kāi"],
+      "pinyin": [
+        "yáo",
+        "chí",
+        "ā",
+        "mǔ",
+        "qǐ",
+        "chuāng",
+        "kāi"
+      ],
       "translation": "瑶池上的西王母打开绮窗，眺望人间。",
-      "noteIds": ["n-yaochi", "n-ahu"]
+      "noteIds": [
+        "n-yaochi",
+        "n-ahu"
+      ]
     },
     {
       "text": "黄竹歌声动地哀。",
-      "pinyin": ["huáng", "zhú", "gē", "shēng", "dòng", "dì", "āi"],
+      "pinyin": [
+        "huáng",
+        "zhú",
+        "gē",
+        "shēng",
+        "dòng",
+        "dì",
+        "āi"
+      ],
       "translation": "人间传来周穆王所作的《黄竹歌》，哀声动地。",
-      "noteIds": ["n-huangzhu"]
+      "noteIds": [
+        "n-huangzhu"
+      ]
     },
     {
       "text": "八骏日行三万里，",
-      "pinyin": ["bā", "jùn", "rì", "xíng", "sān", "wàn", "lǐ"],
+      "pinyin": [
+        "bā",
+        "jùn",
+        "rì",
+        "xíng",
+        "sān",
+        "wàn",
+        "lǐ"
+      ],
       "translation": "当年日行三万里的八匹骏马。",
-      "noteIds": ["n-bajun"]
+      "noteIds": [
+        "n-bajun"
+      ]
     },
     {
       "text": "穆王何事不重来。",
-      "pinyin": ["mù", "wáng", "hé", "shì", "bù", "chóng", "lái"],
+      "pinyin": [
+        "mù",
+        "wáng",
+        "hé",
+        "shì",
+        "bù",
+        "chóng",
+        "lái"
+      ],
       "translation": "穆王说好重来，为什么一直没有再来？",
-      "noteIds": ["n-chong"]
+      "noteIds": [
+        "n-chong"
+      ]
     }
   ],
   "notes": [
@@ -119,5 +160,15 @@
     "《唐诗三百首》"
   ],
   "status": "published",
-  "updatedAt": "2026-11-26"
+  "updatedAt": "2026-11-26",
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/yaochi-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《瑶池》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

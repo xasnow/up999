@@ -174,10 +174,10 @@
   "updatedAt": "2026-11-24",
   "images": {
     "cover": {
-      "src": "/assets/img/poems/qiuxi-story.jpg",
-      "width": 2560,
-      "height": 1440,
-      "alt": "《秋夕》四格分镜：秋夜点灯、追扑萤火、石阶乘凉、躺着看星",
+      "src": "/assets/img/poems/qiuxi-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《秋夕》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true
     }

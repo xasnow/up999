@@ -154,10 +154,10 @@
   "updatedAt": "2026-11-24",
   "images": {
     "cover": {
-      "src": "/assets/img/poems/huanghelousong-story.jpg",
-      "width": 2560,
-      "height": 1440,
-      "alt": "《黄鹤楼送孟浩然之广陵》四格分镜：黄鹤楼送别、朋友上船、帆影远去、江水悠悠",
+      "src": "/assets/img/poems/huanghelousong-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《黄鹤楼送孟浩然之广陵》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true
     }

@@ -9,7 +9,12 @@
   "form": "五言律诗",
   "authorId": "xuhun",
   "gradeBand": "ext",
-  "tags": ["秋天", "五言律诗", "早雁", "银河"],
+  "tags": [
+    "秋天",
+    "五言律诗",
+    "早雁",
+    "银河"
+  ],
   "difficulty": 3,
   "writtenYear": 820,
   "writtenLabel": "约公元 820 年（许浑约 29 岁，早年客居江南，在旅舍中写下早秋夜色）",
@@ -20,51 +25,110 @@
   "lines": [
     {
       "text": "遥夜泛清瑟，",
-      "pinyin": ["yáo", "yè", "fàn", "qīng", "sè"],
+      "pinyin": [
+        "yáo",
+        "yè",
+        "fàn",
+        "qīng",
+        "sè"
+      ],
       "translation": "漫漫长夜里，我弹起了清凉的瑟。",
-      "noteIds": ["n-yaoye", "n-qingse"]
+      "noteIds": [
+        "n-yaoye",
+        "n-qingse"
+      ]
     },
     {
       "text": "西风生翠萝。",
-      "pinyin": ["xī", "fēng", "shēng", "cuì", "luó"],
+      "pinyin": [
+        "xī",
+        "fēng",
+        "shēng",
+        "cuì",
+        "luó"
+      ],
       "translation": "秋风吹拂着青翠的藤萝。",
-      "noteIds": ["n-cuiluo"]
+      "noteIds": [
+        "n-cuiluo"
+      ]
     },
     {
       "text": "残萤栖玉露，",
-      "pinyin": ["cán", "yíng", "qī", "yù", "lù"],
+      "pinyin": [
+        "cán",
+        "yíng",
+        "qī",
+        "yù",
+        "lù"
+      ],
       "translation": "残余的萤火虫停在白玉般的露水上。",
       "noteIds": []
     },
     {
       "text": "早雁拂金河。",
-      "pinyin": ["zǎo", "yàn", "fú", "jīn", "hé"],
+      "pinyin": [
+        "zǎo",
+        "yàn",
+        "fú",
+        "jīn",
+        "hé"
+      ],
       "translation": "早来的大雁轻轻掠过秋夜的银河。",
-      "noteIds": ["n-jinhe"]
+      "noteIds": [
+        "n-jinhe"
+      ]
     },
     {
       "text": "高树晓还密，",
-      "pinyin": ["gāo", "shù", "xiǎo", "hái", "mì"],
+      "pinyin": [
+        "gāo",
+        "shù",
+        "xiǎo",
+        "hái",
+        "mì"
+      ],
       "translation": "高高的树到天亮还显得很茂密。",
       "noteIds": []
     },
     {
       "text": "远山晴更多。",
-      "pinyin": ["yuǎn", "shān", "qíng", "gèng", "duō"],
+      "pinyin": [
+        "yuǎn",
+        "shān",
+        "qíng",
+        "gèng",
+        "duō"
+      ],
       "translation": "天晴时，远处能看到的山更多了。",
       "noteIds": []
     },
     {
       "text": "淮南一叶下，",
-      "pinyin": ["huái", "nán", "yī", "yè", "xià"],
+      "pinyin": [
+        "huái",
+        "nán",
+        "yī",
+        "yè",
+        "xià"
+      ],
       "translation": "想起《淮南子》里一片落叶的话。",
-      "noteIds": ["n-huainan"]
+      "noteIds": [
+        "n-huainan"
+      ]
     },
     {
       "text": "自觉洞庭波。",
-      "pinyin": ["zì", "jué", "dòng", "tíng", "bō"],
+      "pinyin": [
+        "zì",
+        "jué",
+        "dòng",
+        "tíng",
+        "bō"
+      ],
       "translation": "我仿佛已经听到了洞庭湖上秋波的声音。",
-      "noteIds": ["n-dongting"]
+      "noteIds": [
+        "n-dongting"
+      ]
     }
   ],
   "notes": [
@@ -144,8 +208,22 @@
       "standard": "不要读成 huán"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》", "《丁卯集》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》",
+    "《丁卯集》"
+  ],
   "no": 1103,
   "status": "published",
-  "updatedAt": "2026-11-26"
+  "updatedAt": "2026-11-26",
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/zaoqiu-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《早秋》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

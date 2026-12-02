@@ -153,5 +153,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 108
+  "no": 108,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/qiqiao-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《乞巧》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

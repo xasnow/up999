@@ -331,5 +331,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1236
+  "no": 1236,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/xinglunan-1-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《行路难·其一》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

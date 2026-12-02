@@ -154,10 +154,10 @@
   "updatedAt": "2026-11-26",
   "images": {
     "cover": {
-      "src": "/assets/img/poems/wangtianmenshan-story.jpg",
-      "width": 2560,
-      "height": 1440,
-      "alt": "《望天门山》四格分镜：小船出发、两山夹江、青山迎面、孤帆远去",
+      "src": "/assets/img/poems/wangtianmenshan-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《望天门山》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true
     }

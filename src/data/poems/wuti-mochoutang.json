@@ -26,51 +26,131 @@
   "lines": [
     {
       "text": "重帏深下莫愁堂，",
-      "pinyin": ["chóng", "wéi", "shēn", "xià", "mò", "chóu", "táng"],
+      "pinyin": [
+        "chóng",
+        "wéi",
+        "shēn",
+        "xià",
+        "mò",
+        "chóu",
+        "táng"
+      ],
       "translation": "层层帷幕深深垂下，遮住幽静的闺房，",
-      "noteIds": ["n-zhongwei", "n-mochou"]
+      "noteIds": [
+        "n-zhongwei",
+        "n-mochou"
+      ]
     },
     {
       "text": "卧后清宵细细长。",
-      "pinyin": ["wò", "hòu", "qīng", "xiāo", "xì", "xì", "cháng"],
+      "pinyin": [
+        "wò",
+        "hòu",
+        "qīng",
+        "xiāo",
+        "xì",
+        "xì",
+        "cháng"
+      ],
       "translation": "独卧床上，静夜显得分外漫长。",
       "noteIds": []
     },
     {
       "text": "神女生涯原是梦，",
-      "pinyin": ["shén", "nǚ", "shēng", "yá", "yuán", "shì", "mèng"],
+      "pinyin": [
+        "shén",
+        "nǚ",
+        "shēng",
+        "yá",
+        "yuán",
+        "shì",
+        "mèng"
+      ],
       "translation": "巫山神女与楚王的相会，本来就只是一场梦，",
-      "noteIds": ["n-shennü"]
+      "noteIds": [
+        "n-shennü"
+      ]
     },
     {
       "text": "小姑居处本无郎。",
-      "pinyin": ["xiǎo", "gū", "jū", "chù", "běn", "wú", "láng"],
+      "pinyin": [
+        "xiǎo",
+        "gū",
+        "jū",
+        "chù",
+        "běn",
+        "wú",
+        "láng"
+      ],
       "translation": "清溪小姑独居的地方，本来就没有郎君。",
-      "noteIds": ["n-xiaogu"]
+      "noteIds": [
+        "n-xiaogu"
+      ]
     },
     {
       "text": "风波不信菱枝弱，",
-      "pinyin": ["fēng", "bō", "bù", "xìn", "líng", "zhī", "ruò"],
+      "pinyin": [
+        "fēng",
+        "bō",
+        "bù",
+        "xìn",
+        "líng",
+        "zhī",
+        "ruò"
+      ],
       "translation": "风波偏偏不信菱枝柔弱，照样摧折它，",
-      "noteIds": ["n-lingzhi"]
+      "noteIds": [
+        "n-lingzhi"
+      ]
     },
     {
       "text": "月露谁教桂叶香。",
-      "pinyin": ["yuè", "lù", "shuí", "jiāo", "guì", "yè", "xiāng"],
+      "pinyin": [
+        "yuè",
+        "lù",
+        "shuí",
+        "jiāo",
+        "guì",
+        "yè",
+        "xiāng"
+      ],
       "translation": "桂叶的芬芳，又有谁让月下露水来滋养？",
-      "noteIds": ["n-yuelu", "n-shuijiao"]
+      "noteIds": [
+        "n-yuelu",
+        "n-shuijiao"
+      ]
     },
     {
       "text": "直道相思了无益，",
-      "pinyin": ["zhí", "dào", "xiāng", "sī", "liǎo", "wú", "yì"],
+      "pinyin": [
+        "zhí",
+        "dào",
+        "xiāng",
+        "sī",
+        "liǎo",
+        "wú",
+        "yì"
+      ],
       "translation": "即使明知相思全然无益，",
-      "noteIds": ["n-liaowuyi"]
+      "noteIds": [
+        "n-liaowuyi"
+      ]
     },
     {
       "text": "未妨惆怅是清狂。",
-      "pinyin": ["wèi", "fáng", "chóu", "chàng", "shì", "qīng", "kuáng"],
+      "pinyin": [
+        "wèi",
+        "fáng",
+        "chóu",
+        "chàng",
+        "shì",
+        "qīng",
+        "kuáng"
+      ],
       "translation": "也不妨怀抱这份惆怅，痴痴地当作一片真情。",
-      "noteIds": ["n-qingkuang"]
+      "noteIds": [
+        "n-qingkuang"
+      ]
     }
   ],
   "notes": [
@@ -178,5 +258,15 @@
     "《唐诗三百首》"
   ],
   "status": "published",
-  "updatedAt": "2026-11-26"
+  "updatedAt": "2026-11-26",
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/wuti-mochoutang-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《无题·重帏深下莫愁堂》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

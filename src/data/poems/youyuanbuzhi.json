@@ -164,5 +164,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 149
+  "no": 149,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/youyuanbuzhi-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《游园不值》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

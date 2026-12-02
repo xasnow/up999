@@ -172,10 +172,10 @@
   "updatedAt": "2026-11-26",
   "images": {
     "cover": {
-      "src": "/assets/img/poems/jiuyuejiu-story.jpg",
-      "width": 2560,
-      "height": 1440,
-      "alt": "《九月九日忆山东兄弟》四格分镜：独自离家、重阳节到了、想起兄弟、少了一个人",
+      "src": "/assets/img/poems/jiuyuejiu-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《九月九日忆山东兄弟》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true
     }

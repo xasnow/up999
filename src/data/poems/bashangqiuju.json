@@ -10,7 +10,12 @@
   "authorId": "madai",
   "gradeBand": "ext",
   "difficulty": 3,
-  "tags": ["思乡", "五言律诗", "秋天", "孤灯"],
+  "tags": [
+    "思乡",
+    "五言律诗",
+    "秋天",
+    "孤灯"
+  ],
   "writtenYear": 842,
   "writtenLabel": "约公元 842 年（马戴 44 岁，落第后客居长安灞上）",
   "orderInAuthor": 1,
@@ -20,51 +25,109 @@
   "lines": [
     {
       "text": "灞原风雨定，",
-      "pinyin": ["bà", "yuán", "fēng", "yǔ", "dìng"],
+      "pinyin": [
+        "bà",
+        "yuán",
+        "fēng",
+        "yǔ",
+        "dìng"
+      ],
       "translation": "灞原上的风雨刚刚停歇，",
-      "noteIds": ["n-bayuan"]
+      "noteIds": [
+        "n-bayuan"
+      ]
     },
     {
       "text": "晚见雁行频。",
-      "pinyin": ["wǎn", "jiàn", "yàn", "háng", "pín"],
+      "pinyin": [
+        "wǎn",
+        "jiàn",
+        "yàn",
+        "háng",
+        "pín"
+      ],
       "translation": "傍晚只见南飞的大雁一阵阵经过。",
-      "noteIds": ["n-yanhang"]
+      "noteIds": [
+        "n-yanhang"
+      ]
     },
     {
       "text": "落叶他乡树，",
-      "pinyin": ["luò", "yè", "tā", "xiāng", "shù"],
+      "pinyin": [
+        "luò",
+        "yè",
+        "tā",
+        "xiāng",
+        "shù"
+      ],
       "translation": "纷纷落叶，飘的是他乡的树，",
       "noteIds": []
     },
     {
       "text": "寒灯独夜人。",
-      "pinyin": ["hán", "dēng", "dú", "yè", "rén"],
+      "pinyin": [
+        "hán",
+        "dēng",
+        "dú",
+        "yè",
+        "rén"
+      ],
       "translation": "一盏寒灯，照着长夜里独坐的人。",
-      "noteIds": ["n-duye"]
+      "noteIds": [
+        "n-duye"
+      ]
     },
     {
       "text": "空园白露滴，",
-      "pinyin": ["kōng", "yuán", "bái", "lù", "dī"],
+      "pinyin": [
+        "kōng",
+        "yuán",
+        "bái",
+        "lù",
+        "dī"
+      ],
       "translation": "空园里连白露滴落的声音都听得见，",
       "noteIds": []
     },
     {
       "text": "孤壁野僧邻。",
-      "pinyin": ["gū", "bì", "yě", "sēng", "lín"],
+      "pinyin": [
+        "gū",
+        "bì",
+        "yě",
+        "sēng",
+        "lín"
+      ],
       "translation": "孤零零的墙外，只有山野僧人作邻居。",
       "noteIds": []
     },
     {
       "text": "寄卧郊扉久，",
-      "pinyin": ["jì", "wò", "jiāo", "fēi", "jiǔ"],
+      "pinyin": [
+        "jì",
+        "wò",
+        "jiāo",
+        "fēi",
+        "jiǔ"
+      ],
       "translation": "寄居在郊外的草舍里已经很久，",
-      "noteIds": ["n-jiaofei"]
+      "noteIds": [
+        "n-jiaofei"
+      ]
     },
     {
       "text": "何年致此身。",
-      "pinyin": ["hé", "nián", "zhì", "cǐ", "shēn"],
+      "pinyin": [
+        "hé",
+        "nián",
+        "zhì",
+        "cǐ",
+        "shēn"
+      ],
       "translation": "到哪一年才能施展抱负、报效国家呢？",
-      "noteIds": ["n-zhishen"]
+      "noteIds": [
+        "n-zhishen"
+      ]
     }
   ],
   "notes": [
@@ -133,13 +196,25 @@
     {
       "char": "雁行",
       "reading": "yàn háng",
-      "reason": "“行”指雁阵的行列，读 háng。"
-      ,
+      "reason": "“行”指雁阵的行列，读 háng。",
       "standard": "不要读成 xíng"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1095
+  "no": 1095,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/bashangqiuju-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《灞上秋居》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

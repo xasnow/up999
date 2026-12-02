@@ -148,10 +148,10 @@
   "updatedAt": "2026-11-24",
   "images": {
     "cover": {
-      "src": "/assets/img/poems/wanglushanpubu-story.jpg",
-      "width": 2560,
-      "height": 1440,
-      "alt": "《望庐山瀑布》四格分镜：来到庐山、香炉峰冒紫烟、瀑布像白布、怀疑是银河",
+      "src": "/assets/img/poems/wanglushanpubu-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《望庐山瀑布》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true
     }

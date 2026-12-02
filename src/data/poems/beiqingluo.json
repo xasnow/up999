@@ -26,51 +26,111 @@
   "lines": [
     {
       "text": "残阳西入崦，",
-      "pinyin": ["cán", "yáng", "xī", "rù", "yān"],
+      "pinyin": [
+        "cán",
+        "yáng",
+        "xī",
+        "rù",
+        "yān"
+      ],
       "translation": "夕阳向西落入崦嵫山下，",
-      "noteIds": ["n-yan"]
+      "noteIds": [
+        "n-yan"
+      ]
     },
     {
       "text": "茅屋访孤僧。",
-      "pinyin": ["máo", "wū", "fǎng", "gū", "sēng"],
+      "pinyin": [
+        "máo",
+        "wū",
+        "fǎng",
+        "gū",
+        "sēng"
+      ],
       "translation": "我去茅屋前拜访一位孤僧。",
       "noteIds": []
     },
     {
       "text": "落叶人何在，",
-      "pinyin": ["luò", "yè", "rén", "hé", "zài"],
+      "pinyin": [
+        "luò",
+        "yè",
+        "rén",
+        "hé",
+        "zài"
+      ],
       "translation": "满地落叶，僧人在哪里呢？",
       "noteIds": []
     },
     {
       "text": "寒云路几层。",
-      "pinyin": ["hán", "yún", "lù", "jǐ", "céng"],
+      "pinyin": [
+        "hán",
+        "yún",
+        "lù",
+        "jǐ",
+        "céng"
+      ],
       "translation": "寒云笼罩的山路，不知还要翻过几层。",
       "noteIds": []
     },
     {
       "text": "独敲初夜磬，",
-      "pinyin": ["dú", "qiāo", "chū", "yè", "qìng"],
+      "pinyin": [
+        "dú",
+        "qiāo",
+        "chū",
+        "yè",
+        "qìng"
+      ],
       "translation": "入夜时分，独自敲响诵经的磬。",
-      "noteIds": ["n-chuye", "n-qing"]
+      "noteIds": [
+        "n-chuye",
+        "n-qing"
+      ]
     },
     {
       "text": "闲倚一枝藤。",
-      "pinyin": ["xián", "yǐ", "yī", "zhī", "téng"],
+      "pinyin": [
+        "xián",
+        "yǐ",
+        "yī",
+        "zhī",
+        "téng"
+      ],
       "translation": "闲适地倚着一根藤杖。",
-      "noteIds": ["n-yizhiteng"]
+      "noteIds": [
+        "n-yizhiteng"
+      ]
     },
     {
       "text": "世界微尘里，",
-      "pinyin": ["shì", "jiè", "wēi", "chén", "lǐ"],
+      "pinyin": [
+        "shì",
+        "jiè",
+        "wēi",
+        "chén",
+        "lǐ"
+      ],
       "translation": "大千世界不过是微尘一粒，",
-      "noteIds": ["n-weichen"]
+      "noteIds": [
+        "n-weichen"
+      ]
     },
     {
       "text": "吾宁爱与憎。",
-      "pinyin": ["wú", "níng", "ài", "yǔ", "zēng"],
+      "pinyin": [
+        "wú",
+        "níng",
+        "ài",
+        "yǔ",
+        "zēng"
+      ],
       "translation": "我又何必执着于爱与憎呢？",
-      "noteIds": ["n-ning", "n-aizeng"]
+      "noteIds": [
+        "n-ning",
+        "n-aizeng"
+      ]
     }
   ],
   "notes": [
@@ -160,5 +220,15 @@
     "《唐诗三百首》"
   ],
   "status": "published",
-  "updatedAt": "2026-11-26"
+  "updatedAt": "2026-11-26",
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/beiqingluo-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《北青萝》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

@@ -139,10 +139,10 @@
   "updatedAt": "2026-11-24",
   "images": {
     "cover": {
-      "src": "/assets/img/poems/gulangyuexing-story.jpg",
-      "width": 2560,
-      "height": 1440,
-      "alt": "《古朗月行（节选）》四格分镜：抬头看月亮、叫它白玉盘、又想到镜子、月亮挂在高空",
+      "src": "/assets/img/poems/gulangyuexing-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《古朗月行（节选）》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true
     }

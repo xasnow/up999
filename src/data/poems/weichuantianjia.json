@@ -259,5 +259,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1169
+  "no": 1169,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/weichuantianjia-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《渭川田家》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

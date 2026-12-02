@@ -452,5 +452,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1179
+  "no": 1179,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/zengweibachushi-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《赠卫八处士》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

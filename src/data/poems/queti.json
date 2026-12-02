@@ -9,7 +9,12 @@
   "form": "五言律诗",
   "authorId": "liushenxu",
   "gradeBand": "ext",
-  "tags": ["山水", "五言律诗", "春溪", "落花"],
+  "tags": [
+    "山水",
+    "五言律诗",
+    "春溪",
+    "落花"
+  ],
   "difficulty": 3,
   "writtenYear": 732,
   "writtenLabel": "约公元 732 年（刘昚虚约 18 岁，写洪州山中隐居读书的生活）",
@@ -20,51 +25,109 @@
   "lines": [
     {
       "text": "道由白云尽，",
-      "pinyin": ["dào", "yóu", "bái", "yún", "jìn"],
+      "pinyin": [
+        "dào",
+        "yóu",
+        "bái",
+        "yún",
+        "jìn"
+      ],
       "translation": "山路一直伸进白云深处，到那里就算到了尽头。",
-      "noteIds": ["n-you"]
+      "noteIds": [
+        "n-you"
+      ]
     },
     {
       "text": "春与青溪长。",
-      "pinyin": ["chūn", "yǔ", "qīng", "xī", "cháng"],
+      "pinyin": [
+        "chūn",
+        "yǔ",
+        "qīng",
+        "xī",
+        "cháng"
+      ],
       "translation": "春天和青青的溪水一样长。",
       "noteIds": []
     },
     {
       "text": "时有落花至，",
-      "pinyin": ["shí", "yǒu", "luò", "huā", "zhì"],
+      "pinyin": [
+        "shí",
+        "yǒu",
+        "luò",
+        "huā",
+        "zhì"
+      ],
       "translation": "不时有落花飘下来，",
       "noteIds": []
     },
     {
       "text": "远随流水香。",
-      "pinyin": ["yuǎn", "suí", "liú", "shuǐ", "xiāng"],
+      "pinyin": [
+        "yuǎn",
+        "suí",
+        "liú",
+        "shuǐ",
+        "xiāng"
+      ],
       "translation": "远远地随着流水送来清香。",
       "noteIds": []
     },
     {
       "text": "闲门向山路，",
-      "pinyin": ["xián", "mén", "xiàng", "shān", "lù"],
+      "pinyin": [
+        "xián",
+        "mén",
+        "xiàng",
+        "shān",
+        "lù"
+      ],
       "translation": "清静的院门朝着山路，",
-      "noteIds": ["n-xianmen"]
+      "noteIds": [
+        "n-xianmen"
+      ]
     },
     {
       "text": "深柳读书堂。",
-      "pinyin": ["shēn", "liǔ", "dú", "shū", "táng"],
+      "pinyin": [
+        "shēn",
+        "liǔ",
+        "dú",
+        "shū",
+        "táng"
+      ],
       "translation": "茂密的柳荫深处是读书堂。",
-      "noteIds": ["n-shenliu"]
+      "noteIds": [
+        "n-shenliu"
+      ]
     },
     {
       "text": "幽映每白日，",
-      "pinyin": ["yōu", "yìng", "měi", "bái", "rì"],
+      "pinyin": [
+        "yōu",
+        "yìng",
+        "měi",
+        "bái",
+        "rì"
+      ],
       "translation": "白天，浓密的树荫遮住阳光，",
-      "noteIds": ["n-youying"]
+      "noteIds": [
+        "n-youying"
+      ]
     },
     {
       "text": "清辉照衣裳。",
-      "pinyin": ["qīng", "huī", "zhào", "yī", "cháng"],
+      "pinyin": [
+        "qīng",
+        "huī",
+        "zhào",
+        "yī",
+        "cháng"
+      ],
       "translation": "清亮的日光透过树荫，照在我的衣裳上。",
-      "noteIds": ["n-qinghui"]
+      "noteIds": [
+        "n-qinghui"
+      ]
     }
   ],
   "notes": [
@@ -132,8 +195,21 @@
       "standard": "不要读成 shang"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "no": 1112,
   "status": "published",
-  "updatedAt": "2026-11-26"
+  "updatedAt": "2026-11-26",
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/queti-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《阙题》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

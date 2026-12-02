@@ -162,10 +162,10 @@
   "updatedAt": "2026-11-24",
   "images": {
     "cover": {
-      "src": "/assets/img/poems/jueju-huangli-story.jpg",
-      "width": 2560,
-      "height": 1440,
-      "alt": "《绝句》四格分镜：坐在窗前、近处有鸟、远处有雪、门前有船",
+      "src": "/assets/img/poems/jueju-huangli-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《绝句》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true
     }

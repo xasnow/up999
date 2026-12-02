@@ -624,5 +624,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1206
+  "no": 1206,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/lushanyao-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《庐山谣寄卢侍御虚舟》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

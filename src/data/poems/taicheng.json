@@ -9,7 +9,12 @@
   "form": "七言绝句",
   "authorId": "weizhuang",
   "gradeBand": "ext",
-  "tags": ["怀古", "七言绝句", "柳", "烟雨"],
+  "tags": [
+    "怀古",
+    "七言绝句",
+    "柳",
+    "烟雨"
+  ],
   "difficulty": 3,
   "writtenYear": 887,
   "writtenLabel": "约公元 887 年（韦庄 52 岁，客游江南，途经金陵，凭吊六朝遗迹）",
@@ -20,25 +25,64 @@
   "lines": [
     {
       "text": "江雨霏霏江草齐，",
-      "pinyin": ["jiāng", "yǔ", "fēi", "fēi", "jiāng", "cǎo", "qí"],
+      "pinyin": [
+        "jiāng",
+        "yǔ",
+        "fēi",
+        "fēi",
+        "jiāng",
+        "cǎo",
+        "qí"
+      ],
       "translation": "江上细雨蒙蒙，江边青草长得齐整，",
-      "noteIds": ["n-feifei"]
+      "noteIds": [
+        "n-feifei"
+      ]
     },
     {
       "text": "六朝如梦鸟空啼。",
-      "pinyin": ["liù", "cháo", "rú", "mèng", "niǎo", "kōng", "tí"],
+      "pinyin": [
+        "liù",
+        "cháo",
+        "rú",
+        "mèng",
+        "niǎo",
+        "kōng",
+        "tí"
+      ],
       "translation": "六个朝代像梦一样过去，只剩鸟儿白白地啼叫。",
-      "noteIds": ["n-liuchao", "n-kong"]
+      "noteIds": [
+        "n-liuchao",
+        "n-kong"
+      ]
     },
     {
       "text": "无情最是台城柳，",
-      "pinyin": ["wú", "qíng", "zuì", "shì", "tái", "chéng", "liǔ"],
+      "pinyin": [
+        "wú",
+        "qíng",
+        "zuì",
+        "shì",
+        "tái",
+        "chéng",
+        "liǔ"
+      ],
       "translation": "最无情的要数台城的杨柳，",
-      "noteIds": ["n-taicheng"]
+      "noteIds": [
+        "n-taicheng"
+      ]
     },
     {
       "text": "依旧烟笼十里堤。",
-      "pinyin": ["yī", "jiù", "yān", "lóng", "shí", "lǐ", "dī"],
+      "pinyin": [
+        "yī",
+        "jiù",
+        "yān",
+        "lóng",
+        "shí",
+        "lǐ",
+        "dī"
+      ],
       "translation": "还像从前一样，如烟的绿意笼罩着十里长堤。",
       "noteIds": []
     }
@@ -107,8 +151,21 @@
       "reason": "“烟笼”是像烟雾一样笼罩，读 lóng。"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1031
+  "no": 1031,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/taicheng-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《台城》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

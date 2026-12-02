@@ -157,5 +157,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1228
+  "no": 1228,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/changxinqiuqi-san-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《长信秋词·其三》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

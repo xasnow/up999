@@ -9,7 +9,12 @@
   "form": "五言律诗",
   "authorId": "weiyingwu",
   "gradeBand": "ext",
-  "tags": ["送别", "五言律诗", "暮雨", "长江"],
+  "tags": [
+    "送别",
+    "五言律诗",
+    "暮雨",
+    "长江"
+  ],
   "difficulty": 3,
   "writtenYear": 784,
   "writtenLabel": "约公元 784 年（韦应物 47 岁，任滁州刺史期间，在江边冒雨送别友人李胄）",
@@ -22,51 +27,111 @@
   "lines": [
     {
       "text": "楚江微雨里，",
-      "pinyin": ["chǔ", "jiāng", "wēi", "yǔ", "lǐ"],
+      "pinyin": [
+        "chǔ",
+        "jiāng",
+        "wēi",
+        "yǔ",
+        "lǐ"
+      ],
       "translation": "细雨笼罩着楚地的江面，",
-      "noteIds": ["n-chujiang"]
+      "noteIds": [
+        "n-chujiang"
+      ]
     },
     {
       "text": "建业暮钟时。",
-      "pinyin": ["jiàn", "yè", "mù", "zhōng", "shí"],
+      "pinyin": [
+        "jiàn",
+        "yè",
+        "mù",
+        "zhōng",
+        "shí"
+      ],
       "translation": "建业城传来傍晚的钟声。",
-      "noteIds": ["n-jianye"]
+      "noteIds": [
+        "n-jianye"
+      ]
     },
     {
       "text": "漠漠帆来重，",
-      "pinyin": ["mò", "mò", "fān", "lái", "zhòng"],
+      "pinyin": [
+        "mò",
+        "mò",
+        "fān",
+        "lái",
+        "zhòng"
+      ],
       "translation": "水汽迷蒙，船帆被雨打湿显得沉重，",
-      "noteIds": ["n-momo"]
+      "noteIds": [
+        "n-momo"
+      ]
     },
     {
       "text": "冥冥鸟去迟。",
-      "pinyin": ["míng", "míng", "niǎo", "qù", "chí"],
+      "pinyin": [
+        "míng",
+        "míng",
+        "niǎo",
+        "qù",
+        "chí"
+      ],
       "translation": "天色昏暗，鸟儿冒雨飞得很迟缓。",
-      "noteIds": ["n-mingming"]
+      "noteIds": [
+        "n-mingming"
+      ]
     },
     {
       "text": "海门深不见，",
-      "pinyin": ["hǎi", "mén", "shēn", "bù", "jiàn"],
+      "pinyin": [
+        "hǎi",
+        "mén",
+        "shēn",
+        "bù",
+        "jiàn"
+      ],
       "translation": "海门远在深处，望也望不见，",
-      "noteIds": ["n-haimen"]
+      "noteIds": [
+        "n-haimen"
+      ]
     },
     {
       "text": "浦树远含滋。",
-      "pinyin": ["pǔ", "shù", "yuǎn", "hán", "zī"],
+      "pinyin": [
+        "pǔ",
+        "shù",
+        "yuǎn",
+        "hán",
+        "zī"
+      ],
       "translation": "岸边的树隔着水汽，含着蒙蒙的湿气。",
       "noteIds": []
     },
     {
       "text": "相送情无限，",
-      "pinyin": ["xiāng", "sòng", "qíng", "wú", "xiàn"],
+      "pinyin": [
+        "xiāng",
+        "sòng",
+        "qíng",
+        "wú",
+        "xiàn"
+      ],
       "translation": "送别的情意没有尽头，",
       "noteIds": []
     },
     {
       "text": "沾襟比散丝。",
-      "pinyin": ["zhān", "jīn", "bǐ", "sǎn", "sī"],
+      "pinyin": [
+        "zhān",
+        "jīn",
+        "bǐ",
+        "sǎn",
+        "sī"
+      ],
       "translation": "泪水沾湿衣襟，就像散乱的雨丝。",
-      "noteIds": ["n-sansi"]
+      "noteIds": [
+        "n-sansi"
+      ]
     }
   ],
   "notes": [
@@ -152,7 +217,20 @@
       "standard": "不要读成 fǔ"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "status": "published",
-  "updatedAt": "2026-11-26"
+  "updatedAt": "2026-11-26",
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/fudemonyu-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《赋得暮雨送李胄》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

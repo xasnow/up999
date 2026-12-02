@@ -26,27 +26,66 @@
   "lines": [
     {
       "text": "乘兴南游不戒严，",
-      "pinyin": ["chéng", "xìng", "nán", "yóu", "bù", "jiè", "yán"],
+      "pinyin": [
+        "chéng",
+        "xìng",
+        "nán",
+        "yóu",
+        "bù",
+        "jiè",
+        "yán"
+      ],
       "translation": "隋炀帝乘着兴致南下游玩，沿途竟不加戒备。",
-      "noteIds": ["n-jieyan"]
+      "noteIds": [
+        "n-jieyan"
+      ]
     },
     {
       "text": "九重谁省谏书函。",
-      "pinyin": ["jiǔ", "chóng", "shuí", "xǐng", "jiàn", "shū", "hán"],
+      "pinyin": [
+        "jiǔ",
+        "chóng",
+        "shuí",
+        "xǐng",
+        "jiàn",
+        "shū",
+        "hán"
+      ],
       "translation": "深宫里的他，谁来理会大臣递上的谏书？",
-      "noteIds": ["n-jiuchong", "n-sheng"]
+      "noteIds": [
+        "n-jiuchong",
+        "n-sheng"
+      ]
     },
     {
       "text": "春风举国裁宫锦，",
-      "pinyin": ["chūn", "fēng", "jǔ", "guó", "cái", "gōng", "jǐn"],
+      "pinyin": [
+        "chūn",
+        "fēng",
+        "jǔ",
+        "guó",
+        "cái",
+        "gōng",
+        "jǐn"
+      ],
       "translation": "春风里，全国上下都在裁剪华美的宫锦。",
       "noteIds": []
     },
     {
       "text": "半作障泥半作帆。",
-      "pinyin": ["bàn", "zuò", "zhàng", "ní", "bàn", "zuò", "fān"],
+      "pinyin": [
+        "bàn",
+        "zuò",
+        "zhàng",
+        "ní",
+        "bàn",
+        "zuò",
+        "fān"
+      ],
       "translation": "一半做了马身上的障泥，一半做了船上的风帆。",
-      "noteIds": ["n-zhangni"]
+      "noteIds": [
+        "n-zhangni"
+      ]
     }
   ],
   "notes": [
@@ -118,5 +157,15 @@
     "《唐诗三百首》"
   ],
   "status": "published",
-  "updatedAt": "2026-11-26"
+  "updatedAt": "2026-11-26",
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/suigong-jue-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《隋宫》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

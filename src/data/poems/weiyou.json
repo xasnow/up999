@@ -26,27 +26,68 @@
   "lines": [
     {
       "text": "为有云屏无限娇，",
-      "pinyin": ["wèi", "yǒu", "yún", "píng", "wú", "xiàn", "jiāo"],
+      "pinyin": [
+        "wèi",
+        "yǒu",
+        "yún",
+        "píng",
+        "wú",
+        "xiàn",
+        "jiāo"
+      ],
       "translation": "因为家有云母屏风，少妇无比娇美，",
-      "noteIds": ["n-yunping"]
+      "noteIds": [
+        "n-yunping"
+      ]
     },
     {
       "text": "凤城寒尽怕春宵。",
-      "pinyin": ["fèng", "chéng", "hán", "jìn", "pà", "chūn", "xiāo"],
+      "pinyin": [
+        "fèng",
+        "chéng",
+        "hán",
+        "jìn",
+        "pà",
+        "chūn",
+        "xiāo"
+      ],
       "translation": "长安城中寒意刚尽，她却害怕起春夜来。",
-      "noteIds": ["n-fengcheng"]
+      "noteIds": [
+        "n-fengcheng"
+      ]
     },
     {
       "text": "无端嫁得金龟婿，",
-      "pinyin": ["wú", "duān", "jià", "dé", "jīn", "guī", "xù"],
+      "pinyin": [
+        "wú",
+        "duān",
+        "jià",
+        "dé",
+        "jīn",
+        "guī",
+        "xù"
+      ],
       "translation": "没来由嫁了个佩金龟袋的高官夫婿，",
-      "noteIds": ["n-wuduan", "n-jingui"]
+      "noteIds": [
+        "n-wuduan",
+        "n-jingui"
+      ]
     },
     {
       "text": "辜负香衾事早朝。",
-      "pinyin": ["gū", "fù", "xiāng", "qīn", "shì", "zǎo", "cháo"],
+      "pinyin": [
+        "gū",
+        "fù",
+        "xiāng",
+        "qīn",
+        "shì",
+        "zǎo",
+        "cháo"
+      ],
       "translation": "天天抛下香暖的被褥，赶去宫中上早朝。",
-      "noteIds": ["n-xiangqin"]
+      "noteIds": [
+        "n-xiangqin"
+      ]
     }
   ],
   "notes": [
@@ -124,5 +165,15 @@
     "《唐诗三百首》"
   ],
   "status": "published",
-  "updatedAt": "2026-11-26"
+  "updatedAt": "2026-11-26",
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/weiyou-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《为有》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

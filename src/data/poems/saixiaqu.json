@@ -156,10 +156,10 @@
   "updatedAt": "2026-11-24",
   "images": {
     "cover": {
-      "src": "/assets/img/poems/saixiaqu-story.jpg",
-      "width": 2560,
-      "height": 1440,
-      "alt": "《塞下曲》四格分镜：黑夜雁飞、趁夜逃走、准备追赶、大雪满弓刀",
+      "src": "/assets/img/poems/saixiaqu-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《塞下曲》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true
     }

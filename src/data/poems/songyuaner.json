@@ -166,10 +166,10 @@
   "updatedAt": "2026-11-24",
   "images": {
     "cover": {
-      "src": "/assets/img/poems/songyuaner-story.jpg",
-      "width": 2560,
-      "height": 1440,
-      "alt": "《送元二使安西》四格分镜：雨后的早晨、柳树青青、再喝一杯、一路保重",
+      "src": "/assets/img/poems/songyuaner-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《送元二使安西》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true
     }

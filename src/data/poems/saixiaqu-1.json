@@ -9,7 +9,12 @@
   "form": "五言乐府",
   "authorId": "lulun",
   "gradeBand": "ext",
-  "tags": ["边塞", "五言乐府", "大雕", "军旗"],
+  "tags": [
+    "边塞",
+    "五言乐府",
+    "大雕",
+    "军旗"
+  ],
   "difficulty": 3,
   "writtenYear": 790,
   "writtenLabel": "约公元 790 年（卢纶 51 岁，在军幕中写成《塞下曲》组诗第一首）",
@@ -20,25 +25,56 @@
   "lines": [
     {
       "text": "鹫翎金仆姑，",
-      "pinyin": ["jiù", "líng", "jīn", "pú", "gū"],
+      "pinyin": [
+        "jiù",
+        "líng",
+        "jīn",
+        "pú",
+        "gū"
+      ],
       "translation": "将军的箭尾插着大雕的羽毛，那是好箭“金仆姑”。",
-      "noteIds": ["n-jiuling", "n-jinpugu"]
+      "noteIds": [
+        "n-jiuling",
+        "n-jinpugu"
+      ]
     },
     {
       "text": "燕尾绣蝥弧。",
-      "pinyin": ["yàn", "wěi", "xiù", "máo", "hú"],
+      "pinyin": [
+        "yàn",
+        "wěi",
+        "xiù",
+        "máo",
+        "hú"
+      ],
       "translation": "军旗绣着花纹，飘起来像燕子的尾巴。",
-      "noteIds": ["n-maohu"]
+      "noteIds": [
+        "n-maohu"
+      ]
     },
     {
       "text": "独立扬新令，",
-      "pinyin": ["dú", "lì", "yáng", "xīn", "lìng"],
+      "pinyin": [
+        "dú",
+        "lì",
+        "yáng",
+        "xīn",
+        "lìng"
+      ],
       "translation": "将军独立阵前，发布出征的新命令，",
-      "noteIds": ["n-yang"]
+      "noteIds": [
+        "n-yang"
+      ]
     },
     {
       "text": "千营共一呼。",
-      "pinyin": ["qiān", "yíng", "gòng", "yī", "hū"],
+      "pinyin": [
+        "qiān",
+        "yíng",
+        "gòng",
+        "yī",
+        "hū"
+      ],
       "translation": "上千座军营的士兵齐声呐喊，声音震天。",
       "noteIds": []
     }
@@ -107,8 +143,21 @@
       "standard": "不要读成 móu"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "no": 1260,
   "status": "published",
-  "updatedAt": "2026-11-26"
+  "updatedAt": "2026-11-26",
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/saixiaqu-1-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《塞下曲·鹫翎金仆姑》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

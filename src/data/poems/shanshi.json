@@ -26,121 +26,291 @@
   "lines": [
     {
       "text": "山石荦确行径微，",
-      "pinyin": ["shān", "shí", "luò", "què", "xíng", "jìng", "wēi"],
+      "pinyin": [
+        "shān",
+        "shí",
+        "luò",
+        "què",
+        "xíng",
+        "jìng",
+        "wēi"
+      ],
       "translation": "山石嶙峋不平，山路又窄又险，",
-      "noteIds": ["n-luoque"]
+      "noteIds": [
+        "n-luoque"
+      ]
     },
     {
       "text": "黄昏到寺蝙蝠飞。",
-      "pinyin": ["huáng", "hūn", "dào", "sì", "biān", "fú", "fēi"],
+      "pinyin": [
+        "huáng",
+        "hūn",
+        "dào",
+        "sì",
+        "biān",
+        "fú",
+        "fēi"
+      ],
       "translation": "黄昏时赶到寺庙，蝙蝠正飞来飞去。",
       "noteIds": []
     },
     {
       "text": "升堂坐阶新雨足，",
-      "pinyin": ["shēng", "táng", "zuò", "jiē", "xīn", "yǔ", "zú"],
+      "pinyin": [
+        "shēng",
+        "táng",
+        "zuò",
+        "jiē",
+        "xīn",
+        "yǔ",
+        "zú"
+      ],
       "translation": "走进佛堂，坐在台阶上，一场新雨刚下透，",
       "noteIds": []
     },
     {
       "text": "芭蕉叶大栀子肥。",
-      "pinyin": ["bā", "jiāo", "yè", "dà", "zhī", "zi", "féi"],
+      "pinyin": [
+        "bā",
+        "jiāo",
+        "yè",
+        "dà",
+        "zhī",
+        "zi",
+        "féi"
+      ],
       "translation": "芭蕉叶子大大的，栀子花开得又肥又亮。",
-      "noteIds": ["n-zhike"]
+      "noteIds": [
+        "n-zhike"
+      ]
     },
     {
       "text": "僧言古壁佛画好，",
-      "pinyin": ["sēng", "yán", "gǔ", "bì", "fó", "huà", "hǎo"],
+      "pinyin": [
+        "sēng",
+        "yán",
+        "gǔ",
+        "bì",
+        "fó",
+        "huà",
+        "hǎo"
+      ],
       "translation": "僧人说古壁上的佛像画画得真好，",
       "noteIds": []
     },
     {
       "text": "以火来照所见稀。",
-      "pinyin": ["yǐ", "huǒ", "lái", "zhào", "suǒ", "jiàn", "xī"],
+      "pinyin": [
+        "yǐ",
+        "huǒ",
+        "lái",
+        "zhào",
+        "suǒ",
+        "jiàn",
+        "xī"
+      ],
       "translation": "点起火把来照，能看见的已经不多。",
       "noteIds": []
     },
     {
       "text": "铺床拂席置羹饭，",
-      "pinyin": ["pū", "chuáng", "fú", "xí", "zhì", "gēng", "fàn"],
+      "pinyin": [
+        "pū",
+        "chuáng",
+        "fú",
+        "xí",
+        "zhì",
+        "gēng",
+        "fàn"
+      ],
       "translation": "和尚铺好床、拂净席子，摆上简单的饭菜，",
       "noteIds": []
     },
     {
       "text": "疏粝亦足饱我饥。",
-      "pinyin": ["shū", "lì", "yì", "zú", "bǎo", "wǒ", "jī"],
+      "pinyin": [
+        "shū",
+        "lì",
+        "yì",
+        "zú",
+        "bǎo",
+        "wǒ",
+        "jī"
+      ],
       "translation": "粗茶淡饭也足够填饱我的肚子。",
-      "noteIds": ["n-shuli"]
+      "noteIds": [
+        "n-shuli"
+      ]
     },
     {
       "text": "夜深静卧百虫绝，",
-      "pinyin": ["yè", "shēn", "jìng", "wò", "bǎi", "chóng", "jué"],
+      "pinyin": [
+        "yè",
+        "shēn",
+        "jìng",
+        "wò",
+        "bǎi",
+        "chóng",
+        "jué"
+      ],
       "translation": "夜深了，静静躺下，各种虫鸣都停了，",
       "noteIds": []
     },
     {
       "text": "清月出岭光入扉。",
-      "pinyin": ["qīng", "yuè", "chū", "lǐng", "guāng", "rù", "fēi"],
+      "pinyin": [
+        "qīng",
+        "yuè",
+        "chū",
+        "lǐng",
+        "guāng",
+        "rù",
+        "fēi"
+      ],
       "translation": "一轮清亮的月亮翻出山岭，月光照进窗户。",
       "noteIds": []
     },
     {
       "text": "天明独去无道路，",
-      "pinyin": ["tiān", "míng", "dú", "qù", "wú", "dào", "lù"],
+      "pinyin": [
+        "tiān",
+        "míng",
+        "dú",
+        "qù",
+        "wú",
+        "dào",
+        "lù"
+      ],
       "translation": "天亮时独自出发，看不清哪是道路，",
       "noteIds": []
     },
     {
       "text": "出入高下穷烟霏。",
-      "pinyin": ["chū", "rù", "gāo", "xià", "qióng", "yān", "fēi"],
+      "pinyin": [
+        "chū",
+        "rù",
+        "gāo",
+        "xià",
+        "qióng",
+        "yān",
+        "fēi"
+      ],
       "translation": "在高低起伏的山雾里，走遍了没走过的路。",
       "noteIds": []
     },
     {
       "text": "山红涧碧纷烂漫，",
-      "pinyin": ["shān", "hóng", "jiàn", "bì", "fēn", "làn", "màn"],
+      "pinyin": [
+        "shān",
+        "hóng",
+        "jiàn",
+        "bì",
+        "fēn",
+        "làn",
+        "màn"
+      ],
       "translation": "山上红花、涧边绿草，一片绚烂，",
       "noteIds": []
     },
     {
       "text": "时见松枥皆十围。",
-      "pinyin": ["shí", "jiàn", "sōng", "lì", "jiē", "shí", "wéi"],
+      "pinyin": [
+        "shí",
+        "jiàn",
+        "sōng",
+        "lì",
+        "jiē",
+        "shí",
+        "wéi"
+      ],
       "translation": "一路上常看见合抱粗的松树和枥树。",
-      "noteIds": ["n-shili"]
+      "noteIds": [
+        "n-shili"
+      ]
     },
     {
       "text": "当流赤足踏涧石，",
-      "pinyin": ["dāng", "liú", "chì", "zú", "tà", "jiàn", "shí"],
+      "pinyin": [
+        "dāng",
+        "liú",
+        "chì",
+        "zú",
+        "tà",
+        "jiàn",
+        "shí"
+      ],
       "translation": "遇到溪流，就光着脚踩在涧中的石头上，",
       "noteIds": []
     },
     {
       "text": "水声激激风吹衣。",
-      "pinyin": ["shuǐ", "shēng", "jī", "jī", "fēng", "chuī", "yī"],
+      "pinyin": [
+        "shuǐ",
+        "shēng",
+        "jī",
+        "jī",
+        "fēng",
+        "chuī",
+        "yī"
+      ],
       "translation": "水声哗哗作响，山风吹动衣裳。",
       "noteIds": []
     },
     {
       "text": "人生如此自可乐，",
-      "pinyin": ["rén", "shēng", "rú", "cǐ", "zì", "kě", "lè"],
+      "pinyin": [
+        "rén",
+        "shēng",
+        "rú",
+        "cǐ",
+        "zì",
+        "kě",
+        "lè"
+      ],
       "translation": "人生能这样自在，本来就有无穷的乐趣，",
       "noteIds": []
     },
     {
       "text": "岂必局束为人鞿？",
-      "pinyin": ["qǐ", "bì", "jú", "shù", "wéi", "rén", "jī"],
+      "pinyin": [
+        "qǐ",
+        "bì",
+        "jú",
+        "shù",
+        "wéi",
+        "rén",
+        "jī"
+      ],
       "translation": "何必受拘束，被人像马一样套上缰绳呢？",
-      "noteIds": ["n-ji"]
+      "noteIds": [
+        "n-ji"
+      ]
     },
     {
       "text": "嗟哉吾党二三子，",
-      "pinyin": ["jiē", "zāi", "wú", "dǎng", "èr", "sān", "zǐ"],
+      "pinyin": [
+        "jiē",
+        "zāi",
+        "wú",
+        "dǎng",
+        "èr",
+        "sān",
+        "zǐ"
+      ],
       "translation": "唉，我的几位志同道合的朋友啊，",
       "noteIds": []
     },
     {
       "text": "安得至老不更归。",
-      "pinyin": ["ān", "dé", "zhì", "lǎo", "bù", "gèng", "guī"],
+      "pinyin": [
+        "ān",
+        "dé",
+        "zhì",
+        "lǎo",
+        "bù",
+        "gèng",
+        "guī"
+      ],
       "translation": "怎样才能到老都待在这里，不再回到尘世中去。",
       "noteIds": []
     }
@@ -228,5 +398,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1223
+  "no": 1223,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/shanshi-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《山石》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

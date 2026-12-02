@@ -220,5 +220,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1226
+  "no": 1226,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/saishangqu-chanmingkongsanglin-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《塞上曲·蝉鸣空桑林》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

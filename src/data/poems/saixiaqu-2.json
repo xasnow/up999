@@ -9,7 +9,12 @@
   "form": "五言乐府",
   "authorId": "lulun",
   "gradeBand": "ext",
-  "tags": ["边塞", "五言乐府", "夜风", "猛虎"],
+  "tags": [
+    "边塞",
+    "五言乐府",
+    "夜风",
+    "猛虎"
+  ],
   "difficulty": 3,
   "writtenYear": 790,
   "writtenLabel": "约公元 790 年（卢纶 51 岁，《塞下曲》组诗第二首，写将军夜里射虎）",
@@ -20,27 +25,60 @@
   "lines": [
     {
       "text": "林暗草惊风，",
-      "pinyin": ["lín", "àn", "cǎo", "jīng", "fēng"],
+      "pinyin": [
+        "lín",
+        "àn",
+        "cǎo",
+        "jīng",
+        "fēng"
+      ],
       "translation": "黑暗的树林里风吹草动，草像受惊一样乱晃，",
-      "noteIds": ["n-caojingfeng"]
+      "noteIds": [
+        "n-caojingfeng"
+      ]
     },
     {
       "text": "将军夜引弓。",
-      "pinyin": ["jiāng", "jūn", "yè", "yǐn", "gōng"],
+      "pinyin": [
+        "jiāng",
+        "jūn",
+        "yè",
+        "yǐn",
+        "gōng"
+      ],
       "translation": "将军以为有猛虎，连夜拉弓射箭。",
-      "noteIds": ["n-yin"]
+      "noteIds": [
+        "n-yin"
+      ]
     },
     {
       "text": "平明寻白羽，",
-      "pinyin": ["píng", "míng", "xún", "bái", "yǔ"],
+      "pinyin": [
+        "píng",
+        "míng",
+        "xún",
+        "bái",
+        "yǔ"
+      ],
       "translation": "天刚亮时去寻找那支白羽箭，",
-      "noteIds": ["n-pingming", "n-baiyu"]
+      "noteIds": [
+        "n-pingming",
+        "n-baiyu"
+      ]
     },
     {
       "text": "没在石棱中。",
-      "pinyin": ["mò", "zài", "shí", "léng", "zhōng"],
+      "pinyin": [
+        "mò",
+        "zài",
+        "shí",
+        "léng",
+        "zhōng"
+      ],
       "translation": "箭已经深深扎进了石头的棱缝里。",
-      "noteIds": ["n-shileng"]
+      "noteIds": [
+        "n-shileng"
+      ]
     }
   ],
   "notes": [
@@ -114,8 +152,21 @@
       "standard": "不要读成 líng"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "no": 1261,
   "status": "published",
-  "updatedAt": "2026-11-26"
+  "updatedAt": "2026-11-26",
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/saixiaqu-2-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《塞下曲·林暗草惊风》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

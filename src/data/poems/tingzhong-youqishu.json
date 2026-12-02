@@ -10,7 +10,11 @@
   "authorId": "gushishijiu",
   "gradeBand": "ext",
   "difficulty": 3,
-  "tags": ["思念", "五言古诗", "花开"],
+  "tags": [
+    "思念",
+    "五言古诗",
+    "花开"
+  ],
   "writtenYear": 180,
   "writtenLabel": "东汉末年（《古诗十九首》之一）",
   "orderInAuthor": 4,
@@ -20,51 +24,115 @@
   "lines": [
     {
       "text": "庭中有奇树，",
-      "pinyin": ["tíng", "zhōng", "yǒu", "qí", "shù"],
+      "pinyin": [
+        "tíng",
+        "zhōng",
+        "yǒu",
+        "qí",
+        "shù"
+      ],
       "translation": "庭院里长着一棵美好的树，",
-      "noteIds": ["n-qishu"]
+      "noteIds": [
+        "n-qishu"
+      ]
     },
     {
       "text": "绿叶发华滋。",
-      "pinyin": ["lǜ", "yè", "fā", "huā", "zī"],
+      "pinyin": [
+        "lǜ",
+        "yè",
+        "fā",
+        "huā",
+        "zī"
+      ],
       "translation": "绿叶间开出繁盛的花朵。",
-      "noteIds": ["n-fahuazi"]
+      "noteIds": [
+        "n-fahuazi"
+      ]
     },
     {
       "text": "攀条折其荣，",
-      "pinyin": ["pān", "tiáo", "zhé", "qí", "róng"],
+      "pinyin": [
+        "pān",
+        "tiáo",
+        "zhé",
+        "qí",
+        "róng"
+      ],
       "translation": "我攀着枝条，折下一枝花，",
-      "noteIds": ["n-rong"]
+      "noteIds": [
+        "n-rong"
+      ]
     },
     {
       "text": "将以遗所思。",
-      "pinyin": ["jiāng", "yǐ", "wèi", "suǒ", "sī"],
+      "pinyin": [
+        "jiāng",
+        "yǐ",
+        "wèi",
+        "suǒ",
+        "sī"
+      ],
       "translation": "想把它送给心里想念的人。",
-      "noteIds": ["n-wei"]
+      "noteIds": [
+        "n-wei"
+      ]
     },
     {
       "text": "馨香盈怀袖，",
-      "pinyin": ["xīn", "xiāng", "yíng", "huái", "xiù"],
+      "pinyin": [
+        "xīn",
+        "xiāng",
+        "yíng",
+        "huái",
+        "xiù"
+      ],
       "translation": "花的香气充满了衣襟和衣袖，",
-      "noteIds": ["n-xinxiang", "n-ying"]
+      "noteIds": [
+        "n-xinxiang",
+        "n-ying"
+      ]
     },
     {
       "text": "路远莫致之。",
-      "pinyin": ["lù", "yuǎn", "mò", "zhì", "zhī"],
+      "pinyin": [
+        "lù",
+        "yuǎn",
+        "mò",
+        "zhì",
+        "zhī"
+      ],
       "translation": "可是路途遥远，怎么也送不到他手中。",
-      "noteIds": ["n-zhi"]
+      "noteIds": [
+        "n-zhi"
+      ]
     },
     {
       "text": "此物何足贵？",
-      "pinyin": ["cǐ", "wù", "hé", "zú", "guì"],
+      "pinyin": [
+        "cǐ",
+        "wù",
+        "hé",
+        "zú",
+        "guì"
+      ],
       "translation": "这花有什么稀罕、值得珍贵呢？",
       "noteIds": []
     },
     {
       "text": "但感别经时。",
-      "pinyin": ["dàn", "gǎn", "bié", "jīng", "shí"],
+      "pinyin": [
+        "dàn",
+        "gǎn",
+        "bié",
+        "jīng",
+        "shí"
+      ],
       "translation": "只是离别太久了，见花更觉思念深。",
-      "noteIds": ["n-dan", "n-jingshi"]
+      "noteIds": [
+        "n-dan",
+        "n-jingshi"
+      ]
     }
   ],
   "notes": [
@@ -168,8 +236,21 @@
       "standard": "不要读成 qìng"
     }
   ],
-  "sources": ["《文选》", "《古诗十九首》"],
+  "sources": [
+    "《文选》",
+    "《古诗十九首》"
+  ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 3003
+  "no": 3003,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/tingzhong-youqishu-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《庭中有奇树》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

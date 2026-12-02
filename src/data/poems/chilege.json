@@ -162,8 +162,8 @@
   "images": {
     "cover": {
       "src": "/assets/img/poems/chilege-cover.jpg",
-      "width": 2240,
-      "height": 1680,
+      "width": 1120,
+      "height": 840,
       "alt": "《敕勒歌》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

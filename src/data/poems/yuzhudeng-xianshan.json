@@ -215,5 +215,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1089
+  "no": 1089,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/yuzhudeng-xianshan-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《与诸子登岘山》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

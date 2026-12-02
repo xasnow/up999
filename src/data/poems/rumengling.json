@@ -194,10 +194,10 @@
   "updatedAt": "2026-11-24",
   "images": {
     "cover": {
-      "src": "/assets/img/poems/rumengling-story.jpg",
-      "width": 2560,
-      "height": 1440,
-      "alt": "《如梦令·常记溪亭日暮》四格分镜：玩到日落、醉得迷路、误入荷丛、惊飞鸥鹭",
+      "src": "/assets/img/poems/rumengling-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《如梦令·常记溪亭日暮》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true
     }

@@ -134,10 +134,10 @@
   "pinyinNotes": [],
   "images": {
     "cover": {
-      "src": "/assets/img/poems/jingyesi-story.jpg",
-      "width": 2560,
-      "height": 1440,
-      "alt": "《静夜思》四格分镜：深夜睡不着、一片“白霜”、抬头看月、低头想家",
+      "src": "/assets/img/poems/jingyesi-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《静夜思》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true
     }

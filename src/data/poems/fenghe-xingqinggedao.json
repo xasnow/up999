@@ -256,5 +256,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1124
+  "no": 1124,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/fenghe-xingqinggedao-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《奉和圣制从蓬莱向兴庆阁道》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

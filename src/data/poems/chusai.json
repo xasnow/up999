@@ -166,10 +166,10 @@
   "updatedAt": "2026-11-26",
   "images": {
     "cover": {
-      "src": "/assets/img/poems/chusai-story.jpg",
-      "width": 2560,
-      "height": 1440,
-      "alt": "《出塞》四格分镜：边关的月亮、想起战士、盼望良将、边关安宁",
+      "src": "/assets/img/poems/chusai-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《出塞》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true
     }

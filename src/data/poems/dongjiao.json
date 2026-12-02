@@ -9,7 +9,12 @@
   "form": "五言古诗",
   "authorId": "weiyingwu",
   "gradeBand": "ext",
-  "tags": ["田园", "五言古诗", "春天", "杨柳"],
+  "tags": [
+    "田园",
+    "五言古诗",
+    "春天",
+    "杨柳"
+  ],
   "difficulty": 3,
   "writtenYear": 784,
   "writtenLabel": "约公元 784 年春（韦应物 47 岁，任滁州刺史，公务之余游城东郊外）",
@@ -21,75 +26,161 @@
   "lines": [
     {
       "text": "吏舍跼终年，",
-      "pinyin": ["lì", "shè", "jú", "zhōng", "nián"],
+      "pinyin": [
+        "lì",
+        "shè",
+        "jú",
+        "zhōng",
+        "nián"
+      ],
       "translation": "在官舍里拘束地待了一整年，",
-      "noteIds": ["n-ju"]
+      "noteIds": [
+        "n-ju"
+      ]
     },
     {
       "text": "出郊旷清曙。",
-      "pinyin": ["chū", "jiāo", "kuàng", "qīng", "shǔ"],
+      "pinyin": [
+        "chū",
+        "jiāo",
+        "kuàng",
+        "qīng",
+        "shǔ"
+      ],
       "translation": "清早走出城郊，顿时觉得开阔舒畅。",
-      "noteIds": ["n-shu"]
+      "noteIds": [
+        "n-shu"
+      ]
     },
     {
       "text": "杨柳散和风，",
-      "pinyin": ["yáng", "liǔ", "sàn", "hé", "fēng"],
+      "pinyin": [
+        "yáng",
+        "liǔ",
+        "sàn",
+        "hé",
+        "fēng"
+      ],
       "translation": "杨柳在和风里轻轻舒展，",
       "noteIds": []
     },
     {
       "text": "青山澹吾虑。",
-      "pinyin": ["qīng", "shān", "dàn", "wú", "lǜ"],
+      "pinyin": [
+        "qīng",
+        "shān",
+        "dàn",
+        "wú",
+        "lǜ"
+      ],
       "translation": "青山的颜色让我心中的思虑安静下来。",
-      "noteIds": ["n-dan"]
+      "noteIds": [
+        "n-dan"
+      ]
     },
     {
       "text": "依丛适自憩，",
-      "pinyin": ["yī", "cóng", "shì", "zì", "qì"],
+      "pinyin": [
+        "yī",
+        "cóng",
+        "shì",
+        "zì",
+        "qì"
+      ],
       "translation": "靠着树丛歇一歇，",
-      "noteIds": ["n-qi"]
+      "noteIds": [
+        "n-qi"
+      ]
     },
     {
       "text": "缘涧还复去。",
-      "pinyin": ["yuán", "jiàn", "huán", "fù", "qù"],
+      "pinyin": [
+        "yuán",
+        "jiàn",
+        "huán",
+        "fù",
+        "qù"
+      ],
       "translation": "又沿着山涧走，走了还想去。",
       "noteIds": []
     },
     {
       "text": "微雨霭芳原，",
-      "pinyin": ["wēi", "yǔ", "ǎi", "fāng", "yuán"],
+      "pinyin": [
+        "wēi",
+        "yǔ",
+        "ǎi",
+        "fāng",
+        "yuán"
+      ],
       "translation": "细雨的雾气笼罩着芬芳的原野，",
-      "noteIds": ["n-ai"]
+      "noteIds": [
+        "n-ai"
+      ]
     },
     {
       "text": "春鸠鸣何处。",
-      "pinyin": ["chūn", "jiū", "míng", "hé", "chù"],
+      "pinyin": [
+        "chūn",
+        "jiū",
+        "míng",
+        "hé",
+        "chù"
+      ],
       "translation": "不知从哪里传来斑鸠的鸣叫。",
       "noteIds": []
     },
     {
       "text": "乐幽心屡止，",
-      "pinyin": ["lè", "yōu", "xīn", "lǚ", "zhǐ"],
+      "pinyin": [
+        "lè",
+        "yōu",
+        "xīn",
+        "lǚ",
+        "zhǐ"
+      ],
       "translation": "喜欢这清幽的地方，心思几次想留下，",
       "noteIds": []
     },
     {
       "text": "遵事迹犹遽。",
-      "pinyin": ["zūn", "shì", "jì", "yóu", "jù"],
+      "pinyin": [
+        "zūn",
+        "shì",
+        "jì",
+        "yóu",
+        "jù"
+      ],
       "translation": "可公务在身，脚步还是匆匆。",
-      "noteIds": ["n-ju2"]
+      "noteIds": [
+        "n-ju2"
+      ]
     },
     {
       "text": "终罢斯结庐，",
-      "pinyin": ["zhōng", "bà", "sī", "jié", "lú"],
+      "pinyin": [
+        "zhōng",
+        "bà",
+        "sī",
+        "jié",
+        "lú"
+      ],
       "translation": "等最终辞了官，就在这里盖间小屋，",
       "noteIds": []
     },
     {
       "text": "慕陶直可庶。",
-      "pinyin": ["mù", "táo", "zhí", "kě", "shù"],
+      "pinyin": [
+        "mù",
+        "táo",
+        "zhí",
+        "kě",
+        "shù"
+      ],
       "translation": "学陶渊明归隐田园，这个愿望差不多能实现。",
-      "noteIds": ["n-shu2"]
+      "noteIds": [
+        "n-shu2"
+      ]
     }
   ],
   "notes": [
@@ -181,7 +272,20 @@
       "standard": "生僻字，注意读音"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "status": "published",
-  "updatedAt": "2026-11-26"
+  "updatedAt": "2026-11-26",
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/dongjiao-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《东郊》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

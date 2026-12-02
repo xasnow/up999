@@ -206,5 +206,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1074
+  "no": 1074,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/zhide-eryzai-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《至德二载，甫自京金光门出，西京左迁华州掾，与亲别，因出此门，有悲往事》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

@@ -25,63 +25,131 @@
   "lines": [
     {
       "text": "孤鸿海上来，",
-      "pinyin": ["gū", "hóng", "hǎi", "shàng", "lái"],
+      "pinyin": [
+        "gū",
+        "hóng",
+        "hǎi",
+        "shàng",
+        "lái"
+      ],
       "translation": "一只孤雁从大海那边飞来，",
       "noteIds": []
     },
     {
       "text": "池潢不敢顾。",
-      "pinyin": ["chí", "huáng", "bù", "gǎn", "gù"],
+      "pinyin": [
+        "chí",
+        "huáng",
+        "bù",
+        "gǎn",
+        "gù"
+      ],
       "translation": "连小小的池塘都不敢看一眼。",
-      "noteIds": ["n-huang"]
+      "noteIds": [
+        "n-huang"
+      ]
     },
     {
       "text": "侧见双翠鸟，",
-      "pinyin": ["cè", "jiàn", "shuāng", "cuì", "niǎo"],
+      "pinyin": [
+        "cè",
+        "jiàn",
+        "shuāng",
+        "cuì",
+        "niǎo"
+      ],
       "translation": "侧眼看见一对翠鸟，",
       "noteIds": []
     },
     {
       "text": "巢在三珠树。",
-      "pinyin": ["cháo", "zài", "sān", "zhū", "shù"],
+      "pinyin": [
+        "cháo",
+        "zài",
+        "sān",
+        "zhū",
+        "shù"
+      ],
       "translation": "把巢筑在华贵的三珠树上。",
       "noteIds": []
     },
     {
       "text": "矫矫珍木巅，",
-      "pinyin": ["jiǎo", "jiǎo", "zhēn", "mù", "diān"],
+      "pinyin": [
+        "jiǎo",
+        "jiǎo",
+        "zhēn",
+        "mù",
+        "diān"
+      ],
       "translation": "它们高高地站在珍贵树木的顶端，",
-      "noteIds": ["n-jiao"]
+      "noteIds": [
+        "n-jiao"
+      ]
     },
     {
       "text": "得无金丸惧？",
-      "pinyin": ["dé", "wú", "jīn", "wán", "jù"],
+      "pinyin": [
+        "dé",
+        "wú",
+        "jīn",
+        "wán",
+        "jù"
+      ],
       "translation": "难道不怕猎人的弹丸打过来吗？",
       "noteIds": []
     },
     {
       "text": "美服患人指，",
-      "pinyin": ["měi", "fú", "huàn", "rén", "zhǐ"],
+      "pinyin": [
+        "měi",
+        "fú",
+        "huàn",
+        "rén",
+        "zhǐ"
+      ],
       "translation": "穿太漂亮的衣服，会招人指指点点；",
       "noteIds": []
     },
     {
       "text": "高明逼神恶。",
-      "pinyin": ["gāo", "míng", "bī", "shén", "wù"],
+      "pinyin": [
+        "gāo",
+        "míng",
+        "bī",
+        "shén",
+        "wù"
+      ],
       "translation": "地位太高，连神明也会厌恨。",
-      "noteIds": ["n-wu"]
+      "noteIds": [
+        "n-wu"
+      ]
     },
     {
       "text": "今我游冥冥，",
-      "pinyin": ["jīn", "wǒ", "yóu", "míng", "míng"],
+      "pinyin": [
+        "jīn",
+        "wǒ",
+        "yóu",
+        "míng",
+        "míng"
+      ],
       "translation": "如今我翱翔在高远的天空，",
       "noteIds": []
     },
     {
       "text": "弋者何所慕。",
-      "pinyin": ["yì", "zhě", "hé", "suǒ", "mù"],
+      "pinyin": [
+        "yì",
+        "zhě",
+        "hé",
+        "suǒ",
+        "mù"
+      ],
       "translation": "射鸟的人又能把我怎样呢。",
-      "noteIds": ["n-yi"]
+      "noteIds": [
+        "n-yi"
+      ]
     }
   ],
   "notes": [
@@ -161,5 +229,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1195
+  "no": 1195,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/ganyu-1-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《感遇·其一》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

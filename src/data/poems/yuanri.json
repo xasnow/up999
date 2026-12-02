@@ -160,5 +160,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 113
+  "no": 113,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/yuanri-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《元日》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

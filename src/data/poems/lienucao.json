@@ -25,39 +25,81 @@
   "lines": [
     {
       "text": "梧桐相待老，",
-      "pinyin": ["wú", "tóng", "xiāng", "dài", "lǎo"],
+      "pinyin": [
+        "wú",
+        "tóng",
+        "xiāng",
+        "dài",
+        "lǎo"
+      ],
       "translation": "梧和桐两树相依，一同慢慢变老，",
       "noteIds": []
     },
     {
       "text": "鸳鸯会双死。",
-      "pinyin": ["yuān", "yāng", "huì", "shuāng", "sǐ"],
+      "pinyin": [
+        "yuān",
+        "yāng",
+        "huì",
+        "shuāng",
+        "sǐ"
+      ],
       "translation": "鸳鸯成双成对，终将一同死去。",
-      "noteIds": ["n-hui"]
+      "noteIds": [
+        "n-hui"
+      ]
     },
     {
       "text": "贞妇贵殉夫，",
-      "pinyin": ["zhēn", "nǚ", "guì", "xùn", "fū"],
+      "pinyin": [
+        "zhēn",
+        "nǚ",
+        "guì",
+        "xùn",
+        "fū"
+      ],
       "translation": "贞洁的妇人，贵在以身随夫而去，",
-      "noteIds": ["n-xun"]
+      "noteIds": [
+        "n-xun"
+      ]
     },
     {
       "text": "舍生亦如此。",
-      "pinyin": ["shě", "shēng", "yì", "rú", "cǐ"],
+      "pinyin": [
+        "shě",
+        "shēng",
+        "yì",
+        "rú",
+        "cǐ"
+      ],
       "translation": "舍弃生命，也像梧桐鸳鸯一样义无反顾。",
       "noteIds": []
     },
     {
       "text": "波澜誓不起，",
-      "pinyin": ["bō", "lán", "shì", "bù", "qǐ"],
+      "pinyin": [
+        "bō",
+        "lán",
+        "shì",
+        "bù",
+        "qǐ"
+      ],
       "translation": "我的心发誓再不起一点波澜，",
       "noteIds": []
     },
     {
       "text": "妾心古井水。",
-      "pinyin": ["qiè", "xīn", "gǔ", "jǐng", "shuǐ"],
+      "pinyin": [
+        "qiè",
+        "xīn",
+        "gǔ",
+        "jǐng",
+        "shuǐ"
+      ],
       "translation": "就像那口老井里的水，静静地不起纹。",
-      "noteIds": ["n-qie"]
+      "noteIds": [
+        "n-qie"
+      ]
     }
   ],
   "notes": [
@@ -125,5 +167,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1256
+  "no": 1256,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/lienucao-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《烈女操》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

@@ -25,25 +25,64 @@
   "lines": [
     {
       "text": "宣室求贤访逐臣，",
-      "pinyin": ["xuān", "shì", "qiú", "xián", "fǎng", "zhú", "chén"],
+      "pinyin": [
+        "xuān",
+        "shì",
+        "qiú",
+        "xián",
+        "fǎng",
+        "zhú",
+        "chén"
+      ],
       "translation": "汉文帝在宣室访求贤才，召见被放逐之臣。",
-      "noteIds": ["n-xuanshi"]
+      "noteIds": [
+        "n-xuanshi"
+      ]
     },
     {
       "text": "贾生才调更无伦。",
-      "pinyin": ["jiǎ", "shēng", "cái", "diào", "gèng", "wú", "lún"],
+      "pinyin": [
+        "jiǎ",
+        "shēng",
+        "cái",
+        "diào",
+        "gèng",
+        "wú",
+        "lún"
+      ],
       "translation": "贾谊的才华更是无与伦比。",
-      "noteIds": ["n-caidiao"]
+      "noteIds": [
+        "n-caidiao"
+      ]
     },
     {
       "text": "可怜夜半虚前席，",
-      "pinyin": ["kě", "lián", "yè", "bàn", "xū", "qián", "xí"],
+      "pinyin": [
+        "kě",
+        "lián",
+        "yè",
+        "bàn",
+        "xū",
+        "qián",
+        "xí"
+      ],
       "translation": "可惜谈到半夜，文帝只是空自把坐席向前挪近。",
-      "noteIds": ["n-xu", "n-qianxi"]
+      "noteIds": [
+        "n-xu",
+        "n-qianxi"
+      ]
     },
     {
       "text": "不问苍生问鬼神。",
-      "pinyin": ["bù", "wèn", "cāng", "shēng", "wèn", "guǐ", "shén"],
+      "pinyin": [
+        "bù",
+        "wèn",
+        "cāng",
+        "shēng",
+        "wèn",
+        "guǐ",
+        "shén"
+      ],
       "translation": "问的不是天下苍生，而是鬼神之事。",
       "noteIds": []
     }
@@ -112,5 +151,15 @@
     "《唐诗三百首》"
   ],
   "status": "published",
-  "updatedAt": "2026-11-26"
+  "updatedAt": "2026-11-26",
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/jiasheng-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《贾生》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

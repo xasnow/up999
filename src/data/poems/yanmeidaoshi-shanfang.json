@@ -221,5 +221,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1090
+  "no": 1090,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/yanmeidaoshi-shanfang-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《宴梅道士山房》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

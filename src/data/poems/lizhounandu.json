@@ -221,5 +221,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1157
+  "no": 1157,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/lizhounandu-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《利州南渡》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

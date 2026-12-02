@@ -9,7 +9,12 @@
   "form": "七言绝句",
   "authorId": "zhuqingyu",
   "gradeBand": "ext",
-  "tags": ["宫怨", "七言绝句", "鹦鹉", "庭院"],
+  "tags": [
+    "宫怨",
+    "七言绝句",
+    "鹦鹉",
+    "庭院"
+  ],
   "difficulty": 3,
   "writtenYear": 826,
   "writtenLabel": "约公元 826 年（朱庆馀 30 岁，进士及第前后，观察宫廷生活有感而作）",
@@ -20,27 +25,66 @@
   "lines": [
     {
       "text": "寂寂花时闭院门，",
-      "pinyin": ["jì", "jì", "huā", "shí", "bì", "yuàn", "mén"],
+      "pinyin": [
+        "jì",
+        "jì",
+        "huā",
+        "shí",
+        "bì",
+        "yuàn",
+        "mén"
+      ],
       "translation": "花开的时节，宫门却紧紧关着，四周冷冷清清。",
-      "noteIds": ["n-jijing"]
+      "noteIds": [
+        "n-jijing"
+      ]
     },
     {
       "text": "美人相并立琼轩。",
-      "pinyin": ["měi", "rén", "xiāng", "bìng", "lì", "qióng", "xuān"],
+      "pinyin": [
+        "měi",
+        "rén",
+        "xiāng",
+        "bìng",
+        "lì",
+        "qióng",
+        "xuān"
+      ],
       "translation": "几位宫女并排站在华美的长廊边。",
-      "noteIds": ["n-xiangbing", "n-qiongxuan"]
+      "noteIds": [
+        "n-xiangbing",
+        "n-qiongxuan"
+      ]
     },
     {
       "text": "含情欲说宫中事，",
-      "pinyin": ["hán", "qíng", "yù", "shuō", "gōng", "zhōng", "shì"],
+      "pinyin": [
+        "hán",
+        "qíng",
+        "yù",
+        "shuō",
+        "gōng",
+        "zhōng",
+        "shì"
+      ],
       "translation": "她们满含心事，想说说宫里的苦闷。",
       "noteIds": []
     },
     {
       "text": "鹦鹉前头不敢言。",
-      "pinyin": ["yīng", "wǔ", "qián", "tóu", "bù", "gǎn", "yán"],
+      "pinyin": [
+        "yīng",
+        "wǔ",
+        "qián",
+        "tóu",
+        "bù",
+        "gǎn",
+        "yán"
+      ],
       "translation": "可是在鹦鹉面前，怕被它学舌传出去，谁也不敢开口。",
-      "noteIds": ["n-yingwu"]
+      "noteIds": [
+        "n-yingwu"
+      ]
     }
   ],
   "notes": [
@@ -107,8 +151,21 @@
       "reason": "琼是美玉，轩是有窗的长廊，两字合指华美的廊子。"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1015
+  "no": 1015,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/gongzhongci-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《宫中词》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

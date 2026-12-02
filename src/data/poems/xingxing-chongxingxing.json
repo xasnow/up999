@@ -10,7 +10,11 @@
   "authorId": "gushishijiu",
   "gradeBand": "ext",
   "difficulty": 3,
-  "tags": ["思念", "五言古诗", "天涯"],
+  "tags": [
+    "思念",
+    "五言古诗",
+    "天涯"
+  ],
   "writtenYear": 180,
   "writtenLabel": "东汉末年（《古诗十九首》之一）",
   "orderInAuthor": 2,
@@ -21,99 +25,223 @@
   "lines": [
     {
       "text": "行行重行行，",
-      "pinyin": ["xíng", "xíng", "chóng", "xíng", "xíng"],
+      "pinyin": [
+        "xíng",
+        "xíng",
+        "chóng",
+        "xíng",
+        "xíng"
+      ],
       "translation": "走啊走啊，走了一程又一程，",
-      "noteIds": ["n-chong"]
+      "noteIds": [
+        "n-chong"
+      ]
     },
     {
       "text": "与君生别离。",
-      "pinyin": ["yǔ", "jūn", "shēng", "bié", "lí"],
+      "pinyin": [
+        "yǔ",
+        "jūn",
+        "shēng",
+        "bié",
+        "lí"
+      ],
       "translation": "和你活生生地分离。",
-      "noteIds": ["n-shengbieli"]
+      "noteIds": [
+        "n-shengbieli"
+      ]
     },
     {
       "text": "相去万余里，",
-      "pinyin": ["xiāng", "qù", "wàn", "yú", "lǐ"],
+      "pinyin": [
+        "xiāng",
+        "qù",
+        "wàn",
+        "yú",
+        "lǐ"
+      ],
       "translation": "彼此相隔一万多里，",
-      "noteIds": ["n-xiangqu"]
+      "noteIds": [
+        "n-xiangqu"
+      ]
     },
     {
       "text": "各在天一涯。",
-      "pinyin": ["gè", "zài", "tiān", "yī", "yá"],
+      "pinyin": [
+        "gè",
+        "zài",
+        "tiān",
+        "yī",
+        "yá"
+      ],
       "translation": "各自在天的这一边和那一边。",
-      "noteIds": ["n-ya"]
+      "noteIds": [
+        "n-ya"
+      ]
     },
     {
       "text": "道路阻且长，",
-      "pinyin": ["dào", "lù", "zǔ", "qiě", "cháng"],
+      "pinyin": [
+        "dào",
+        "lù",
+        "zǔ",
+        "qiě",
+        "cháng"
+      ],
       "translation": "道路艰险阻隔，又那样漫长，",
-      "noteIds": ["n-zu"]
+      "noteIds": [
+        "n-zu"
+      ]
     },
     {
       "text": "会面安可知？",
-      "pinyin": ["huì", "miàn", "ān", "kě", "zhī"],
+      "pinyin": [
+        "huì",
+        "miàn",
+        "ān",
+        "kě",
+        "zhī"
+      ],
       "translation": "哪里还能知道什么时候才能相见呢？",
-      "noteIds": ["n-an"]
+      "noteIds": [
+        "n-an"
+      ]
     },
     {
       "text": "胡马依北风，",
-      "pinyin": ["hú", "mǎ", "yī", "běi", "fēng"],
+      "pinyin": [
+        "hú",
+        "mǎ",
+        "yī",
+        "běi",
+        "fēng"
+      ],
       "translation": "北方的马依恋着北面的风，",
-      "noteIds": ["n-yi"]
+      "noteIds": [
+        "n-yi"
+      ]
     },
     {
       "text": "越鸟巢南枝。",
-      "pinyin": ["yuè", "niǎo", "cháo", "nán", "zhī"],
+      "pinyin": [
+        "yuè",
+        "niǎo",
+        "cháo",
+        "nán",
+        "zhī"
+      ],
       "translation": "南方的鸟筑巢在南边的树枝上。",
-      "noteIds": ["n-chao"]
+      "noteIds": [
+        "n-chao"
+      ]
     },
     {
       "text": "相去日已远，",
-      "pinyin": ["xiāng", "qù", "rì", "yǐ", "yuǎn"],
+      "pinyin": [
+        "xiāng",
+        "qù",
+        "rì",
+        "yǐ",
+        "yuǎn"
+      ],
       "translation": "分离的日子一天天久了，",
       "noteIds": []
     },
     {
       "text": "衣带日已缓。",
-      "pinyin": ["yī", "dài", "rì", "yǐ", "huǎn"],
+      "pinyin": [
+        "yī",
+        "dài",
+        "rì",
+        "yǐ",
+        "huǎn"
+      ],
       "translation": "身上腰带也一天天松缓了——人越想越瘦。",
-      "noteIds": ["n-huan"]
+      "noteIds": [
+        "n-huan"
+      ]
     },
     {
       "text": "浮云蔽白日，",
-      "pinyin": ["fú", "yún", "bì", "bái", "rì"],
+      "pinyin": [
+        "fú",
+        "yún",
+        "bì",
+        "bái",
+        "rì"
+      ],
       "translation": "天上的浮云遮住了太阳，",
-      "noteIds": ["n-bi"]
+      "noteIds": [
+        "n-bi"
+      ]
     },
     {
       "text": "游子不顾返。",
-      "pinyin": ["yóu", "zǐ", "bù", "gù", "fǎn"],
+      "pinyin": [
+        "yóu",
+        "zǐ",
+        "bù",
+        "gù",
+        "fǎn"
+      ],
       "translation": "漂泊在外的人却不想着回家。",
-      "noteIds": ["n-gufan"]
+      "noteIds": [
+        "n-gufan"
+      ]
     },
     {
       "text": "思君令人老，",
-      "pinyin": ["sī", "jūn", "lìng", "rén", "lǎo"],
+      "pinyin": [
+        "sī",
+        "jūn",
+        "lìng",
+        "rén",
+        "lǎo"
+      ],
       "translation": "想念你，让人一年年变老，",
-      "noteIds": ["n-ling"]
+      "noteIds": [
+        "n-ling"
+      ]
     },
     {
       "text": "岁月忽已晚。",
-      "pinyin": ["suì", "yuè", "hū", "yǐ", "wǎn"],
+      "pinyin": [
+        "suì",
+        "yuè",
+        "hū",
+        "yǐ",
+        "wǎn"
+      ],
       "translation": "转眼之间，一年又快要过完了。",
       "noteIds": []
     },
     {
       "text": "弃捐勿复道，",
-      "pinyin": ["qì", "juān", "wù", "fù", "dào"],
+      "pinyin": [
+        "qì",
+        "juān",
+        "wù",
+        "fù",
+        "dào"
+      ],
       "translation": "这些心事，丢开先不说了，",
-      "noteIds": ["n-qijuan"]
+      "noteIds": [
+        "n-qijuan"
+      ]
     },
     {
       "text": "努力加餐饭。",
-      "pinyin": ["nǔ", "lì", "jiā", "cān", "fàn"],
+      "pinyin": [
+        "nǔ",
+        "lì",
+        "jiā",
+        "cān",
+        "fàn"
+      ],
       "translation": "只盼你努力多吃一点饭，好好保重身体。",
-      "noteIds": ["n-jiacan"]
+      "noteIds": [
+        "n-jiacan"
+      ]
     }
   ],
   "notes": [
@@ -247,8 +375,21 @@
       "standard": "不读 zhǎng"
     }
   ],
-  "sources": ["《文选》", "《古诗十九首》"],
+  "sources": [
+    "《文选》",
+    "《古诗十九首》"
+  ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 3001
+  "no": 3001,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/xingxing-chongxingxing-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《行行重行行》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

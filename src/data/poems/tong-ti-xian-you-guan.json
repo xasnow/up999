@@ -9,7 +9,12 @@
   "form": "七言律诗",
   "authorId": "hanhong",
   "gradeBand": "ext",
-  "tags": ["山水", "七言律诗", "松影", "秋天"],
+  "tags": [
+    "山水",
+    "七言律诗",
+    "松影",
+    "秋天"
+  ],
   "difficulty": 3,
   "writtenYear": 773,
   "writtenLabel": "约公元 773 年（韩翃 54 岁，在长安与友人同游仙游观题诗）",
@@ -20,51 +25,125 @@
   "lines": [
     {
       "text": "仙台初见五城楼，",
-      "pinyin": ["xiān", "tái", "chū", "jiàn", "wǔ", "chéng", "lóu"],
+      "pinyin": [
+        "xiān",
+        "tái",
+        "chū",
+        "jiàn",
+        "wǔ",
+        "chéng",
+        "lóu"
+      ],
       "translation": "登上仙游观的高台，初次见到如同仙人五城楼般的殿阁，",
-      "noteIds": ["n-wucheng"]
+      "noteIds": [
+        "n-wucheng"
+      ]
     },
     {
       "text": "风物凄凄宿雨收。",
-      "pinyin": ["fēng", "wù", "qī", "qī", "sù", "yǔ", "shōu"],
+      "pinyin": [
+        "fēng",
+        "wù",
+        "qī",
+        "qī",
+        "sù",
+        "yǔ",
+        "shōu"
+      ],
       "translation": "隔夜的秋雨刚停，四周景色清幽。",
-      "noteIds": ["n-suyu"]
+      "noteIds": [
+        "n-suyu"
+      ]
     },
     {
       "text": "山色遥连秦树晚，",
-      "pinyin": ["shān", "sè", "yáo", "lián", "qín", "shù", "wǎn"],
+      "pinyin": [
+        "shān",
+        "sè",
+        "yáo",
+        "lián",
+        "qín",
+        "shù",
+        "wǎn"
+      ],
       "translation": "远处的山色与秦地的树影在暮色中相连，",
       "noteIds": []
     },
     {
       "text": "砧声近报汉宫秋。",
-      "pinyin": ["zhēn", "shēng", "jìn", "bào", "hàn", "gōng", "qiū"],
+      "pinyin": [
+        "zhēn",
+        "shēng",
+        "jìn",
+        "bào",
+        "hàn",
+        "gōng",
+        "qiū"
+      ],
       "translation": "近处的捣衣声报告着长安的秋意。",
-      "noteIds": ["n-zhensheng"]
+      "noteIds": [
+        "n-zhensheng"
+      ]
     },
     {
       "text": "疏松影落空坛静，",
-      "pinyin": ["shū", "sōng", "yǐng", "luò", "kōng", "tán", "jìng"],
+      "pinyin": [
+        "shū",
+        "sōng",
+        "yǐng",
+        "luò",
+        "kōng",
+        "tán",
+        "jìng"
+      ],
       "translation": "稀疏的松影落在静寂的空坛上，",
       "noteIds": []
     },
     {
       "text": "细草香闲小洞幽。",
-      "pinyin": ["xì", "cǎo", "xiāng", "xián", "xiǎo", "dòng", "yōu"],
+      "pinyin": [
+        "xì",
+        "cǎo",
+        "xiāng",
+        "xián",
+        "xiǎo",
+        "dòng",
+        "yōu"
+      ],
       "translation": "细草散发着清闲的香气，小小洞府深深静静。",
       "noteIds": []
     },
     {
       "text": "何用别寻方外去，",
-      "pinyin": ["hé", "yòng", "bié", "xún", "fāng", "wài", "qù"],
+      "pinyin": [
+        "hé",
+        "yòng",
+        "bié",
+        "xún",
+        "fāng",
+        "wài",
+        "qù"
+      ],
       "translation": "何必再特地到尘世之外去寻找仙境，",
-      "noteIds": ["n-fangwai"]
+      "noteIds": [
+        "n-fangwai"
+      ]
     },
     {
       "text": "人间亦自有丹丘。",
-      "pinyin": ["rén", "jiān", "yì", "zì", "yǒu", "dān", "qiū"],
+      "pinyin": [
+        "rén",
+        "jiān",
+        "yì",
+        "zì",
+        "yǒu",
+        "dān",
+        "qiū"
+      ],
       "translation": "人间本来就有自己的丹丘仙境。",
-      "noteIds": ["n-danqiu"]
+      "noteIds": [
+        "n-danqiu"
+      ]
     }
   ],
   "notes": [
@@ -103,16 +182,49 @@
   "appreciation": "这是一首游览道观后题写的诗。诗人从远到近画了一幅道观秋景：暮色里山色连着秦地树木，近处砧声报出秋天，松影落在空坛上，细草香气飘在小洞前，安静中带着人间烟火。结尾最有趣：他说不必去别处找仙山，眼前这座道观就是人间的仙府。写景清丽，收束风趣，正是韩翃的本色。",
   "background": "仙游观在今河南登封的嵩山脚下，是唐代著名的道观。大历年间的一个秋日，韩翃和友人一同游览仙游观，在观中题诗。他写下初见道观的新奇、雨后秋景的清幽，最后称赞这里就是人间的仙境。",
   "storyline": [
-    { "step": 1, "title": "初登仙台", "text": "雨后登上仙游观，楼阁宛如仙人五城楼。" },
-    { "step": 2, "title": "远望山色", "text": "暮色里远山连着秦地树影，秋意苍茫。" },
-    { "step": 3, "title": "近听砧声", "text": "近处传来捣衣声，报出长安的秋天。" },
-    { "step": 4, "title": "人间丹丘", "text": "松影坛静、草香洞幽，何须别处寻仙。" }
+    {
+      "step": 1,
+      "title": "初登仙台",
+      "text": "雨后登上仙游观，楼阁宛如仙人五城楼。"
+    },
+    {
+      "step": 2,
+      "title": "远望山色",
+      "text": "暮色里远山连着秦地树影，秋意苍茫。"
+    },
+    {
+      "step": 3,
+      "title": "近听砧声",
+      "text": "近处传来捣衣声，报出长安的秋天。"
+    },
+    {
+      "step": 4,
+      "title": "人间丹丘",
+      "text": "松影坛静、草香洞幽，何须别处寻仙。"
+    }
   ],
   "pinyinNotes": [
-    { "char": "宿", "reading": "sù", "reason": "“宿雨”是隔夜的雨，“宿”在这里读 sù。" }
+    {
+      "char": "宿",
+      "reading": "sù",
+      "reason": "“宿雨”是隔夜的雨，“宿”在这里读 sù。"
+    }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1166
+  "no": 1166,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/tong-ti-xian-you-guan-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《同题仙游观》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

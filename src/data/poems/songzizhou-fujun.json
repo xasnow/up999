@@ -255,5 +255,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1045
+  "no": 1045,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/songzizhou-fujun-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《送梓州李使君》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

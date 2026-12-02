@@ -700,5 +700,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1244
+  "no": 1244,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/shudaonan-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《蜀道难》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

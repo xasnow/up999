@@ -139,10 +139,10 @@
   "updatedAt": "2026-11-26",
   "images": {
     "cover": {
-      "src": "/assets/img/poems/minnong-qier-story.jpg",
-      "width": 2560,
-      "height": 1440,
-      "alt": "《悯农（其二）》四格分镜：中午的太阳、田里的农民、汗水落进土、想起碗里的饭",
+      "src": "/assets/img/poems/minnong-qier-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《悯农（其二）》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true
     }

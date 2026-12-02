@@ -9,7 +9,12 @@
   "form": "七言绝句",
   "authorId": "zhangmi",
   "gradeBand": "ext",
-  "tags": ["思念", "七言绝句", "月亮", "落花"],
+  "tags": [
+    "思念",
+    "七言绝句",
+    "月亮",
+    "落花"
+  ],
   "difficulty": 3,
   "writtenYear": 890,
   "writtenLabel": "约公元 890 年（张泌唐末漂泊时期，梦见旧日恋人，醒后作诗相寄）",
@@ -20,27 +25,68 @@
   "lines": [
     {
       "text": "别梦依依到谢家，",
-      "pinyin": ["bié", "mèng", "yī", "yī", "dào", "xiè", "jiā"],
+      "pinyin": [
+        "bié",
+        "mèng",
+        "yī",
+        "yī",
+        "dào",
+        "xiè",
+        "jiā"
+      ],
       "translation": "离别后在梦里恋恋不舍，又回到了她的家，",
-      "noteIds": ["n-yiyi", "n-xiejia"]
+      "noteIds": [
+        "n-yiyi",
+        "n-xiejia"
+      ]
     },
     {
       "text": "小廊回合曲阑斜。",
-      "pinyin": ["xiǎo", "láng", "huí", "hé", "qǔ", "lán", "xié"],
+      "pinyin": [
+        "xiǎo",
+        "láng",
+        "huí",
+        "hé",
+        "qǔ",
+        "lán",
+        "xié"
+      ],
       "translation": "小廊回环，弯弯的栏杆还是旧时模样。",
-      "noteIds": ["n-huihe", "n-lan"]
+      "noteIds": [
+        "n-huihe",
+        "n-lan"
+      ]
     },
     {
       "text": "多情只有春庭月，",
-      "pinyin": ["duō", "qíng", "zhǐ", "yǒu", "chūn", "tíng", "yuè"],
+      "pinyin": [
+        "duō",
+        "qíng",
+        "zhǐ",
+        "yǒu",
+        "chūn",
+        "tíng",
+        "yuè"
+      ],
       "translation": "只有春天的庭月最多情，",
       "noteIds": []
     },
     {
       "text": "犹为离人照落花。",
-      "pinyin": ["yóu", "wèi", "lí", "rén", "zhào", "luò", "huā"],
+      "pinyin": [
+        "yóu",
+        "wèi",
+        "lí",
+        "rén",
+        "zhào",
+        "luò",
+        "huā"
+      ],
       "translation": "还在为离别的人，照着满地落花。",
-      "noteIds": ["n-wei", "n-liren"]
+      "noteIds": [
+        "n-wei",
+        "n-liren"
+      ]
     }
   ],
   "notes": [
@@ -119,8 +165,21 @@
       "reason": "同“栏”，指栏杆，读 lán。"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1032
+  "no": 1032,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/jiren-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《寄人》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

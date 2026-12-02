@@ -309,5 +309,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 2011
+  "no": 2011,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/sumuzhe-liaochenxiang-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《苏幕遮·燎沉香》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

@@ -147,10 +147,10 @@
   "updatedAt": "2026-11-24",
   "images": {
     "cover": {
-      "src": "/assets/img/poems/chishang-story.jpg",
-      "width": 2560,
-      "height": 1440,
-      "alt": "《池上》四格分镜：小娃上船、偷采白莲、以为没人发现、浮萍露了行踪",
+      "src": "/assets/img/poems/chishang-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《池上》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true
     }

@@ -226,10 +226,10 @@
   "updatedAt": "2026-11-24",
   "images": {
     "cover": {
-      "src": "/assets/img/poems/wangyue-story.jpg",
-      "width": 2560,
-      "height": 1440,
-      "alt": "《望岳》四格分镜：初见泰山、远远地望、看得出神、想登山顶",
+      "src": "/assets/img/poems/wangyue-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《望岳》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true
     }

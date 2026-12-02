@@ -639,5 +639,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1252
+  "no": 1252,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/bingchexing-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《兵车行》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

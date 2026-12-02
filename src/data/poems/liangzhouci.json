@@ -166,10 +166,10 @@
   "updatedAt": "2026-11-24",
   "images": {
     "cover": {
-      "src": "/assets/img/poems/liangzhouci-story.jpg",
-      "width": 2560,
-      "height": 1440,
-      "alt": "《凉州词》四格分镜：远望黄河、一座孤城、听到笛声、春风吹不到",
+      "src": "/assets/img/poems/liangzhouci-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《凉州词》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true
     }

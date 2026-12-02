@@ -343,8 +343,8 @@
   "images": {
     "cover": {
       "src": "/assets/img/poems/yuexiaduzhuo-cover.jpg",
-      "width": 2240,
-      "height": 1680,
+      "width": 1120,
+      "height": 840,
       "alt": "《月下独酌（其一）》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

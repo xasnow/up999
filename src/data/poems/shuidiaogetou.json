@@ -224,10 +224,10 @@
   "updatedAt": "2026-11-24",
   "images": {
     "cover": {
-      "src": "/assets/img/poems/shuidiaogetou-story.jpg",
-      "width": 2560,
-      "height": 1440,
-      "alt": "《水调歌头·明月几时有（节选）》四格分镜：举杯问月、想象天宫、想飞又怕、还是人间",
+      "src": "/assets/img/poems/shuidiaogetou-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《水调歌头·明月几时有（节选）》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true
     }

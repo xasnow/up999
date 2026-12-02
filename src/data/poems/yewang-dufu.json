@@ -228,5 +228,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1148
+  "no": 1148,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/yewang-dufu-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《野望》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

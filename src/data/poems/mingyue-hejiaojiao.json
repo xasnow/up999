@@ -10,7 +10,11 @@
   "authorId": "gushishijiu",
   "gradeBand": "ext",
   "difficulty": 3,
-  "tags": ["思念", "五言古诗", "明月"],
+  "tags": [
+    "思念",
+    "五言古诗",
+    "明月"
+  ],
   "writtenYear": 180,
   "writtenLabel": "东汉末年（《古诗十九首》之一）",
   "orderInAuthor": 5,
@@ -20,63 +24,139 @@
   "lines": [
     {
       "text": "明月何皎皎，",
-      "pinyin": ["míng", "yuè", "hé", "jiǎo", "jiǎo"],
+      "pinyin": [
+        "míng",
+        "yuè",
+        "hé",
+        "jiǎo",
+        "jiǎo"
+      ],
       "translation": "明月是多么皎洁明亮，",
-      "noteIds": ["n-jiaojiao"]
+      "noteIds": [
+        "n-jiaojiao"
+      ]
     },
     {
       "text": "照我罗床帏。",
-      "pinyin": ["zhào", "wǒ", "luó", "chuáng", "wéi"],
+      "pinyin": [
+        "zhào",
+        "wǒ",
+        "luó",
+        "chuáng",
+        "wéi"
+      ],
       "translation": "月光照在我的丝罗床帐上。",
-      "noteIds": ["n-luochuangwei"]
+      "noteIds": [
+        "n-luochuangwei"
+      ]
     },
     {
       "text": "忧愁不能寐，",
-      "pinyin": ["yōu", "chóu", "bù", "néng", "mèi"],
+      "pinyin": [
+        "yōu",
+        "chóu",
+        "bù",
+        "néng",
+        "mèi"
+      ],
       "translation": "心里忧愁，怎么也睡不着，",
-      "noteIds": ["n-mei"]
+      "noteIds": [
+        "n-mei"
+      ]
     },
     {
       "text": "揽衣起徘徊。",
-      "pinyin": ["lǎn", "yī", "qǐ", "pái", "huái"],
+      "pinyin": [
+        "lǎn",
+        "yī",
+        "qǐ",
+        "pái",
+        "huái"
+      ],
       "translation": "披上衣服起身，在屋里走来走去。",
-      "noteIds": ["n-lanyi"]
+      "noteIds": [
+        "n-lanyi"
+      ]
     },
     {
       "text": "客行虽云乐，",
-      "pinyin": ["kè", "xíng", "suī", "yún", "lè"],
+      "pinyin": [
+        "kè",
+        "xíng",
+        "suī",
+        "yún",
+        "lè"
+      ],
       "translation": "在外面漂泊虽然说也有快乐，",
       "noteIds": []
     },
     {
       "text": "不如早旋归。",
-      "pinyin": ["bù", "rú", "zǎo", "xuán", "guī"],
+      "pinyin": [
+        "bù",
+        "rú",
+        "zǎo",
+        "xuán",
+        "guī"
+      ],
       "translation": "怎么也不如早早回家。",
-      "noteIds": ["n-xuan"]
+      "noteIds": [
+        "n-xuan"
+      ]
     },
     {
       "text": "出户独彷徨，",
-      "pinyin": ["chū", "hù", "dú", "páng", "huáng"],
+      "pinyin": [
+        "chū",
+        "hù",
+        "dú",
+        "páng",
+        "huáng"
+      ],
       "translation": "走出房门独自彷徨，",
-      "noteIds": ["n-panghuang"]
+      "noteIds": [
+        "n-panghuang"
+      ]
     },
     {
       "text": "愁思当告谁？",
-      "pinyin": ["chóu", "sī", "dāng", "gào", "shuí"],
+      "pinyin": [
+        "chóu",
+        "sī",
+        "dāng",
+        "gào",
+        "shuí"
+      ],
       "translation": "满腹愁思又能告诉谁呢？",
       "noteIds": []
     },
     {
       "text": "引领还入房，",
-      "pinyin": ["yǐn", "lǐng", "huán", "rù", "fáng"],
+      "pinyin": [
+        "yǐn",
+        "lǐng",
+        "huán",
+        "rù",
+        "fáng"
+      ],
       "translation": "抬头望了望月亮，又回到房里，",
-      "noteIds": ["n-yinling"]
+      "noteIds": [
+        "n-yinling"
+      ]
     },
     {
       "text": "泪下沾裳衣。",
-      "pinyin": ["lèi", "xià", "zhān", "cháng", "yī"],
+      "pinyin": [
+        "lèi",
+        "xià",
+        "zhān",
+        "cháng",
+        "yī"
+      ],
       "translation": "眼泪落下来，沾湿了衣裳。",
-      "noteIds": ["n-chang"]
+      "noteIds": [
+        "n-chang"
+      ]
     }
   ],
   "notes": [
@@ -174,8 +254,21 @@
       "standard": "与“梦寐以求”的“寐”同音"
     }
   ],
-  "sources": ["《文选》", "《古诗十九首》"],
+  "sources": [
+    "《文选》",
+    "《古诗十九首》"
+  ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 3004
+  "no": 3004,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/mingyue-hejiaojiao-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《明月何皎皎》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

@@ -198,5 +198,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1107
+  "no": 1107,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/xinnianzuo-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《新年作》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

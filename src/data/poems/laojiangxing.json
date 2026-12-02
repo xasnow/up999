@@ -693,5 +693,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1231
+  "no": 1231,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/laojiangxing-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《老将行》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

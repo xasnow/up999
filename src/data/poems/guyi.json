@@ -9,7 +9,12 @@
   "form": "七言古诗",
   "authorId": "liqi",
   "gradeBand": "ext",
-  "tags": ["边塞", "七言古诗", "羌笛", "琵琶"],
+  "tags": [
+    "边塞",
+    "七言古诗",
+    "羌笛",
+    "琵琶"
+  ],
   "difficulty": 3,
   "writtenYear": 730,
   "writtenLabel": "约公元730年前后（李颀四十岁上下，居颍阳时所作）",
@@ -20,73 +25,172 @@
   "lines": [
     {
       "text": "男儿事长征，",
-      "pinyin": ["nán", "ér", "shì", "cháng", "zhēng"],
+      "pinyin": [
+        "nán",
+        "ér",
+        "shì",
+        "cháng",
+        "zhēng"
+      ],
       "translation": "好男儿去从军远征，",
-      "noteIds": ["n-changzheng"]
+      "noteIds": [
+        "n-changzheng"
+      ]
     },
     {
       "text": "少小幽燕客。",
-      "pinyin": ["shào", "xiǎo", "yōu", "yān", "kè"],
+      "pinyin": [
+        "shào",
+        "xiǎo",
+        "yōu",
+        "yān",
+        "kè"
+      ],
       "translation": "年纪轻轻就闯荡幽燕边地。",
-      "noteIds": ["n-youyan"]
+      "noteIds": [
+        "n-youyan"
+      ]
     },
     {
       "text": "赌胜马蹄下，",
-      "pinyin": ["dǔ", "shèng", "mǎ", "tí", "xià"],
+      "pinyin": [
+        "dǔ",
+        "shèng",
+        "mǎ",
+        "tí",
+        "xià"
+      ],
       "translation": "他们在马蹄下比武争胜，",
       "noteIds": []
     },
     {
       "text": "由来轻七尺。",
-      "pinyin": ["yóu", "lái", "qīng", "qī", "chǐ"],
+      "pinyin": [
+        "yóu",
+        "lái",
+        "qīng",
+        "qī",
+        "chǐ"
+      ],
       "translation": "从来不把性命看得多重。",
-      "noteIds": ["n-qichi"]
+      "noteIds": [
+        "n-qichi"
+      ]
     },
     {
       "text": "杀人莫敢前，",
-      "pinyin": ["shā", "rén", "mò", "gǎn", "qián"],
+      "pinyin": [
+        "shā",
+        "rén",
+        "mò",
+        "gǎn",
+        "qián"
+      ],
       "translation": "打起仗来勇猛得敌人不敢上前，",
       "noteIds": []
     },
     {
       "text": "须如猬毛磔。",
-      "pinyin": ["xū", "rú", "wèi", "máo", "zhé"],
+      "pinyin": [
+        "xū",
+        "rú",
+        "wèi",
+        "máo",
+        "zhé"
+      ],
       "translation": "胡须张开，像刺猬的毛一样根根竖起。",
-      "noteIds": ["n-weimaoze"]
+      "noteIds": [
+        "n-weimaoze"
+      ]
     },
     {
       "text": "黄云陇底白云飞，",
-      "pinyin": ["huáng", "yún", "lǒng", "dǐ", "bái", "yún", "fēi"],
+      "pinyin": [
+        "huáng",
+        "yún",
+        "lǒng",
+        "dǐ",
+        "bái",
+        "yún",
+        "fēi"
+      ],
       "translation": "边地黄土上黄云低垂，白云飞掠，",
-      "noteIds": ["n-long"]
+      "noteIds": [
+        "n-long"
+      ]
     },
     {
       "text": "未得报恩不能归。",
-      "pinyin": ["wèi", "dé", "bào", "ēn", "bù", "néng", "guī"],
+      "pinyin": [
+        "wèi",
+        "dé",
+        "bào",
+        "ēn",
+        "bù",
+        "néng",
+        "guī"
+      ],
       "translation": "没能报答君恩，就不能回家。",
       "noteIds": []
     },
     {
       "text": "辽东小妇年十五，",
-      "pinyin": ["liáo", "dōng", "xiǎo", "fù", "nián", "shí", "wǔ"],
+      "pinyin": [
+        "liáo",
+        "dōng",
+        "xiǎo",
+        "fù",
+        "nián",
+        "shí",
+        "wǔ"
+      ],
       "translation": "辽东的小妇人才十五岁，",
       "noteIds": []
     },
     {
       "text": "惯弹琵琶解歌舞。",
-      "pinyin": ["guàn", "tán", "pí", "pá", "jiě", "gē", "wǔ"],
+      "pinyin": [
+        "guàn",
+        "tán",
+        "pí",
+        "pá",
+        "jiě",
+        "gē",
+        "wǔ"
+      ],
       "translation": "弹惯了琵琶，又会唱歌跳舞。",
-      "noteIds": ["n-jie"]
+      "noteIds": [
+        "n-jie"
+      ]
     },
     {
       "text": "今为羌笛出塞声，",
-      "pinyin": ["jīn", "wéi", "qiāng", "dí", "chū", "sài", "shēng"],
+      "pinyin": [
+        "jīn",
+        "wéi",
+        "qiāng",
+        "dí",
+        "chū",
+        "sài",
+        "shēng"
+      ],
       "translation": "今天她吹起羌笛，奏出出塞的曲调，",
-      "noteIds": ["n-qiangdi", "n-chusai"]
+      "noteIds": [
+        "n-qiangdi",
+        "n-chusai"
+      ]
     },
     {
       "text": "使我三军泪如雨。",
-      "pinyin": ["shǐ", "wǒ", "sān", "jūn", "lèi", "rú", "yǔ"],
+      "pinyin": [
+        "shǐ",
+        "wǒ",
+        "sān",
+        "jūn",
+        "lèi",
+        "rú",
+        "yǔ"
+      ],
       "translation": "全军将士听了，眼泪像下雨一样落下来。",
       "noteIds": []
     }
@@ -184,8 +288,21 @@
       "standard": "不要读成 xiè"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1212
+  "no": 1212,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/guyi-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《古意》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

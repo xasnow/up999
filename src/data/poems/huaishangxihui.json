@@ -9,7 +9,12 @@
   "form": "五言律诗",
   "authorId": "weiyingwu",
   "gradeBand": "ext",
-  "tags": ["友情", "五言律诗", "浮云", "秋山"],
+  "tags": [
+    "友情",
+    "五言律诗",
+    "浮云",
+    "秋山"
+  ],
   "difficulty": 3,
   "writtenYear": 769,
   "writtenLabel": "约公元 769 年（韦应物 32 岁，南游江淮，在淮水边偶遇旧友）",
@@ -21,49 +26,103 @@
   "lines": [
     {
       "text": "江汉曾为客，",
-      "pinyin": ["jiāng", "hàn", "céng", "wéi", "kè"],
+      "pinyin": [
+        "jiāng",
+        "hàn",
+        "céng",
+        "wéi",
+        "kè"
+      ],
       "translation": "当年我们一同客居江汉一带。",
-      "noteIds": ["n-ke"]
+      "noteIds": [
+        "n-ke"
+      ]
     },
     {
       "text": "相逢每醉还。",
-      "pinyin": ["xiāng", "féng", "měi", "zuì", "huán"],
+      "pinyin": [
+        "xiāng",
+        "féng",
+        "měi",
+        "zuì",
+        "huán"
+      ],
       "translation": "每次相聚，总要喝到醉了才回家。",
-      "noteIds": ["n-huan"]
+      "noteIds": [
+        "n-huan"
+      ]
     },
     {
       "text": "浮云一别后，",
-      "pinyin": ["fú", "yún", "yī", "bié", "hòu"],
+      "pinyin": [
+        "fú",
+        "yún",
+        "yī",
+        "bié",
+        "hòu"
+      ],
       "translation": "自从分别以后，我们像浮云各自飘泊，",
       "noteIds": []
     },
     {
       "text": "流水十年间。",
-      "pinyin": ["liú", "shuǐ", "shí", "nián", "jiān"],
+      "pinyin": [
+        "liú",
+        "shuǐ",
+        "shí",
+        "nián",
+        "jiān"
+      ],
       "translation": "十年光阴像流水一样过去了。",
       "noteIds": []
     },
     {
       "text": "欢笑情如旧，",
-      "pinyin": ["huān", "xiào", "qíng", "rú", "jiù"],
+      "pinyin": [
+        "huān",
+        "xiào",
+        "qíng",
+        "rú",
+        "jiù"
+      ],
       "translation": "今日重逢，欢笑的情谊还像从前一样，",
       "noteIds": []
     },
     {
       "text": "萧疏鬓已斑。",
-      "pinyin": ["xiāo", "shū", "bìn", "yǐ", "bān"],
+      "pinyin": [
+        "xiāo",
+        "shū",
+        "bìn",
+        "yǐ",
+        "bān"
+      ],
       "translation": "只是两鬓已经稀疏花白。",
-      "noteIds": ["n-bin"]
+      "noteIds": [
+        "n-bin"
+      ]
     },
     {
       "text": "何因不归去？",
-      "pinyin": ["hé", "yīn", "bù", "guī", "qù"],
+      "pinyin": [
+        "hé",
+        "yīn",
+        "bù",
+        "guī",
+        "qù"
+      ],
       "translation": "问我为什么不回故乡去？",
       "noteIds": []
     },
     {
       "text": "淮上有秋山。",
-      "pinyin": ["huái", "shàng", "yǒu", "qiū", "shān"],
+      "pinyin": [
+        "huái",
+        "shàng",
+        "yǒu",
+        "qiū",
+        "shān"
+      ],
       "translation": "因为淮水上还有这片秋天的山色。",
       "noteIds": []
     }
@@ -133,7 +192,20 @@
       "standard": "不要读成 wèi"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "status": "published",
-  "updatedAt": "2026-11-26"
+  "updatedAt": "2026-11-26",
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/huaishangxihui-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《淮上喜会梁川故人》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

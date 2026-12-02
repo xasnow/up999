@@ -26,27 +26,69 @@
   "lines": [
     {
       "text": "嵩云秦树久离居，",
-      "pinyin": ["sōng", "yún", "qín", "shù", "jiǔ", "lí", "jū"],
+      "pinyin": [
+        "sōng",
+        "yún",
+        "qín",
+        "shù",
+        "jiǔ",
+        "lí",
+        "jū"
+      ],
       "translation": "我在嵩山之侧，你在长安，久已两地分离。",
-      "noteIds": ["n-songqin"]
+      "noteIds": [
+        "n-songqin"
+      ]
     },
     {
       "text": "双鲤迢迢一纸书。",
-      "pinyin": ["shuāng", "lǐ", "tiáo", "tiáo", "yī", "zhǐ", "shū"],
+      "pinyin": [
+        "shuāng",
+        "lǐ",
+        "tiáo",
+        "tiáo",
+        "yī",
+        "zhǐ",
+        "shū"
+      ],
       "translation": "一封远道而来的书信，捎来珍贵的问候。",
-      "noteIds": ["n-shuangli", "n-tiaotiao"]
+      "noteIds": [
+        "n-shuangli",
+        "n-tiaotiao"
+      ]
     },
     {
       "text": "休问梁园旧宾客，",
-      "pinyin": ["xiū", "wèn", "liáng", "yuán", "jiù", "bīn", "kè"],
+      "pinyin": [
+        "xiū",
+        "wèn",
+        "liáng",
+        "yuán",
+        "jiù",
+        "bīn",
+        "kè"
+      ],
       "translation": "不必再问梁园旧日宾客的近况。",
-      "noteIds": ["n-liangyuan"]
+      "noteIds": [
+        "n-liangyuan"
+      ]
     },
     {
       "text": "茂陵秋雨病相如。",
-      "pinyin": ["mào", "líng", "qiū", "yǔ", "bìng", "xiāng", "rú"],
+      "pinyin": [
+        "mào",
+        "líng",
+        "qiū",
+        "yǔ",
+        "bìng",
+        "xiāng",
+        "rú"
+      ],
       "translation": "如今正像秋雨中卧病茂陵的司马相如。",
-      "noteIds": ["n-maoling", "n-xiangru"]
+      "noteIds": [
+        "n-maoling",
+        "n-xiangru"
+      ]
     }
   ],
   "notes": [
@@ -124,5 +166,15 @@
     "《唐诗三百首》"
   ],
   "status": "published",
-  "updatedAt": "2026-11-26"
+  "updatedAt": "2026-11-26",
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/jilinghulangzhong-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《寄令狐郎中》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

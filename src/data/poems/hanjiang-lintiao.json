@@ -233,5 +233,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1046
+  "no": 1046,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/hanjiang-lintiao-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《汉江临眺》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

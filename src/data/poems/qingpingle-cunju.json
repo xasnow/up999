@@ -220,10 +220,10 @@
   ],
   "images": {
     "cover": {
-      "src": "/assets/img/poems/qingpingle-cunju-story.jpg",
-      "width": 2560,
-      "height": 1440,
-      "alt": "《清平乐·村居》四格分镜：一间小茅屋、传来说话声、是谁在聊天？、大儿二儿在干活、最可爱的小儿子",
+      "src": "/assets/img/poems/qingpingle-cunju-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《清平乐·村居》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true
     }

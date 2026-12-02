@@ -9,7 +9,12 @@
   "form": "五言律诗",
   "authorId": "weizhuang",
   "gradeBand": "ext",
-  "tags": ["思乡", "五言律诗", "秋天", "孤灯"],
+  "tags": [
+    "思乡",
+    "五言律诗",
+    "秋天",
+    "孤灯"
+  ],
   "difficulty": 3,
   "writtenYear": 891,
   "writtenLabel": "约公元 891 年（韦庄 56 岁，客居楚地，秋夜闻角声而思念故乡故人）",
@@ -21,49 +26,109 @@
   "lines": [
     {
       "text": "清瑟怨遥夜，",
-      "pinyin": ["qīng", "sè", "yuàn", "yáo", "yè"],
+      "pinyin": [
+        "qīng",
+        "sè",
+        "yuàn",
+        "yáo",
+        "yè"
+      ],
       "translation": "清冷的瑟声，在漫漫长夜里哀怨鸣响，",
-      "noteIds": ["n-se"]
+      "noteIds": [
+        "n-se"
+      ]
     },
     {
       "text": "绕弦风雨哀。",
-      "pinyin": ["rào", "xián", "fēng", "yǔ", "āi"],
+      "pinyin": [
+        "rào",
+        "xián",
+        "fēng",
+        "yǔ",
+        "āi"
+      ],
       "translation": "绕着琴弦，像风雨声一样悲伤。",
       "noteIds": []
     },
     {
       "text": "孤灯闻楚角，",
-      "pinyin": ["gū", "dēng", "wén", "chǔ", "jiǎo"],
+      "pinyin": [
+        "gū",
+        "dēng",
+        "wén",
+        "chǔ",
+        "jiǎo"
+      ],
       "translation": "对着孤灯，听到楚地的号角声，",
-      "noteIds": ["n-chujiao"]
+      "noteIds": [
+        "n-chujiao"
+      ]
     },
     {
       "text": "残月下章台。",
-      "pinyin": ["cán", "yuè", "xià", "zhāng", "tái"],
+      "pinyin": [
+        "cán",
+        "yuè",
+        "xià",
+        "zhāng",
+        "tái"
+      ],
       "translation": "一弯残月正落向章台。",
-      "noteIds": ["n-zhangtai"]
+      "noteIds": [
+        "n-zhangtai"
+      ]
     },
     {
       "text": "芳草已云暮，",
-      "pinyin": ["fāng", "cǎo", "yǐ", "yún", "mù"],
+      "pinyin": [
+        "fāng",
+        "cǎo",
+        "yǐ",
+        "yún",
+        "mù"
+      ],
       "translation": "芳草已经凋残，一年又到岁暮，",
-      "noteIds": ["n-yunmu"]
+      "noteIds": [
+        "n-yunmu"
+      ]
     },
     {
       "text": "故人殊未来。",
-      "pinyin": ["gù", "rén", "shū", "wèi", "lái"],
+      "pinyin": [
+        "gù",
+        "rén",
+        "shū",
+        "wèi",
+        "lái"
+      ],
       "translation": "老朋友却一直没有来。",
-      "noteIds": ["n-shu"]
+      "noteIds": [
+        "n-shu"
+      ]
     },
     {
       "text": "乡书不可寄，",
-      "pinyin": ["xiāng", "shū", "bù", "kě", "jì"],
+      "pinyin": [
+        "xiāng",
+        "shū",
+        "bù",
+        "kě",
+        "jì"
+      ],
       "translation": "想写家信，却没法寄回故乡，",
-      "noteIds": ["n-xiangshu"]
+      "noteIds": [
+        "n-xiangshu"
+      ]
     },
     {
       "text": "秋雁又南回。",
-      "pinyin": ["qiū", "yàn", "yòu", "nán", "huí"],
+      "pinyin": [
+        "qiū",
+        "yàn",
+        "yòu",
+        "nán",
+        "huí"
+      ],
       "translation": "秋雁又往南飞回来了。",
       "noteIds": []
     }
@@ -148,8 +213,21 @@
       "reason": "这里是“还、仍然”的意思，读 shū。"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1091
+  "no": 1091,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/zhangtaiyesi-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《章台夜思》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

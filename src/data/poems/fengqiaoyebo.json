@@ -159,10 +159,10 @@
   "updatedAt": "2026-11-26",
   "images": {
     "cover": {
-      "src": "/assets/img/poems/fengqiaoyebo-story.jpg",
-      "width": 2560,
-      "height": 1440,
-      "alt": "《枫桥夜泊》四格分镜：船停枫桥、夜深难眠、看见夜色、钟声传来",
+      "src": "/assets/img/poems/fengqiaoyebo-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《枫桥夜泊》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true
     }

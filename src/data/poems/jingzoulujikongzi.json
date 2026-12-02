@@ -10,7 +10,12 @@
   "authorId": "tangxuanzong",
   "gradeBand": "ext",
   "difficulty": 3,
-  "tags": ["怀古", "五言律诗", "孔子", "梦"],
+  "tags": [
+    "怀古",
+    "五言律诗",
+    "孔子",
+    "梦"
+  ],
   "writtenYear": 739,
   "writtenLabel": "约公元 739 年（唐玄宗 55 岁，追封孔子为“文宣王”之际）",
   "orderInAuthor": 1,
@@ -20,51 +25,111 @@
   "lines": [
     {
       "text": "夫子何为者，",
-      "pinyin": ["fū", "zǐ", "hé", "wéi", "zhě"],
+      "pinyin": [
+        "fū",
+        "zǐ",
+        "hé",
+        "wéi",
+        "zhě"
+      ],
       "translation": "孔夫子这一生奔波，是为了什么呢？",
       "noteIds": []
     },
     {
       "text": "栖栖一代中。",
-      "pinyin": ["qī", "qī", "yī", "dài", "zhōng"],
+      "pinyin": [
+        "qī",
+        "qī",
+        "yī",
+        "dài",
+        "zhōng"
+      ],
       "translation": "他忙碌不安，奔走了一辈子。",
-      "noteIds": ["n-qiqi"]
+      "noteIds": [
+        "n-qiqi"
+      ]
     },
     {
       "text": "地犹鄹氏邑，",
-      "pinyin": ["dì", "yóu", "zōu", "shì", "yì"],
+      "pinyin": [
+        "dì",
+        "yóu",
+        "zōu",
+        "shì",
+        "yì"
+      ],
       "translation": "这里的土地，还是鄹氏的城邑，",
-      "noteIds": ["n-zoushi"]
+      "noteIds": [
+        "n-zoushi"
+      ]
     },
     {
       "text": "宅即鲁王宫。",
-      "pinyin": ["zhái", "jí", "lǔ", "wáng", "gōng"],
+      "pinyin": [
+        "zhái",
+        "jí",
+        "lǔ",
+        "wáng",
+        "gōng"
+      ],
       "translation": "孔子的故居，又像当年鲁王的宫殿。",
-      "noteIds": ["n-luwanggong"]
+      "noteIds": [
+        "n-luwanggong"
+      ]
     },
     {
       "text": "叹凤嗟身否，",
-      "pinyin": ["tàn", "fèng", "jiē", "shēn", "pǐ"],
+      "pinyin": [
+        "tàn",
+        "fèng",
+        "jiē",
+        "shēn",
+        "pǐ"
+      ],
       "translation": "他感叹凤凰不至、生不逢时，",
-      "noteIds": ["n-tanfeng"]
+      "noteIds": [
+        "n-tanfeng"
+      ]
     },
     {
       "text": "伤麟怨道穷。",
-      "pinyin": ["shāng", "lín", "yuàn", "dào", "qióng"],
+      "pinyin": [
+        "shāng",
+        "lín",
+        "yuàn",
+        "dào",
+        "qióng"
+      ],
       "translation": "见到麒麟被捕获，又哀伤大道难行。",
-      "noteIds": ["n-shanglin"]
+      "noteIds": [
+        "n-shanglin"
+      ]
     },
     {
       "text": "今看两楹奠，",
-      "pinyin": ["jīn", "kān", "liǎng", "yíng", "diàn"],
+      "pinyin": [
+        "jīn",
+        "kān",
+        "liǎng",
+        "yíng",
+        "diàn"
+      ],
       "translation": "如今看祭礼摆在殿堂两柱之间，",
-      "noteIds": ["n-liangying"]
+      "noteIds": [
+        "n-liangying"
+      ]
     },
     {
       "text": "当与梦时同。",
-      "pinyin": ["dāng", "yǔ", "mèng", "shí", "tóng"],
-      "translation": "正和孔子当年梦见的情形一样。"
-      , "noteIds": []
+      "pinyin": [
+        "dāng",
+        "yǔ",
+        "mèng",
+        "shí",
+        "tóng"
+      ],
+      "translation": "正和孔子当年梦见的情形一样。",
+      "noteIds": []
     }
   ],
   "notes": [
@@ -139,20 +204,31 @@
     {
       "char": "否",
       "reading": "pǐ",
-      "reason": "“嗟身否”的“否”指时运闭塞不通。"
-      ,
+      "reason": "“嗟身否”的“否”指时运闭塞不通。",
       "standard": "不要读成 fǒu"
     },
     {
       "char": "看",
       "reading": "kān",
-      "reason": "古诗中“看”常读平声 kān，这里按格律读平声。"
-      ,
+      "reason": "古诗中“看”常读平声 kān，这里按格律读平声。",
       "standard": "今口语读 kàn 也可以"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1094
+  "no": 1094,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/jingzoulujikongzi-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《经邹鲁祭孔子而叹之》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

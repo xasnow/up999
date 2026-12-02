@@ -444,5 +444,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1254
+  "no": 1254,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/aijiangtou-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《哀江头》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

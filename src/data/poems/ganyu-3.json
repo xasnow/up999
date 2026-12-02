@@ -25,49 +25,103 @@
   "lines": [
     {
       "text": "幽人归独卧，",
-      "pinyin": ["yōu", "rén", "guī", "dú", "wò"],
+      "pinyin": [
+        "yōu",
+        "rén",
+        "guī",
+        "dú",
+        "wò"
+      ],
       "translation": "归隐的人独自卧在山间，",
       "noteIds": []
     },
     {
       "text": "滞虑洗孤清。",
-      "pinyin": ["zhì", "lǜ", "xǐ", "gū", "qīng"],
+      "pinyin": [
+        "zhì",
+        "lǜ",
+        "xǐ",
+        "gū",
+        "qīng"
+      ],
       "translation": "把郁结的忧愁洗净，享受这份孤清。",
-      "noteIds": ["n-zhilv"]
+      "noteIds": [
+        "n-zhilv"
+      ]
     },
     {
       "text": "持此谢高鸟，",
-      "pinyin": ["chí", "cǐ", "xiè", "gāo", "niǎo"],
+      "pinyin": [
+        "chí",
+        "cǐ",
+        "xiè",
+        "gāo",
+        "niǎo"
+      ],
       "translation": "我捧着这份心意拜托高飞的鸟儿，",
       "noteIds": []
     },
     {
       "text": "因之传远情。",
-      "pinyin": ["yīn", "zhī", "chuán", "yuǎn", "qíng"],
+      "pinyin": [
+        "yīn",
+        "zhī",
+        "chuán",
+        "yuǎn",
+        "qíng"
+      ],
       "translation": "请它把远方的深情捎给故人。",
       "noteIds": []
     },
     {
       "text": "日夕怀空意，",
-      "pinyin": ["rì", "xī", "huái", "kōng", "yì"],
+      "pinyin": [
+        "rì",
+        "xī",
+        "huái",
+        "kōng",
+        "yì"
+      ],
       "translation": "从早到晚怀着一片空灵的诚意，",
       "noteIds": []
     },
     {
       "text": "人谁感至精？",
-      "pinyin": ["rén", "shuí", "gǎn", "zhì", "jīng"],
+      "pinyin": [
+        "rén",
+        "shuí",
+        "gǎn",
+        "zhì",
+        "jīng"
+      ],
       "translation": "可又有谁能被这至诚的心意打动呢？",
-      "noteIds": ["n-jing"]
+      "noteIds": [
+        "n-jing"
+      ]
     },
     {
       "text": "飞沉理自隔，",
-      "pinyin": ["fēi", "chén", "lǐ", "zì", "gé"],
+      "pinyin": [
+        "fēi",
+        "chén",
+        "lǐ",
+        "zì",
+        "gé"
+      ],
       "translation": "飞鸟在天上、鱼儿在水底，境遇不同，自然相隔遥远，",
-      "noteIds": ["n-feichen"]
+      "noteIds": [
+        "n-feichen"
+      ]
     },
     {
       "text": "何所慰吾诚？",
-      "pinyin": ["hé", "suǒ", "wèi", "wú", "chéng"],
+      "pinyin": [
+        "hé",
+        "suǒ",
+        "wèi",
+        "wú",
+        "chéng"
+      ],
       "translation": "有什么能安慰我这一片真心呢？",
       "noteIds": []
     }
@@ -137,5 +191,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1197
+  "no": 1197,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/ganyu-3-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《感遇·其三》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

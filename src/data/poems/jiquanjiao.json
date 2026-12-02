@@ -9,7 +9,12 @@
   "form": "五言古诗",
   "authorId": "weiyingwu",
   "gradeBand": "ext",
-  "tags": ["思念", "五言古诗", "秋天", "落叶"],
+  "tags": [
+    "思念",
+    "五言古诗",
+    "秋天",
+    "落叶"
+  ],
   "difficulty": 3,
   "writtenYear": 784,
   "writtenLabel": "约公元 784 年秋（韦应物 47 岁，任滁州刺史，想念全椒山中的道士朋友）",
@@ -21,49 +26,105 @@
   "lines": [
     {
       "text": "今朝郡斋冷，",
-      "pinyin": ["jīn", "zhāo", "jùn", "zhāi", "lěng"],
+      "pinyin": [
+        "jīn",
+        "zhāo",
+        "jùn",
+        "zhāi",
+        "lěng"
+      ],
       "translation": "今天早晨郡斋里透着寒气，",
-      "noteIds": ["n-junzhai"]
+      "noteIds": [
+        "n-junzhai"
+      ]
     },
     {
       "text": "忽念山中客。",
-      "pinyin": ["hū", "niàn", "shān", "zhōng", "kè"],
+      "pinyin": [
+        "hū",
+        "niàn",
+        "shān",
+        "zhōng",
+        "kè"
+      ],
       "translation": "我忽然想念起住在山中的朋友。",
       "noteIds": []
     },
     {
       "text": "涧底束荆薪，",
-      "pinyin": ["jiàn", "dǐ", "shù", "jīng", "xīn"],
+      "pinyin": [
+        "jiàn",
+        "dǐ",
+        "shù",
+        "jīng",
+        "xīn"
+      ],
       "translation": "这时他大概在山涧底捆柴，",
-      "noteIds": ["n-jingxin"]
+      "noteIds": [
+        "n-jingxin"
+      ]
     },
     {
       "text": "归来煮白石。",
-      "pinyin": ["guī", "lái", "zhǔ", "bái", "shí"],
+      "pinyin": [
+        "guī",
+        "lái",
+        "zhǔ",
+        "bái",
+        "shí"
+      ],
       "translation": "回来用白石当粮煮着吃。",
-      "noteIds": ["n-baishi"]
+      "noteIds": [
+        "n-baishi"
+      ]
     },
     {
       "text": "欲持一瓢酒，",
-      "pinyin": ["yù", "chí", "yī", "piáo", "jiǔ"],
+      "pinyin": [
+        "yù",
+        "chí",
+        "yī",
+        "piáo",
+        "jiǔ"
+      ],
       "translation": "我想带上一瓢酒，",
-      "noteIds": ["n-piao"]
+      "noteIds": [
+        "n-piao"
+      ]
     },
     {
       "text": "远慰风雨夕。",
-      "pinyin": ["yuǎn", "wèi", "fēng", "yǔ", "xī"],
+      "pinyin": [
+        "yuǎn",
+        "wèi",
+        "fēng",
+        "yǔ",
+        "xī"
+      ],
       "translation": "在风雨的傍晚去远方慰问他。",
       "noteIds": []
     },
     {
       "text": "落叶满空山，",
-      "pinyin": ["luò", "yè", "mǎn", "kōng", "shān"],
+      "pinyin": [
+        "luò",
+        "yè",
+        "mǎn",
+        "kōng",
+        "shān"
+      ],
       "translation": "可是落叶铺满了空寂的山，",
       "noteIds": []
     },
     {
       "text": "何处寻行迹。",
-      "pinyin": ["hé", "chù", "xún", "xíng", "jì"],
+      "pinyin": [
+        "hé",
+        "chù",
+        "xún",
+        "xíng",
+        "jì"
+      ],
       "translation": "到哪里去寻找他的踪迹呢？",
       "noteIds": []
     }
@@ -139,7 +200,20 @@
       "standard": "不要读成 jiān"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "status": "published",
-  "updatedAt": "2026-11-26"
+  "updatedAt": "2026-11-26",
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/jiquanjiao-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《寄全椒山中道士》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

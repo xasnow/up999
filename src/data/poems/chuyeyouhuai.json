@@ -10,7 +10,12 @@
   "authorId": "cuitu",
   "gradeBand": "ext",
   "difficulty": 3,
-  "tags": ["思乡", "五言律诗", "除夕", "残雪"],
+  "tags": [
+    "思乡",
+    "五言律诗",
+    "除夕",
+    "残雪"
+  ],
   "writtenYear": 877,
   "writtenLabel": "约公元 877 年（崔涂 24 岁，客居巴蜀，除夕夜作）",
   "orderInAuthor": 1,
@@ -20,51 +25,108 @@
   "lines": [
     {
       "text": "迢递三巴路，",
-      "pinyin": ["tiáo", "dì", "sān", "bā", "lù"],
+      "pinyin": [
+        "tiáo",
+        "dì",
+        "sān",
+        "bā",
+        "lù"
+      ],
       "translation": "遥远的巴蜀山路上，",
-      "noteIds": ["n-tiaodi", "n-sanba"]
+      "noteIds": [
+        "n-tiaodi",
+        "n-sanba"
+      ]
     },
     {
       "text": "羁危万里身。",
-      "pinyin": ["jī", "wēi", "wàn", "lǐ", "shēn"],
+      "pinyin": [
+        "jī",
+        "wēi",
+        "wàn",
+        "lǐ",
+        "shēn"
+      ],
       "translation": "我漂泊万里、身处险途。",
-      "noteIds": ["n-jiwei"]
+      "noteIds": [
+        "n-jiwei"
+      ]
     },
     {
       "text": "乱山残雪夜，",
-      "pinyin": ["luàn", "shān", "cán", "xuě", "yè"],
+      "pinyin": [
+        "luàn",
+        "shān",
+        "cán",
+        "xuě",
+        "yè"
+      ],
       "translation": "乱山围绕，残雪未消的夜里，",
       "noteIds": []
     },
     {
       "text": "孤烛异乡人。",
-      "pinyin": ["gū", "zhú", "yì", "xiāng", "rén"],
+      "pinyin": [
+        "gū",
+        "zhú",
+        "yì",
+        "xiāng",
+        "rén"
+      ],
       "translation": "一支孤烛，照着异乡人。",
       "noteIds": []
     },
     {
       "text": "渐与骨肉远，",
-      "pinyin": ["jiàn", "yǔ", "gǔ", "ròu", "yuǎn"],
+      "pinyin": [
+        "jiàn",
+        "yǔ",
+        "gǔ",
+        "ròu",
+        "yuǎn"
+      ],
       "translation": "渐渐地和骨肉亲人离得远了，",
       "noteIds": []
     },
     {
       "text": "转于僮仆亲。",
-      "pinyin": ["zhuǎn", "yú", "tóng", "pú", "qīn"],
+      "pinyin": [
+        "zhuǎn",
+        "yú",
+        "tóng",
+        "pú",
+        "qīn"
+      ],
       "translation": "反倒跟僮仆日益亲近。",
-      "noteIds": ["n-tongpu"]
+      "noteIds": [
+        "n-tongpu"
+      ]
     },
     {
       "text": "那堪正飘泊，",
-      "pinyin": ["nǎ", "kān", "zhèng", "piāo", "bó"],
+      "pinyin": [
+        "nǎ",
+        "kān",
+        "zhèng",
+        "piāo",
+        "bó"
+      ],
       "translation": "哪里受得了这样的漂泊啊——",
       "noteIds": []
     },
     {
       "text": "明日岁华新。",
-      "pinyin": ["míng", "rì", "suì", "huá", "xīn"],
+      "pinyin": [
+        "míng",
+        "rì",
+        "suì",
+        "huá",
+        "xīn"
+      ],
       "translation": "明天，新的一年又要开始了。",
-      "noteIds": ["n-suihua"]
+      "noteIds": [
+        "n-suihua"
+      ]
     }
   ],
   "notes": [
@@ -133,8 +195,7 @@
     {
       "char": "羁",
       "reading": "jī",
-      "reason": "羁指旅居在外，读 jī。"
-      ,
+      "reason": "羁指旅居在外，读 jī。",
       "standard": "不要读成 jì"
     },
     {
@@ -143,8 +204,21 @@
       "reason": "僮是仆役，通“童”，读 tóng。"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1097
+  "no": 1097,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/chuyeyouhuai-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《除夜有怀》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

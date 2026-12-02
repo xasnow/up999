@@ -218,10 +218,10 @@
   "updatedAt": "2026-11-26",
   "images": {
     "cover": {
-      "src": "/assets/img/poems/xijiangyue-story.jpg",
-      "width": 2560,
-      "height": 1440,
-      "alt": "《西江月·夜行黄沙道中》四格分镜：月出惊鹊、蝉鸣蛙叫、闻到稻香、转过溪桥",
+      "src": "/assets/img/poems/xijiangyue-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《西江月·夜行黄沙道中》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true
     }

@@ -241,5 +241,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 2006
+  "no": 2006,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/dingfengbo-chuanlin-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《定风波·莫听穿林打叶声》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

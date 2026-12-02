@@ -9,7 +9,12 @@
   "form": "七言乐府",
   "authorId": "liqi",
   "gradeBand": "ext",
-  "tags": ["边塞", "七言乐府", "大漠", "琵琶"],
+  "tags": [
+    "边塞",
+    "七言乐府",
+    "大漠",
+    "琵琶"
+  ],
   "difficulty": 3,
   "writtenYear": 742,
   "writtenLabel": "约天宝初年（742年前后），朝廷屡开边衅，诗人借汉讽唐",
@@ -20,75 +25,184 @@
   "lines": [
     {
       "text": "白日登山望烽火，",
-      "pinyin": ["bái", "rì", "dēng", "shān", "wàng", "fēng", "huǒ"],
+      "pinyin": [
+        "bái",
+        "rì",
+        "dēng",
+        "shān",
+        "wàng",
+        "fēng",
+        "huǒ"
+      ],
       "translation": "白天，士兵登山瞭望烽火，",
       "noteIds": []
     },
     {
       "text": "黄昏饮马傍交河。",
-      "pinyin": ["huáng", "hūn", "yìn", "mǎ", "bàng", "jiāo", "hé"],
+      "pinyin": [
+        "huáng",
+        "hūn",
+        "yìn",
+        "mǎ",
+        "bàng",
+        "jiāo",
+        "hé"
+      ],
       "translation": "傍晚，又到交河边给马饮水。",
-      "noteIds": ["n-jiaohe"]
+      "noteIds": [
+        "n-jiaohe"
+      ]
     },
     {
       "text": "行人刁斗风沙暗，",
-      "pinyin": ["xíng", "rén", "diāo", "dǒu", "fēng", "shā", "àn"],
+      "pinyin": [
+        "xíng",
+        "rén",
+        "diāo",
+        "dǒu",
+        "fēng",
+        "shā",
+        "àn"
+      ],
       "translation": "行军的路上风沙昏暗，刁斗声声，",
-      "noteIds": ["n-diaodou"]
+      "noteIds": [
+        "n-diaodou"
+      ]
     },
     {
       "text": "公主琵琶幽怨多。",
-      "pinyin": ["gōng", "zhǔ", "pí", "pá", "yōu", "yuàn", "duō"],
+      "pinyin": [
+        "gōng",
+        "zhǔ",
+        "pí",
+        "pá",
+        "yōu",
+        "yuàn",
+        "duō"
+      ],
       "translation": "耳边仿佛响起当年公主和亲时幽怨的琵琶声。",
-      "noteIds": ["n-gongzhu"]
+      "noteIds": [
+        "n-gongzhu"
+      ]
     },
     {
       "text": "野云万里无城郭，",
-      "pinyin": ["yě", "yún", "wàn", "lǐ", "wú", "chéng", "guō"],
+      "pinyin": [
+        "yě",
+        "yún",
+        "wàn",
+        "lǐ",
+        "wú",
+        "chéng",
+        "guō"
+      ],
       "translation": "营地四野只有万里云天，看不见城郭，",
       "noteIds": []
     },
     {
       "text": "雨雪纷纷连大漠。",
-      "pinyin": ["yù", "xuě", "fēn", "fēn", "lián", "dà", "mò"],
+      "pinyin": [
+        "yù",
+        "xuě",
+        "fēn",
+        "fēn",
+        "lián",
+        "dà",
+        "mò"
+      ],
       "translation": "雨雪纷纷，连着茫茫大漠。",
       "noteIds": []
     },
     {
       "text": "胡雁哀鸣夜夜飞，",
-      "pinyin": ["hú", "yàn", "āi", "míng", "yè", "yè", "fēi"],
+      "pinyin": [
+        "hú",
+        "yàn",
+        "āi",
+        "míng",
+        "yè",
+        "yè",
+        "fēi"
+      ],
       "translation": "胡地的鸿雁夜夜哀叫着飞过，",
       "noteIds": []
     },
     {
       "text": "胡儿眼泪双双落。",
-      "pinyin": ["hú", "ér", "yǎn", "lèi", "shuāng", "shuāng", "luò"],
+      "pinyin": [
+        "hú",
+        "ér",
+        "yǎn",
+        "lèi",
+        "shuāng",
+        "shuāng",
+        "luò"
+      ],
       "translation": "胡人的孩子听了，眼泪一串串落下。",
       "noteIds": []
     },
     {
       "text": "闻道玉门犹被遮，",
-      "pinyin": ["wén", "dào", "yù", "mén", "yóu", "bèi", "zhē"],
+      "pinyin": [
+        "wén",
+        "dào",
+        "yù",
+        "mén",
+        "yóu",
+        "bèi",
+        "zhē"
+      ],
       "translation": "听说玉门关还被朝廷派兵拦着，",
-      "noteIds": ["n-yumen"]
+      "noteIds": [
+        "n-yumen"
+      ]
     },
     {
       "text": "应将性命逐轻车。",
-      "pinyin": ["yīng", "jiāng", "xìng", "mìng", "zhú", "qīng", "jū"],
+      "pinyin": [
+        "yīng",
+        "jiāng",
+        "xìng",
+        "mìng",
+        "zhú",
+        "qīng",
+        "jū"
+      ],
       "translation": "将士们只能把性命交给战车，继续向前。",
-      "noteIds": ["n-qingche"]
+      "noteIds": [
+        "n-qingche"
+      ]
     },
     {
       "text": "年年战骨埋荒外，",
-      "pinyin": ["nián", "nián", "zhàn", "gǔ", "mái", "huāng", "wài"],
+      "pinyin": [
+        "nián",
+        "nián",
+        "zhàn",
+        "gǔ",
+        "mái",
+        "huāng",
+        "wài"
+      ],
       "translation": "年复一年，战死者的尸骨埋在荒野之外，",
       "noteIds": []
     },
     {
       "text": "空见蒲桃入汉家。",
-      "pinyin": ["kōng", "jiàn", "pú", "táo", "rù", "hàn", "jiā"],
+      "pinyin": [
+        "kōng",
+        "jiàn",
+        "pú",
+        "táo",
+        "rù",
+        "hàn",
+        "jiā"
+      ],
       "translation": "换回来的不过是葡萄种子进了汉家宫苑。",
-      "noteIds": ["n-putao", "n-hanjia"]
+      "noteIds": [
+        "n-putao",
+        "n-hanjia"
+      ]
     }
   ],
   "notes": [
@@ -180,8 +294,21 @@
       "standard": "不要读成 chē"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1250
+  "no": 1250,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/guchongjunxing-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《古从军行》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

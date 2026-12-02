@@ -10,7 +10,12 @@
   "authorId": "cuitu",
   "gradeBand": "ext",
   "difficulty": 3,
-  "tags": ["咏物", "五言律诗", "孤雁", "暮雨"],
+  "tags": [
+    "咏物",
+    "五言律诗",
+    "孤雁",
+    "暮雨"
+  ],
   "writtenYear": 880,
   "writtenLabel": "约公元 880 年（崔涂 27 岁，长期漂泊异乡）",
   "orderInAuthor": 1,
@@ -20,49 +25,107 @@
   "lines": [
     {
       "text": "几行归塞尽，",
-      "pinyin": ["jǐ", "háng", "guī", "sài", "jìn"],
+      "pinyin": [
+        "jǐ",
+        "háng",
+        "guī",
+        "sài",
+        "jìn"
+      ],
       "translation": "几行北归塞外的大雁都已飞尽，",
-      "noteIds": ["n-jihang"]
+      "noteIds": [
+        "n-jihang"
+      ]
     },
     {
       "text": "念尔独何之。",
-      "pinyin": ["niàn", "ěr", "dú", "hé", "zhī"],
+      "pinyin": [
+        "niàn",
+        "ěr",
+        "dú",
+        "hé",
+        "zhī"
+      ],
       "translation": "我心念着你这孤雁，要独自飞向哪里。",
-      "noteIds": ["n-er"]
+      "noteIds": [
+        "n-er"
+      ]
     },
     {
       "text": "暮雨相呼失，",
-      "pinyin": ["mù", "yǔ", "xiāng", "hū", "shī"],
+      "pinyin": [
+        "mù",
+        "yǔ",
+        "xiāng",
+        "hū",
+        "shī"
+      ],
       "translation": "暮雨中你呼唤着失散的同伴，",
-      "noteIds": ["n-hushi"]
+      "noteIds": [
+        "n-hushi"
+      ]
     },
     {
       "text": "寒塘欲下迟。",
-      "pinyin": ["hán", "táng", "yù", "xià", "chí"],
+      "pinyin": [
+        "hán",
+        "táng",
+        "yù",
+        "xià",
+        "chí"
+      ],
       "translation": "想落到寒塘边，又迟疑不定。",
       "noteIds": []
     },
     {
       "text": "渚云低暗度，",
-      "pinyin": ["zhǔ", "yún", "dī", "àn", "dù"],
+      "pinyin": [
+        "zhǔ",
+        "yún",
+        "dī",
+        "àn",
+        "dù"
+      ],
       "translation": "你低低穿过水洲上空的乌云，",
-      "noteIds": ["n-zhu"]
+      "noteIds": [
+        "n-zhu"
+      ]
     },
     {
       "text": "关月冷相随。",
-      "pinyin": ["guān", "yuè", "lěng", "xiāng", "suí"],
+      "pinyin": [
+        "guān",
+        "yuè",
+        "lěng",
+        "xiāng",
+        "suí"
+      ],
       "translation": "只有清冷的关月与你相随。",
       "noteIds": []
     },
     {
       "text": "未必逢矰缴，",
-      "pinyin": ["wèi", "bì", "féng", "zēng", "zhuó"],
+      "pinyin": [
+        "wèi",
+        "bì",
+        "féng",
+        "zēng",
+        "zhuó"
+      ],
       "translation": "其实未必会遭到暗箭的伤害，",
-      "noteIds": ["n-zengjiao"]
+      "noteIds": [
+        "n-zengjiao"
+      ]
     },
     {
       "text": "孤飞自可疑。",
-      "pinyin": ["gū", "fēi", "zì", "kě", "yí"],
+      "pinyin": [
+        "gū",
+        "fēi",
+        "zì",
+        "kě",
+        "yí"
+      ],
       "translation": "可独自孤飞，怎能不让人疑惧？",
       "noteIds": []
     }
@@ -128,27 +191,37 @@
     {
       "char": "几行",
       "reading": "jǐ háng",
-      "reason": "“行”指雁阵的行列，读 háng。"
-      ,
+      "reason": "“行”指雁阵的行列，读 háng。",
       "standard": "不要读成 xíng"
     },
     {
       "char": "矰缴",
       "reading": "zēng zhuó",
-      "reason": "矰是射鸟的箭，缴是系在箭上的丝绳。"
-      ,
+      "reason": "矰是射鸟的箭，缴是系在箭上的丝绳。",
       "standard": "不要读成 zēng jiǎo"
     },
     {
       "char": "渚",
       "reading": "zhǔ",
-      "reason": "渚是水中的小块陆地。"
-      ,
+      "reason": "渚是水中的小块陆地。",
       "standard": "不要读成 zhū"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1098
+  "no": 1098,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/guyan-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《孤雁》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

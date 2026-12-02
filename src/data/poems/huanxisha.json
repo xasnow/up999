@@ -214,10 +214,10 @@
   "updatedAt": "2026-11-24",
   "images": {
     "cover": {
-      "src": "/assets/img/poems/huanxisha-story.jpg",
-      "width": 2560,
-      "height": 1440,
-      "alt": "《浣溪沙·游蕲水清泉寺》四格分镜：山下溪水、松间沙路、暮雨鸟啼、溪水西流",
+      "src": "/assets/img/poems/huanxisha-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《浣溪沙·游蕲水清泉寺》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true
     }

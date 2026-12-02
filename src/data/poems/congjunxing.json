@@ -161,5 +161,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 19
+  "no": 19,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/congjunxing-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《从军行（其四）》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

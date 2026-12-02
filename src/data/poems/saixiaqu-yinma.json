@@ -9,7 +9,12 @@
   "form": "五言乐府",
   "authorId": "wangchangling",
   "gradeBand": "ext",
-  "tags": ["边塞", "五言乐府", "秋天", "黄沙"],
+  "tags": [
+    "边塞",
+    "五言乐府",
+    "秋天",
+    "黄沙"
+  ],
   "difficulty": 3,
   "writtenYear": 727,
   "writtenLabel": "约公元 727 年（王昌龄 29 岁，游历西北边塞之后）",
@@ -21,51 +26,112 @@
   "lines": [
     {
       "text": "饮马渡秋水，",
-      "pinyin": ["yìn", "mǎ", "dù", "qiū", "shuǐ"],
+      "pinyin": [
+        "yìn",
+        "mǎ",
+        "dù",
+        "qiū",
+        "shuǐ"
+      ],
       "translation": "战士们给马饮足了水，渡过秋天的河水，",
-      "noteIds": ["n-yinma"]
+      "noteIds": [
+        "n-yinma"
+      ]
     },
     {
       "text": "水寒风似刀。",
-      "pinyin": ["shuǐ", "hán", "fēng", "sì", "dāo"],
+      "pinyin": [
+        "shuǐ",
+        "hán",
+        "fēng",
+        "sì",
+        "dāo"
+      ],
       "translation": "河水冰冷，寒风像刀子一样吹来。",
       "noteIds": []
     },
     {
       "text": "平沙日未没，",
-      "pinyin": ["píng", "shā", "rì", "wèi", "mò"],
+      "pinyin": [
+        "píng",
+        "shā",
+        "rì",
+        "wèi",
+        "mò"
+      ],
       "translation": "广阔的沙地上，太阳还没有落下去，",
       "noteIds": []
     },
     {
       "text": "黯黯见临洮。",
-      "pinyin": ["àn", "àn", "jiàn", "lín", "táo"],
+      "pinyin": [
+        "àn",
+        "àn",
+        "jiàn",
+        "lín",
+        "táo"
+      ],
       "translation": "昏暗模糊之中，远远望见临洮。",
-      "noteIds": ["n-anan", "n-lintao"]
+      "noteIds": [
+        "n-anan",
+        "n-lintao"
+      ]
     },
     {
       "text": "昔日长城战，",
-      "pinyin": ["xī", "rì", "cháng", "chéng", "zhàn"],
+      "pinyin": [
+        "xī",
+        "rì",
+        "cháng",
+        "chéng",
+        "zhàn"
+      ],
       "translation": "想当年长城一带的激战，",
-      "noteIds": ["n-changchengzhan"]
+      "noteIds": [
+        "n-changchengzhan"
+      ]
     },
     {
       "text": "咸言意气高。",
-      "pinyin": ["xián", "yán", "yì", "qì", "gāo"],
+      "pinyin": [
+        "xián",
+        "yán",
+        "yì",
+        "qì",
+        "gāo"
+      ],
       "translation": "人人都说战士们意气高昂。",
-      "noteIds": ["n-xian"]
+      "noteIds": [
+        "n-xian"
+      ]
     },
     {
       "text": "黄尘足今古，",
-      "pinyin": ["huáng", "chén", "zú", "jīn", "gǔ"],
+      "pinyin": [
+        "huáng",
+        "chén",
+        "zú",
+        "jīn",
+        "gǔ"
+      ],
       "translation": "从古到今，这里总是黄沙弥漫，",
-      "noteIds": ["n-zu"]
+      "noteIds": [
+        "n-zu"
+      ]
     },
     {
       "text": "白骨乱蓬蒿。",
-      "pinyin": ["bái", "gǔ", "luàn", "péng", "hāo"],
+      "pinyin": [
+        "bái",
+        "gǔ",
+        "luàn",
+        "péng",
+        "hāo"
+      ],
       "translation": "战死者的白骨，杂乱地散落在蓬蒿野草之中。",
-      "noteIds": ["n-penghao"]
+      "noteIds": [
+        "n-penghao"
+      ]
     }
   ],
   "notes": [
@@ -157,8 +223,21 @@
       "standard": "不读 tiáo"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1227
+  "no": 1227,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/saixiaqu-yinma-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《塞下曲·饮马渡秋水》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

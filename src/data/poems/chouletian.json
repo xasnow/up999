@@ -213,8 +213,8 @@
   "images": {
     "cover": {
       "src": "/assets/img/poems/chouletian-cover.jpg",
-      "width": 2240,
-      "height": 1680,
+      "width": 1120,
+      "height": 840,
       "alt": "《酬乐天扬州初逢席上见赠》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

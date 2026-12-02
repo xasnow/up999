@@ -9,7 +9,11 @@
   "form": "词（长调）",
   "authorId": "sushi",
   "gradeBand": "ext",
-  "tags": ["怀古", "长江", "词"],
+  "tags": [
+    "怀古",
+    "长江",
+    "词"
+  ],
   "difficulty": 3,
   "writtenYear": 1082,
   "writtenLabel": "公元 1082 年（苏轼 45 岁，贬居黄州，游览赤壁矶写下此词）",
@@ -21,135 +25,276 @@
   "lines": [
     {
       "text": "大江东去，",
-      "pinyin": ["dà", "jiāng", "dōng", "qù"],
+      "pinyin": [
+        "dà",
+        "jiāng",
+        "dōng",
+        "qù"
+      ],
       "translation": "大江日夜不停地向东奔流，",
       "noteIds": []
     },
     {
       "text": "浪淘尽，",
-      "pinyin": ["làng", "táo", "jìn"],
+      "pinyin": [
+        "làng",
+        "táo",
+        "jìn"
+      ],
       "translation": "江浪冲刷淘洗，",
-      "noteIds": ["n-langtao"]
+      "noteIds": [
+        "n-langtao"
+      ]
     },
     {
       "text": "千古风流人物。",
-      "pinyin": ["qiān", "gǔ", "fēng", "liú", "rén", "wù"],
+      "pinyin": [
+        "qiān",
+        "gǔ",
+        "fēng",
+        "liú",
+        "rén",
+        "wù"
+      ],
       "translation": "千百年来多少英雄人物都被它带走了。",
       "noteIds": []
     },
     {
       "text": "故垒西边，",
-      "pinyin": ["gù", "lěi", "xī", "biān"],
+      "pinyin": [
+        "gù",
+        "lěi",
+        "xī",
+        "biān"
+      ],
       "translation": "旧营垒的西边，",
-      "noteIds": ["n-gulei"]
+      "noteIds": [
+        "n-gulei"
+      ]
     },
     {
       "text": "人道是，",
-      "pinyin": ["rén", "dào", "shì"],
+      "pinyin": [
+        "rén",
+        "dào",
+        "shì"
+      ],
       "translation": "人们说，",
       "noteIds": []
     },
     {
       "text": "三国周郎赤壁。",
-      "pinyin": ["sān", "guó", "zhōu", "láng", "chì", "bì"],
+      "pinyin": [
+        "sān",
+        "guó",
+        "zhōu",
+        "láng",
+        "chì",
+        "bì"
+      ],
       "translation": "那就是三国时周瑜大破曹军的赤壁。",
-      "noteIds": ["n-zhoul"]
+      "noteIds": [
+        "n-zhoul"
+      ]
     },
     {
       "text": "乱石穿空，",
-      "pinyin": ["luàn", "shí", "chuān", "kōng"],
+      "pinyin": [
+        "luàn",
+        "shí",
+        "chuān",
+        "kōng"
+      ],
       "translation": "陡峭的乱石直插天空，",
       "noteIds": []
     },
     {
       "text": "惊涛拍岸，",
-      "pinyin": ["jīng", "tāo", "pāi", "àn"],
+      "pinyin": [
+        "jīng",
+        "tāo",
+        "pāi",
+        "àn"
+      ],
       "translation": "惊人的巨浪拍打着江岸，",
       "noteIds": []
     },
     {
       "text": "卷起千堆雪。",
-      "pinyin": ["juǎn", "qǐ", "qiān", "duī", "xuě"],
+      "pinyin": [
+        "juǎn",
+        "qǐ",
+        "qiān",
+        "duī",
+        "xuě"
+      ],
       "translation": "卷起千万堆雪白的浪花。",
       "noteIds": []
     },
     {
       "text": "江山如画，",
-      "pinyin": ["jiāng", "shān", "rú", "huà"],
+      "pinyin": [
+        "jiāng",
+        "shān",
+        "rú",
+        "huà"
+      ],
       "translation": "江山美丽得像画一样，",
       "noteIds": []
     },
     {
       "text": "一时多少豪杰。",
-      "pinyin": ["yī", "shí", "duō", "shǎo", "háo", "jié"],
+      "pinyin": [
+        "yī",
+        "shí",
+        "duō",
+        "shǎo",
+        "háo",
+        "jié"
+      ],
       "translation": "那个时代涌现出多少英雄豪杰啊。",
       "noteIds": []
     },
     {
       "text": "遥想公瑾当年，",
-      "pinyin": ["yáo", "xiǎng", "gōng", "jǐn", "dāng", "nián"],
+      "pinyin": [
+        "yáo",
+        "xiǎng",
+        "gōng",
+        "jǐn",
+        "dāng",
+        "nián"
+      ],
       "translation": "遥想当年的周公瑾，",
-      "noteIds": ["n-gongjin"]
+      "noteIds": [
+        "n-gongjin"
+      ]
     },
     {
       "text": "小乔初嫁了，",
-      "pinyin": ["xiǎo", "qiáo", "chū", "jià", "liǎo"],
+      "pinyin": [
+        "xiǎo",
+        "qiáo",
+        "chū",
+        "jià",
+        "liǎo"
+      ],
       "translation": "小乔刚嫁给他，",
-      "noteIds": ["n-xiaoqiao"]
+      "noteIds": [
+        "n-xiaoqiao"
+      ]
     },
     {
       "text": "雄姿英发。",
-      "pinyin": ["xióng", "zī", "yīng", "fā"],
+      "pinyin": [
+        "xióng",
+        "zī",
+        "yīng",
+        "fā"
+      ],
       "translation": "他英姿勃勃、意气风发。",
       "noteIds": []
     },
     {
       "text": "羽扇纶巾，",
-      "pinyin": ["yǔ", "shàn", "guān", "jīn"],
+      "pinyin": [
+        "yǔ",
+        "shàn",
+        "guān",
+        "jīn"
+      ],
       "translation": "他手摇羽扇，头戴纶巾，",
-      "noteIds": ["n-guanjin"]
+      "noteIds": [
+        "n-guanjin"
+      ]
     },
     {
       "text": "谈笑间，",
-      "pinyin": ["tán", "xiào", "jiān"],
+      "pinyin": [
+        "tán",
+        "xiào",
+        "jiān"
+      ],
       "translation": "谈笑之间，",
       "noteIds": []
     },
     {
       "text": "樯橹灰飞烟灭。",
-      "pinyin": ["qiáng", "lǔ", "huī", "fēi", "yān", "miè"],
+      "pinyin": [
+        "qiáng",
+        "lǔ",
+        "huī",
+        "fēi",
+        "yān",
+        "miè"
+      ],
       "translation": "就把曹操的战船烧得灰飞烟灭。",
-      "noteIds": ["n-qianglu"]
+      "noteIds": [
+        "n-qianglu"
+      ]
     },
     {
       "text": "故国神游，",
-      "pinyin": ["gù", "guó", "shén", "yóu"],
+      "pinyin": [
+        "gù",
+        "guó",
+        "shén",
+        "yóu"
+      ],
       "translation": "神游在当年三国的古战场，",
       "noteIds": []
     },
     {
       "text": "多情应笑我，",
-      "pinyin": ["duō", "qíng", "yīng", "xiào", "wǒ"],
+      "pinyin": [
+        "duō",
+        "qíng",
+        "yīng",
+        "xiào",
+        "wǒ"
+      ],
       "translation": "应该笑我这么多愁善感，",
       "noteIds": []
     },
     {
       "text": "早生华发。",
-      "pinyin": ["zǎo", "shēng", "huá", "fà"],
+      "pinyin": [
+        "zǎo",
+        "shēng",
+        "huá",
+        "fà"
+      ],
       "translation": "头发早早地花白了。",
-      "noteIds": ["n-huafa"]
+      "noteIds": [
+        "n-huafa"
+      ]
     },
     {
       "text": "人生如梦，",
-      "pinyin": ["rén", "shēng", "rú", "mèng"],
+      "pinyin": [
+        "rén",
+        "shēng",
+        "rú",
+        "mèng"
+      ],
       "translation": "人生就像一场梦，",
       "noteIds": []
     },
     {
       "text": "一尊还酹江月。",
-      "pinyin": ["yī", "zūn", "huán", "lèi", "jiāng", "yuè"],
+      "pinyin": [
+        "yī",
+        "zūn",
+        "huán",
+        "lèi",
+        "jiāng",
+        "yuè"
+      ],
       "translation": "还是斟满一杯酒，洒向江中的明月吧。",
-      "noteIds": ["n-zun", "n-lei"]
+      "noteIds": [
+        "n-zun",
+        "n-lei"
+      ]
     }
   ],
   "notes": [
@@ -264,5 +409,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 2004
+  "no": 2004,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/niannujiao-chibi-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《念奴娇·赤壁怀古》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

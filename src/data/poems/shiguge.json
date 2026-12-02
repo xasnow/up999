@@ -26,399 +26,972 @@
   "lines": [
     {
       "text": "张生手持石鼓文，",
-      "pinyin": ["zhāng", "shēng", "shǒu", "chí", "shí", "gǔ", "wén"],
+      "pinyin": [
+        "zhāng",
+        "shēng",
+        "shǒu",
+        "chí",
+        "shí",
+        "gǔ",
+        "wén"
+      ],
       "translation": "张生手里拿着石鼓文的拓片，",
       "noteIds": []
     },
     {
       "text": "劝我试作石鼓歌。",
-      "pinyin": ["quàn", "wǒ", "shì", "zuò", "shí", "gǔ", "gē"],
+      "pinyin": [
+        "quàn",
+        "wǒ",
+        "shì",
+        "zuò",
+        "shí",
+        "gǔ",
+        "gē"
+      ],
       "translation": "劝我为它试写一首石鼓歌。",
       "noteIds": []
     },
     {
       "text": "少陵无人谪仙死，",
-      "pinyin": ["shào", "líng", "wú", "rén", "zhé", "xiān", "sǐ"],
+      "pinyin": [
+        "shào",
+        "líng",
+        "wú",
+        "rén",
+        "zhé",
+        "xiān",
+        "sǐ"
+      ],
       "translation": "杜甫已经不在，李白也已去世，",
-      "noteIds": ["n-shaoling"]
+      "noteIds": [
+        "n-shaoling"
+      ]
     },
     {
       "text": "才薄将奈石鼓何！",
-      "pinyin": ["cái", "bó", "jiāng", "nài", "shí", "gǔ", "hé"],
+      "pinyin": [
+        "cái",
+        "bó",
+        "jiāng",
+        "nài",
+        "shí",
+        "gǔ",
+        "hé"
+      ],
       "translation": "我才力单薄，拿这石鼓文怎么办呢！",
       "noteIds": []
     },
     {
       "text": "周纲陵迟四海沸，",
-      "pinyin": ["zhōu", "gāng", "líng", "chí", "sì", "hǎi", "fèi"],
+      "pinyin": [
+        "zhōu",
+        "gāng",
+        "líng",
+        "chí",
+        "sì",
+        "hǎi",
+        "fèi"
+      ],
       "translation": "周朝纲纪衰败，天下像煮沸了一样动荡，",
-      "noteIds": ["n-lingchi"]
+      "noteIds": [
+        "n-lingchi"
+      ]
     },
     {
       "text": "宣王愤起挥天戈。",
-      "pinyin": ["xuān", "wáng", "fèn", "qǐ", "huī", "tiān", "gē"],
+      "pinyin": [
+        "xuān",
+        "wáng",
+        "fèn",
+        "qǐ",
+        "huī",
+        "tiān",
+        "gē"
+      ],
       "translation": "周宣王愤然而起，挥动天子的战戈。",
       "noteIds": []
     },
     {
       "text": "大开明堂受朝贺，",
-      "pinyin": ["dà", "kāi", "míng", "táng", "shòu", "cháo", "hè"],
+      "pinyin": [
+        "dà",
+        "kāi",
+        "míng",
+        "táng",
+        "shòu",
+        "cháo",
+        "hè"
+      ],
       "translation": "他大开明堂接受诸侯朝拜庆贺，",
       "noteIds": []
     },
     {
       "text": "诸侯剑佩鸣相磨。",
-      "pinyin": ["zhū", "hóu", "jiàn", "pèi", "míng", "xiāng", "mó"],
+      "pinyin": [
+        "zhū",
+        "hóu",
+        "jiàn",
+        "pèi",
+        "míng",
+        "xiāng",
+        "mó"
+      ],
       "translation": "诸侯们的剑佩碰来碰去，叮当作响。",
       "noteIds": []
     },
     {
       "text": "搜于岐阳骋雄俊，",
-      "pinyin": ["sōu", "yú", "qí", "yáng", "chěng", "xióng", "jùn"],
+      "pinyin": [
+        "sōu",
+        "yú",
+        "qí",
+        "yáng",
+        "chěng",
+        "xióng",
+        "jùn"
+      ],
       "translation": "宣王在岐阳打猎，尽显英雄豪俊之气，",
-      "noteIds": ["n-sou"]
+      "noteIds": [
+        "n-sou"
+      ]
     },
     {
       "text": "万里禽兽皆遮罗。",
-      "pinyin": ["wàn", "lǐ", "qín", "shòu", "jiē", "zhē", "luó"],
+      "pinyin": [
+        "wàn",
+        "lǐ",
+        "qín",
+        "shòu",
+        "jiē",
+        "zhē",
+        "luó"
+      ],
       "translation": "万里之内的飞禽走兽都被围了起来。",
       "noteIds": []
     },
     {
       "text": "镌功勒成告万世，",
-      "pinyin": ["juān", "gōng", "lè", "chéng", "gào", "wàn", "shì"],
+      "pinyin": [
+        "juān",
+        "gōng",
+        "lè",
+        "chéng",
+        "gào",
+        "wàn",
+        "shì"
+      ],
       "translation": "为了刻下功业、传告万代，",
-      "noteIds": ["n-juan"]
+      "noteIds": [
+        "n-juan"
+      ]
     },
     {
       "text": "凿石作鼓隳嵯峨。",
-      "pinyin": ["záo", "shí", "zuò", "gǔ", "huī", "cuó", "é"],
+      "pinyin": [
+        "záo",
+        "shí",
+        "zuò",
+        "gǔ",
+        "huī",
+        "cuó",
+        "é"
+      ],
       "translation": "凿山石做成十面鼓，把高耸的山峰都削平了。",
-      "noteIds": ["n-hui"]
+      "noteIds": [
+        "n-hui"
+      ]
     },
     {
       "text": "从臣才艺咸第一，",
-      "pinyin": ["cóng", "chén", "cái", "yì", "xián", "dì", "yī"],
+      "pinyin": [
+        "cóng",
+        "chén",
+        "cái",
+        "yì",
+        "xián",
+        "dì",
+        "yī"
+      ],
       "translation": "随行的大臣个个才艺出众，",
       "noteIds": []
     },
     {
       "text": "拣选撰刻留山阿。",
-      "pinyin": ["jiǎn", "xuǎn", "zhuàn", "kè", "liú", "shān", "ē"],
+      "pinyin": [
+        "jiǎn",
+        "xuǎn",
+        "zhuàn",
+        "kè",
+        "liú",
+        "shān",
+        "ē"
+      ],
       "translation": "精选文辞撰写刻写，留在了山弯里。",
-      "noteIds": ["n-shan-e"]
+      "noteIds": [
+        "n-shan-e"
+      ]
     },
     {
       "text": "雨淋日炙野火燎，",
-      "pinyin": ["yǔ", "lín", "rì", "zhì", "yě", "huǒ", "liáo"],
+      "pinyin": [
+        "yǔ",
+        "lín",
+        "rì",
+        "zhì",
+        "yě",
+        "huǒ",
+        "liáo"
+      ],
       "translation": "雨淋、日晒、野火烧，",
       "noteIds": []
     },
     {
       "text": "鬼物守护烦撝呵。",
-      "pinyin": ["guǐ", "wù", "shǒu", "hù", "fán", "huī", "hē"],
+      "pinyin": [
+        "guǐ",
+        "wù",
+        "shǒu",
+        "hù",
+        "fán",
+        "huī",
+        "hē"
+      ],
       "translation": "幸亏有神鬼守护，代代操心看护它们。",
-      "noteIds": ["n-hui-he"]
+      "noteIds": [
+        "n-hui-he"
+      ]
     },
     {
       "text": "公从何处得纸本，",
-      "pinyin": ["gōng", "cóng", "hé", "chù", "dé", "zhǐ", "běn"],
+      "pinyin": [
+        "gōng",
+        "cóng",
+        "hé",
+        "chù",
+        "dé",
+        "zhǐ",
+        "běn"
+      ],
       "translation": "张生您从哪里得到这拓片，",
       "noteIds": []
     },
     {
       "text": "毫发尽备无差讹。",
-      "pinyin": ["háo", "fà", "jìn", "bèi", "wú", "chā", "é"],
+      "pinyin": [
+        "háo",
+        "fà",
+        "jìn",
+        "bèi",
+        "wú",
+        "chā",
+        "é"
+      ],
       "translation": "上面的笔画一点不缺，毫无差错。",
       "noteIds": []
     },
     {
       "text": "辞严义密读难晓，",
-      "pinyin": ["cí", "yán", "yì", "mì", "dú", "nán", "xiǎo"],
+      "pinyin": [
+        "cí",
+        "yán",
+        "yì",
+        "mì",
+        "dú",
+        "nán",
+        "xiǎo"
+      ],
       "translation": "文辞庄重、含意深密，很难读懂，",
       "noteIds": []
     },
     {
       "text": "字体不类隶与蝌。",
-      "pinyin": ["zì", "tǐ", "bú", "lèi", "lì", "yǔ", "kē"],
+      "pinyin": [
+        "zì",
+        "tǐ",
+        "bú",
+        "lèi",
+        "lì",
+        "yǔ",
+        "kē"
+      ],
       "translation": "字体既不像隶书，也不像蝌蚪文。",
       "noteIds": []
     },
     {
       "text": "年深岂免有缺画，",
-      "pinyin": ["nián", "shēn", "qǐ", "miǎn", "yǒu", "quē", "huà"],
+      "pinyin": [
+        "nián",
+        "shēn",
+        "qǐ",
+        "miǎn",
+        "yǒu",
+        "quē",
+        "huà"
+      ],
       "translation": "年代太久，笔画难免有残缺，",
       "noteIds": []
     },
     {
       "text": "快剑斫断生蛟鼍。",
-      "pinyin": ["kuài", "jiàn", "zhuó", "duàn", "shēng", "jiāo", "tuó"],
+      "pinyin": [
+        "kuài",
+        "jiàn",
+        "zhuó",
+        "duàn",
+        "shēng",
+        "jiāo",
+        "tuó"
+      ],
       "translation": "那残缺的痕迹，像快剑砍断了生蛟活鼍。",
-      "noteIds": ["n-tuo"]
+      "noteIds": [
+        "n-tuo"
+      ]
     },
     {
       "text": "鸾翔凤翥众仙下，",
-      "pinyin": ["luán", "xiáng", "fèng", "zhù", "zhòng", "xiān", "xià"],
+      "pinyin": [
+        "luán",
+        "xiáng",
+        "fèng",
+        "zhù",
+        "zhòng",
+        "xiān",
+        "xià"
+      ],
       "translation": "字势像鸾鸟飞翔、凤凰高飞，又像群仙飘然而下，",
-      "noteIds": ["n-zhu"]
+      "noteIds": [
+        "n-zhu"
+      ]
     },
     {
       "text": "珊瑚碧树交枝柯。",
-      "pinyin": ["shān", "hú", "bì", "shù", "jiāo", "zhī", "kē"],
+      "pinyin": [
+        "shān",
+        "hú",
+        "bì",
+        "shù",
+        "jiāo",
+        "zhī",
+        "kē"
+      ],
       "translation": "又像珊瑚碧树，枝干交错。",
       "noteIds": []
     },
     {
       "text": "金绳铁索锁钮壮，",
-      "pinyin": ["jīn", "shéng", "tiě", "suǒ", "suǒ", "niǔ", "zhuàng"],
+      "pinyin": [
+        "jīn",
+        "shéng",
+        "tiě",
+        "suǒ",
+        "suǒ",
+        "niǔ",
+        "zhuàng"
+      ],
       "translation": "笔画有的像金绳铁索，锁环粗壮有力，",
       "noteIds": []
     },
     {
       "text": "古鼎跃水龙腾梭。",
-      "pinyin": ["gǔ", "dǐng", "yuè", "shuǐ", "lóng", "téng", "suō"],
+      "pinyin": [
+        "gǔ",
+        "dǐng",
+        "yuè",
+        "shuǐ",
+        "lóng",
+        "téng",
+        "suō"
+      ],
       "translation": "有的像古鼎跃出水面、织梭化作飞龙。",
       "noteIds": []
     },
     {
       "text": "陋儒编诗不收入，",
-      "pinyin": ["lòu", "rú", "biān", "shī", "bù", "shōu", "rù"],
+      "pinyin": [
+        "lòu",
+        "rú",
+        "biān",
+        "shī",
+        "bù",
+        "shōu",
+        "rù"
+      ],
       "translation": "见识浅陋的儒生编《诗经》，竟不收这些诗，",
       "noteIds": []
     },
     {
       "text": "二雅褊迫无委蛇。",
-      "pinyin": ["èr", "yǎ", "biǎn", "pò", "wú", "wēi", "yí"],
+      "pinyin": [
+        "èr",
+        "yǎ",
+        "biǎn",
+        "pò",
+        "wú",
+        "wēi",
+        "yí"
+      ],
       "translation": "《大雅》《小雅》太狭小局促，容不下这样从容宏大的诗篇。",
-      "noteIds": ["n-bian", "n-weiyi"]
+      "noteIds": [
+        "n-bian",
+        "n-weiyi"
+      ]
     },
     {
       "text": "孔子西行不到秦，",
-      "pinyin": ["kǒng", "zǐ", "xī", "xíng", "bú", "dào", "qín"],
+      "pinyin": [
+        "kǒng",
+        "zǐ",
+        "xī",
+        "xíng",
+        "bú",
+        "dào",
+        "qín"
+      ],
       "translation": "孔子周游列国向西走，却没到过秦国，",
       "noteIds": []
     },
     {
       "text": "掎摭星宿遗羲娥。",
-      "pinyin": ["jǐ", "zhí", "xīng", "xiù", "yí", "xī", "é"],
+      "pinyin": [
+        "jǐ",
+        "zhí",
+        "xīng",
+        "xiù",
+        "yí",
+        "xī",
+        "é"
+      ],
       "translation": "摘取了点点星宿，却漏掉了太阳和月亮。",
-      "noteIds": ["n-jizhi"]
+      "noteIds": [
+        "n-jizhi"
+      ]
     },
     {
       "text": "嗟余好古生苦晚，",
-      "pinyin": ["jiē", "yú", "hào", "gǔ", "shēng", "kǔ", "wǎn"],
+      "pinyin": [
+        "jiē",
+        "yú",
+        "hào",
+        "gǔ",
+        "shēng",
+        "kǔ",
+        "wǎn"
+      ],
       "translation": "叹我喜爱古物，偏偏生得太晚，",
       "noteIds": []
     },
     {
       "text": "对此涕泪双滂沱。",
-      "pinyin": ["duì", "cǐ", "tì", "lèi", "shuāng", "pāng", "tuó"],
+      "pinyin": [
+        "duì",
+        "cǐ",
+        "tì",
+        "lèi",
+        "shuāng",
+        "pāng",
+        "tuó"
+      ],
       "translation": "对着石鼓文，眼泪像下雨一样落下来。",
       "noteIds": []
     },
     {
       "text": "忆昔初蒙博士征，",
-      "pinyin": ["yì", "xī", "chū", "méng", "bó", "shì", "zhēng"],
+      "pinyin": [
+        "yì",
+        "xī",
+        "chū",
+        "méng",
+        "bó",
+        "shì",
+        "zhēng"
+      ],
       "translation": "回想当年刚被征召做国子博士，",
       "noteIds": []
     },
     {
       "text": "其年始改称元和。",
-      "pinyin": ["qí", "nián", "shǐ", "gǎi", "chēng", "yuán", "hé"],
+      "pinyin": [
+        "qí",
+        "nián",
+        "shǐ",
+        "gǎi",
+        "chēng",
+        "yuán",
+        "hé"
+      ],
       "translation": "那一年年号刚改为元和。",
       "noteIds": []
     },
     {
       "text": "故人从军在右辅，",
-      "pinyin": ["gù", "rén", "cóng", "jūn", "zài", "yòu", "fǔ"],
+      "pinyin": [
+        "gù",
+        "rén",
+        "cóng",
+        "jūn",
+        "zài",
+        "yòu",
+        "fǔ"
+      ],
       "translation": "老朋友在右辅从军任职，",
       "noteIds": []
     },
     {
       "text": "为我度量掘臼科。",
-      "pinyin": ["wèi", "wǒ", "dù", "liàng", "jué", "jiù", "kē"],
+      "pinyin": [
+        "wèi",
+        "wǒ",
+        "dù",
+        "liàng",
+        "jué",
+        "jiù",
+        "kē"
+      ],
       "translation": "为我量好尺寸，挖出埋石鼓的坑穴。",
-      "noteIds": ["n-jiuke"]
+      "noteIds": [
+        "n-jiuke"
+      ]
     },
     {
       "text": "濯冠沐浴告祭酒，",
-      "pinyin": ["zhuó", "guān", "mù", "yù", "gào", "jì", "jiǔ"],
+      "pinyin": [
+        "zhuó",
+        "guān",
+        "mù",
+        "yù",
+        "gào",
+        "jì",
+        "jiǔ"
+      ],
       "translation": "我洗冠沐浴，郑重地禀告国子祭酒，",
-      "noteIds": ["n-jijiu"]
+      "noteIds": [
+        "n-jijiu"
+      ]
     },
     {
       "text": "如此至宝存岂多。",
-      "pinyin": ["rú", "cǐ", "zhì", "bǎo", "cún", "qǐ", "duō"],
+      "pinyin": [
+        "rú",
+        "cǐ",
+        "zhì",
+        "bǎo",
+        "cún",
+        "qǐ",
+        "duō"
+      ],
       "translation": "这样珍贵的宝物，世上哪还有多少呢？",
       "noteIds": []
     },
     {
       "text": "毡包席裹可立致，",
-      "pinyin": ["zhān", "bāo", "xí", "guǒ", "kě", "lì", "zhì"],
+      "pinyin": [
+        "zhān",
+        "bāo",
+        "xí",
+        "guǒ",
+        "kě",
+        "lì",
+        "zhì"
+      ],
       "translation": "用毡子包、用席子裹，马上就能运到，",
       "noteIds": []
     },
     {
       "text": "十鼓只载数骆驼。",
-      "pinyin": ["shí", "gǔ", "zhǐ", "tuó", "shù", "luò", "tuó"],
+      "pinyin": [
+        "shí",
+        "gǔ",
+        "zhǐ",
+        "tuó",
+        "shù",
+        "luò",
+        "tuó"
+      ],
       "translation": "十面鼓，几匹骆驼就驮来了。",
       "noteIds": []
     },
     {
       "text": "荐诸太庙比郜鼎，",
-      "pinyin": ["jiàn", "zhū", "tài", "miào", "bǐ", "gào", "dǐng"],
+      "pinyin": [
+        "jiàn",
+        "zhū",
+        "tài",
+        "miào",
+        "bǐ",
+        "gào",
+        "dǐng"
+      ],
       "translation": "把它们献进太庙，同郜国大鼎相媲美，",
-      "noteIds": ["n-gao"]
+      "noteIds": [
+        "n-gao"
+      ]
     },
     {
       "text": "光价岂止百倍过。",
-      "pinyin": ["guāng", "jià", "qǐ", "zhǐ", "bǎi", "bèi", "guò"],
+      "pinyin": [
+        "guāng",
+        "jià",
+        "qǐ",
+        "zhǐ",
+        "bǎi",
+        "bèi",
+        "guò"
+      ],
       "translation": "它的光彩身价，何止超过百倍。",
       "noteIds": []
     },
     {
       "text": "圣恩若许留太学，",
-      "pinyin": ["shèng", "ēn", "ruò", "xǔ", "liú", "tài", "xué"],
+      "pinyin": [
+        "shèng",
+        "ēn",
+        "ruò",
+        "xǔ",
+        "liú",
+        "tài",
+        "xué"
+      ],
       "translation": "若蒙朝廷恩准把它们留在太学，",
       "noteIds": []
     },
     {
       "text": "诸生讲解得切磋。",
-      "pinyin": ["zhū", "shēng", "jiǎng", "jiě", "dé", "qiē", "cuō"],
+      "pinyin": [
+        "zhū",
+        "shēng",
+        "jiǎng",
+        "jiě",
+        "dé",
+        "qiē",
+        "cuō"
+      ],
       "translation": "学生们讲解研究，正好可以切磋学问。",
       "noteIds": []
     },
     {
       "text": "观经鸿都尚填咽，",
-      "pinyin": ["guān", "jīng", "hóng", "dū", "shàng", "tián", "yè"],
+      "pinyin": [
+        "guān",
+        "jīng",
+        "hóng",
+        "dū",
+        "shàng",
+        "tián",
+        "yè"
+      ],
       "translation": "当年人们去看鸿都门的经书碑刻，已经挤得水泄不通，",
-      "noteIds": ["n-tianye"]
+      "noteIds": [
+        "n-tianye"
+      ]
     },
     {
       "text": "坐见举国来奔波。",
-      "pinyin": ["zuò", "jiàn", "jǔ", "guó", "lái", "bēn", "bō"],
+      "pinyin": [
+        "zuò",
+        "jiàn",
+        "jǔ",
+        "guó",
+        "lái",
+        "bēn",
+        "bō"
+      ],
       "translation": "定会看到全国的人都跑来观看。",
       "noteIds": []
     },
     {
       "text": "剜苔剔藓露节角，",
-      "pinyin": ["wān", "tái", "tī", "xiǎn", "lù", "jié", "jiǎo"],
+      "pinyin": [
+        "wān",
+        "tái",
+        "tī",
+        "xiǎn",
+        "lù",
+        "jié",
+        "jiǎo"
+      ],
       "translation": "剜去青苔、剔除藓衣，露出字迹棱角，",
       "noteIds": []
     },
     {
       "text": "安置妥帖平不颇。",
-      "pinyin": ["ān", "zhì", "tuǒ", "tiē", "píng", "bù", "pō"],
+      "pinyin": [
+        "ān",
+        "zhì",
+        "tuǒ",
+        "tiē",
+        "píng",
+        "bù",
+        "pō"
+      ],
       "translation": "把石鼓安置得稳稳当当，端端正正不歪斜。",
       "noteIds": []
     },
     {
       "text": "大厦深檐与盖覆，",
-      "pinyin": ["dà", "shà", "shēn", "yán", "yǔ", "gài", "fù"],
+      "pinyin": [
+        "dà",
+        "shà",
+        "shēn",
+        "yán",
+        "yǔ",
+        "gài",
+        "fù"
+      ],
       "translation": "再盖上深广的屋檐，好好遮护，",
       "noteIds": []
     },
     {
       "text": "经历久远期无佗。",
-      "pinyin": ["jīng", "lì", "jiǔ", "yuǎn", "qī", "wú", "tuō"],
+      "pinyin": [
+        "jīng",
+        "lì",
+        "jiǔ",
+        "yuǎn",
+        "qī",
+        "wú",
+        "tuō"
+      ],
       "translation": "但愿经历再久，也不出什么意外。",
-      "noteIds": ["n-tuo2"]
+      "noteIds": [
+        "n-tuo2"
+      ]
     },
     {
       "text": "中朝大官老于事，",
-      "pinyin": ["zhōng", "cháo", "dà", "guān", "lǎo", "yú", "shì"],
+      "pinyin": [
+        "zhōng",
+        "cháo",
+        "dà",
+        "guān",
+        "lǎo",
+        "yú",
+        "shì"
+      ],
       "translation": "朝廷里的大官们办事老成世故，",
       "noteIds": []
     },
     {
       "text": "讵肯感激徒媕婀。",
-      "pinyin": ["jù", "kěn", "gǎn", "jī", "tú", "ān", "ē"],
+      "pinyin": [
+        "jù",
+        "kěn",
+        "gǎn",
+        "jī",
+        "tú",
+        "ān",
+        "ē"
+      ],
       "translation": "哪肯为此动心出力，只会犹犹豫豫。",
-      "noteIds": ["n-ana"]
+      "noteIds": [
+        "n-ana"
+      ]
     },
     {
       "text": "牧童敲火牛砺角，",
-      "pinyin": ["mù", "tóng", "qiāo", "huǒ", "niú", "lì", "jiǎo"],
+      "pinyin": [
+        "mù",
+        "tóng",
+        "qiāo",
+        "huǒ",
+        "niú",
+        "lì",
+        "jiǎo"
+      ],
       "translation": "如今牧童在鼓上敲火，老牛在鼓边磨角，",
       "noteIds": []
     },
     {
       "text": "谁复著手为摩挲。",
-      "pinyin": ["shuí", "fù", "zhuó", "shǒu", "wéi", "mó", "suō"],
+      "pinyin": [
+        "shuí",
+        "fù",
+        "zhuó",
+        "shǒu",
+        "wéi",
+        "mó",
+        "suō"
+      ],
       "translation": "还有谁肯伸手来抚一抚这些宝物呢。",
-      "noteIds": ["n-zhuo"]
+      "noteIds": [
+        "n-zhuo"
+      ]
     },
     {
       "text": "日销月铄就埋没，",
-      "pinyin": ["rì", "xiāo", "yuè", "shuò", "jiù", "mái", "mò"],
+      "pinyin": [
+        "rì",
+        "xiāo",
+        "yuè",
+        "shuò",
+        "jiù",
+        "mái",
+        "mò"
+      ],
       "translation": "日晒月蚀，石鼓一天天销蚀，就要被埋没了，",
-      "noteIds": ["n-shuo"]
+      "noteIds": [
+        "n-shuo"
+      ]
     },
     {
       "text": "六年西顾空吟哦。",
-      "pinyin": ["liù", "nián", "xī", "gù", "kōng", "yín", "é"],
+      "pinyin": [
+        "liù",
+        "nián",
+        "xī",
+        "gù",
+        "kōng",
+        "yín",
+        "é"
+      ],
       "translation": "六年了，我朝西遥望，只能空自叹惜。",
       "noteIds": []
     },
     {
       "text": "羲之俗书趁姿媚，",
-      "pinyin": ["xī", "zhī", "sú", "shū", "chèn", "zī", "mèi"],
+      "pinyin": [
+        "xī",
+        "zhī",
+        "sú",
+        "shū",
+        "chèn",
+        "zī",
+        "mèi"
+      ],
       "translation": "王羲之的书法追求姿态妩媚，",
       "noteIds": []
     },
     {
       "text": "数纸尚可博白鹅。",
-      "pinyin": ["shù", "zhǐ", "shàng", "kě", "bó", "bái", "é"],
+      "pinyin": [
+        "shù",
+        "zhǐ",
+        "shàng",
+        "kě",
+        "bó",
+        "bái",
+        "é"
+      ],
       "translation": "几张字帖还能换来一群白鹅，",
       "noteIds": []
     },
     {
       "text": "继周八代争战罢，",
-      "pinyin": ["jì", "zhōu", "bā", "dài", "zhēng", "zhàn", "bà"],
+      "pinyin": [
+        "jì",
+        "zhōu",
+        "bā",
+        "dài",
+        "zhēng",
+        "zhàn",
+        "bà"
+      ],
       "translation": "周朝以后八个朝代争战不休，",
       "noteIds": []
     },
     {
       "text": "无人收拾理则那。",
-      "pinyin": ["wú", "rén", "shōu", "shí", "lǐ", "zé", "nuó"],
+      "pinyin": [
+        "wú",
+        "rén",
+        "shōu",
+        "shí",
+        "lǐ",
+        "zé",
+        "nuó"
+      ],
       "translation": "没人收拾保护，这道理怎么说得过去呢。",
-      "noteIds": ["n-na"]
+      "noteIds": [
+        "n-na"
+      ]
     },
     {
       "text": "方今太平日无事，",
-      "pinyin": ["fāng", "jīn", "tài", "píng", "rì", "wú", "shì"],
+      "pinyin": [
+        "fāng",
+        "jīn",
+        "tài",
+        "píng",
+        "rì",
+        "wú",
+        "shì"
+      ],
       "translation": "如今正是太平无事的日子，",
       "noteIds": []
     },
     {
       "text": "柄任儒术崇丘轲。",
-      "pinyin": ["bǐng", "rèn", "rú", "shù", "chóng", "qiū", "kē"],
+      "pinyin": [
+        "bǐng",
+        "rèn",
+        "rú",
+        "shù",
+        "chóng",
+        "qiū",
+        "kē"
+      ],
       "translation": "朝廷重用儒学，尊崇孔子和孟子，",
-      "noteIds": ["n-ke"]
+      "noteIds": [
+        "n-ke"
+      ]
     },
     {
       "text": "安能以此上论列，",
-      "pinyin": ["ān", "néng", "yǐ", "cǐ", "shàng", "lùn", "liè"],
+      "pinyin": [
+        "ān",
+        "néng",
+        "yǐ",
+        "cǐ",
+        "shàng",
+        "lùn",
+        "liè"
+      ],
       "translation": "我怎么能把这事提出来议论一番，",
       "noteIds": []
     },
     {
       "text": "愿借辩口如悬河。",
-      "pinyin": ["yuàn", "jiè", "biàn", "kǒu", "rú", "xuán", "hé"],
+      "pinyin": [
+        "yuàn",
+        "jiè",
+        "biàn",
+        "kǒu",
+        "rú",
+        "xuán",
+        "hé"
+      ],
       "translation": "但愿借一张悬河般的辩口，把道理说清。",
       "noteIds": []
     },
     {
       "text": "石鼓之歌止于此，",
-      "pinyin": ["shí", "gǔ", "zhī", "gē", "zhǐ", "yú", "cǐ"],
+      "pinyin": [
+        "shí",
+        "gǔ",
+        "zhī",
+        "gē",
+        "zhǐ",
+        "yú",
+        "cǐ"
+      ],
       "translation": "石鼓歌就写到这里吧，",
       "noteIds": []
     },
     {
       "text": "呜呼吾意其蹉跎。",
-      "pinyin": ["wū", "hū", "wú", "yì", "qí", "cuō", "tuó"],
+      "pinyin": [
+        "wū",
+        "hū",
+        "wú",
+        "yì",
+        "qí",
+        "cuō",
+        "tuó"
+      ],
       "translation": "唉，我的心愿怕是要落空了。",
-      "noteIds": ["n-cuotuo"]
+      "noteIds": [
+        "n-cuotuo"
+      ]
     }
   ],
   "notes": [
@@ -612,5 +1185,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1222
+  "no": 1222,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/shiguge-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《石鼓歌》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

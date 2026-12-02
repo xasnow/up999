@@ -156,10 +156,10 @@
   "updatedAt": "2026-11-24",
   "images": {
     "cover": {
-      "src": "/assets/img/poems/zengwanglun-story.jpg",
-      "width": 2560,
-      "height": 1440,
-      "alt": "《赠汪伦》四格分镜：准备离开、岸上传来歌声、原来是汪伦、情比潭水还深",
+      "src": "/assets/img/poems/zengwanglun-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《赠汪伦》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true
     }

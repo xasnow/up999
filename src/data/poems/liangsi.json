@@ -26,51 +26,113 @@
   "lines": [
     {
       "text": "客去波平槛，",
-      "pinyin": ["kè", "qù", "bō", "píng", "jiàn"],
+      "pinyin": [
+        "kè",
+        "qù",
+        "bō",
+        "píng",
+        "jiàn"
+      ],
       "translation": "客人离去后，池水上涨得与栏杆齐平。",
-      "noteIds": ["n-jian"]
+      "noteIds": [
+        "n-jian"
+      ]
     },
     {
       "text": "蝉休露满枝。",
-      "pinyin": ["chán", "xiū", "lù", "mǎn", "zhī"],
+      "pinyin": [
+        "chán",
+        "xiū",
+        "lù",
+        "mǎn",
+        "zhī"
+      ],
       "translation": "蝉声停歇，露水挂满枝头。",
       "noteIds": []
     },
     {
       "text": "永怀当此节，",
-      "pinyin": ["yǒng", "huái", "dāng", "cǐ", "jié"],
+      "pinyin": [
+        "yǒng",
+        "huái",
+        "dāng",
+        "cǐ",
+        "jié"
+      ],
       "translation": "在这个时节，我久久地思念着你。",
       "noteIds": []
     },
     {
       "text": "倚立自移时。",
-      "pinyin": ["yǐ", "lì", "zì", "yí", "shí"],
+      "pinyin": [
+        "yǐ",
+        "lì",
+        "zì",
+        "yí",
+        "shí"
+      ],
       "translation": "倚着栏杆站立，不知不觉已过了许久。",
-      "noteIds": ["n-yishi"]
+      "noteIds": [
+        "n-yishi"
+      ]
     },
     {
       "text": "北斗兼春远，",
-      "pinyin": ["běi", "dǒu", "jiān", "chūn", "yuǎn"],
+      "pinyin": [
+        "běi",
+        "dǒu",
+        "jiān",
+        "chūn",
+        "yuǎn"
+      ],
       "translation": "你在京城，离我像隔了一年春天那样遥远。",
-      "noteIds": ["n-beidou"]
+      "noteIds": [
+        "n-beidou"
+      ]
     },
     {
       "text": "南陵寓使迟。",
-      "pinyin": ["nán", "líng", "yù", "shǐ", "chí"],
+      "pinyin": [
+        "nán",
+        "líng",
+        "yù",
+        "shǐ",
+        "chí"
+      ],
       "translation": "你寓居南陵，托使者捎来的音信迟迟未至。",
-      "noteIds": ["n-nanling", "n-yushi"]
+      "noteIds": [
+        "n-nanling",
+        "n-yushi"
+      ]
     },
     {
       "text": "天涯占梦数，",
-      "pinyin": ["tiān", "yá", "zhān", "mèng", "shuò"],
+      "pinyin": [
+        "tiān",
+        "yá",
+        "zhān",
+        "mèng",
+        "shuò"
+      ],
       "translation": "我流落天涯，一次次占卜梦的吉凶。",
-      "noteIds": ["n-zhanmeng", "n-shu"]
+      "noteIds": [
+        "n-zhanmeng",
+        "n-shu"
+      ]
     },
     {
       "text": "疑误有新知。",
-      "pinyin": ["yí", "wù", "yǒu", "xīn", "zhī"],
+      "pinyin": [
+        "yí",
+        "wù",
+        "yǒu",
+        "xīn",
+        "zhī"
+      ],
       "translation": "疑心是你有了新的知己，把我耽误忘了。",
-      "noteIds": ["n-xinzhi"]
+      "noteIds": [
+        "n-xinzhi"
+      ]
     }
   ],
   "notes": [
@@ -161,5 +223,15 @@
     "《唐诗三百首》"
   ],
   "status": "published",
-  "updatedAt": "2026-11-26"
+  "updatedAt": "2026-11-26",
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/liangsi-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《凉思》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

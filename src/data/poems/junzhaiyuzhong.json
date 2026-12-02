@@ -9,7 +9,12 @@
   "form": "五言古诗",
   "authorId": "weiyingwu",
   "gradeBand": "ext",
-  "tags": ["友情", "五言古诗", "风雨", "清香"],
+  "tags": [
+    "友情",
+    "五言古诗",
+    "风雨",
+    "清香"
+  ],
   "difficulty": 3,
   "writtenYear": 789,
   "writtenLabel": "公元 789 年（韦应物 52 岁，任苏州刺史，雨中在郡斋宴请顾况等文士）",
@@ -22,121 +27,257 @@
   "lines": [
     {
       "text": "兵卫森画戟，",
-      "pinyin": ["bīng", "wèi", "sēn", "huà", "jǐ"],
+      "pinyin": [
+        "bīng",
+        "wèi",
+        "sēn",
+        "huà",
+        "jǐ"
+      ],
       "translation": "卫兵持着画戟，排列得又密又整齐，",
-      "noteIds": ["n-huaji"]
+      "noteIds": [
+        "n-huaji"
+      ]
     },
     {
       "text": "燕寝凝清香。",
-      "pinyin": ["yàn", "qǐn", "níng", "qīng", "xiāng"],
+      "pinyin": [
+        "yàn",
+        "qǐn",
+        "níng",
+        "qīng",
+        "xiāng"
+      ],
       "translation": "休息的房舍里凝聚着淡淡的清香。",
-      "noteIds": ["n-yanqin"]
+      "noteIds": [
+        "n-yanqin"
+      ]
     },
     {
       "text": "海上风雨至，",
-      "pinyin": ["hǎi", "shàng", "fēng", "yǔ", "zhì"],
+      "pinyin": [
+        "hǎi",
+        "shàng",
+        "fēng",
+        "yǔ",
+        "zhì"
+      ],
       "translation": "海上刮来的风雨到了，",
       "noteIds": []
     },
     {
       "text": "逍遥池阁凉。",
-      "pinyin": ["xiāo", "yáo", "chí", "gé", "liáng"],
+      "pinyin": [
+        "xiāo",
+        "yáo",
+        "chí",
+        "gé",
+        "liáng"
+      ],
       "translation": "池边楼阁里一片逍遥凉爽。",
       "noteIds": []
     },
     {
       "text": "烦疴近消散，",
-      "pinyin": ["fán", "kē", "jìn", "xiāo", "sàn"],
+      "pinyin": [
+        "fán",
+        "kē",
+        "jìn",
+        "xiāo",
+        "sàn"
+      ],
       "translation": "近来的烦闷和疾病渐渐消散，",
-      "noteIds": ["n-fanke"]
+      "noteIds": [
+        "n-fanke"
+      ]
     },
     {
       "text": "嘉宾复满堂。",
-      "pinyin": ["jiā", "bīn", "fù", "mǎn", "táng"],
+      "pinyin": [
+        "jiā",
+        "bīn",
+        "fù",
+        "mǎn",
+        "táng"
+      ],
       "translation": "尊贵的客人又坐满了厅堂。",
       "noteIds": []
     },
     {
       "text": "自惭居处崇，",
-      "pinyin": ["zì", "cán", "jū", "chù", "chóng"],
+      "pinyin": [
+        "zì",
+        "cán",
+        "jū",
+        "chù",
+        "chóng"
+      ],
       "translation": "我惭愧自己住得这么高敞，",
       "noteIds": []
     },
     {
       "text": "未睹斯民康。",
-      "pinyin": ["wèi", "dǔ", "sī", "mín", "kāng"],
+      "pinyin": [
+        "wèi",
+        "dǔ",
+        "sī",
+        "mín",
+        "kāng"
+      ],
       "translation": "却还没有见到这里的百姓都安居乐业。",
       "noteIds": []
     },
     {
       "text": "理会是非遣，",
-      "pinyin": ["lǐ", "huì", "shì", "fēi", "qiǎn"],
+      "pinyin": [
+        "lǐ",
+        "huì",
+        "shì",
+        "fēi",
+        "qiǎn"
+      ],
       "translation": "道理通了，是非自然排遣消散，",
-      "noteIds": ["n-qian"]
+      "noteIds": [
+        "n-qian"
+      ]
     },
     {
       "text": "性达形迹忘。",
-      "pinyin": ["xìng", "dá", "xíng", "jì", "wàng"],
+      "pinyin": [
+        "xìng",
+        "dá",
+        "xíng",
+        "jì",
+        "wàng"
+      ],
       "translation": "性情通达，客套礼节也就忘了。",
       "noteIds": []
     },
     {
       "text": "鲜肥属时禁，",
-      "pinyin": ["xiān", "féi", "zhǔ", "shí", "jìn"],
+      "pinyin": [
+        "xiān",
+        "féi",
+        "zhǔ",
+        "shí",
+        "jìn"
+      ],
       "translation": "鲜鱼肥肉正赶上时令禁食，",
-      "noteIds": ["n-shijin"]
+      "noteIds": [
+        "n-shijin"
+      ]
     },
     {
       "text": "蔬果幸见尝。",
-      "pinyin": ["shū", "guǒ", "xìng", "jiàn", "cháng"],
+      "pinyin": [
+        "shū",
+        "guǒ",
+        "xìng",
+        "jiàn",
+        "cháng"
+      ],
       "translation": "请大家尝尝蔬菜水果吧。",
       "noteIds": []
     },
     {
       "text": "俯饮一杯酒，",
-      "pinyin": ["fǔ", "yǐn", "yī", "bēi", "jiǔ"],
+      "pinyin": [
+        "fǔ",
+        "yǐn",
+        "yī",
+        "bēi",
+        "jiǔ"
+      ],
       "translation": "低头喝下一杯酒，",
       "noteIds": []
     },
     {
       "text": "仰聆金玉章。",
-      "pinyin": ["yǎng", "líng", "jīn", "yù", "zhāng"],
+      "pinyin": [
+        "yǎng",
+        "líng",
+        "jīn",
+        "yù",
+        "zhāng"
+      ],
       "translation": "抬头聆听诸位像金玉一样的好诗。",
-      "noteIds": ["n-jinyuzhang"]
+      "noteIds": [
+        "n-jinyuzhang"
+      ]
     },
     {
       "text": "神欢体自轻，",
-      "pinyin": ["shén", "huān", "tǐ", "zì", "qīng"],
+      "pinyin": [
+        "shén",
+        "huān",
+        "tǐ",
+        "zì",
+        "qīng"
+      ],
       "translation": "精神欢畅，身体自然轻快，",
       "noteIds": []
     },
     {
       "text": "意欲凌风翔。",
-      "pinyin": ["yì", "yù", "líng", "fēng", "xiáng"],
+      "pinyin": [
+        "yì",
+        "yù",
+        "líng",
+        "fēng",
+        "xiáng"
+      ],
       "translation": "真想乘风飞起来。",
       "noteIds": []
     },
     {
       "text": "吴中盛文史，",
-      "pinyin": ["wú", "zhōng", "shèng", "wén", "shǐ"],
+      "pinyin": [
+        "wú",
+        "zhōng",
+        "shèng",
+        "wén",
+        "shǐ"
+      ],
       "translation": "吴中的学问文章向来兴盛，",
       "noteIds": []
     },
     {
       "text": "群彦今汪洋。",
-      "pinyin": ["qún", "yàn", "jīn", "wāng", "yáng"],
+      "pinyin": [
+        "qún",
+        "yàn",
+        "jīn",
+        "wāng",
+        "yáng"
+      ],
       "translation": "今天满座才俊，真像大海一样汪洋。",
-      "noteIds": ["n-yan"]
+      "noteIds": [
+        "n-yan"
+      ]
     },
     {
       "text": "方知大藩地，",
-      "pinyin": ["fāng", "zhī", "dà", "fān", "dì"],
+      "pinyin": [
+        "fāng",
+        "zhī",
+        "dà",
+        "fān",
+        "dì"
+      ],
       "translation": "这才知道一个大州的地方，",
-      "noteIds": ["n-fan"]
+      "noteIds": [
+        "n-fan"
+      ]
     },
     {
       "text": "岂曰财赋强。",
-      "pinyin": ["qǐ", "yuē", "cái", "fù", "qiáng"],
+      "pinyin": [
+        "qǐ",
+        "yuē",
+        "cái",
+        "fù",
+        "qiáng"
+      ],
       "translation": "哪里只是靠财赋多才算强呢！",
       "noteIds": []
     }
@@ -236,7 +377,20 @@
       "standard": "生僻字，注意读音"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "status": "published",
-  "updatedAt": "2026-11-26"
+  "updatedAt": "2026-11-26",
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/junzhaiyuzhong-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《郡斋雨中与诸文士燕集》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

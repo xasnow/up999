@@ -9,7 +9,12 @@
   "form": "五言律诗",
   "authorId": "xuhun",
   "gradeBand": "ext",
-  "tags": ["山水", "五言律诗", "秋天", "红叶"],
+  "tags": [
+    "山水",
+    "五言律诗",
+    "秋天",
+    "红叶"
+  ],
   "difficulty": 3,
   "writtenYear": 832,
   "writtenLabel": "约公元 832 年（许浑 41 岁，秋天赴长安应试，途中夜宿潼关驿楼题诗）",
@@ -20,51 +25,109 @@
   "lines": [
     {
       "text": "红叶晚萧萧，",
-      "pinyin": ["hóng", "yè", "wǎn", "xiāo", "xiāo"],
+      "pinyin": [
+        "hóng",
+        "yè",
+        "wǎn",
+        "xiāo",
+        "xiāo"
+      ],
       "translation": "傍晚，红叶在风中沙沙作响。",
       "noteIds": []
     },
     {
       "text": "长亭酒一瓢。",
-      "pinyin": ["cháng", "tíng", "jiǔ", "yī", "piáo"],
+      "pinyin": [
+        "cháng",
+        "tíng",
+        "jiǔ",
+        "yī",
+        "piáo"
+      ],
       "translation": "我在长亭里喝了一瓢酒。",
       "noteIds": []
     },
     {
       "text": "残云归太华，",
-      "pinyin": ["cán", "yún", "guī", "tài", "huà"],
+      "pinyin": [
+        "cán",
+        "yún",
+        "guī",
+        "tài",
+        "huà"
+      ],
       "translation": "天边的残云飘回华山那边。",
-      "noteIds": ["n-taihua"]
+      "noteIds": [
+        "n-taihua"
+      ]
     },
     {
       "text": "疏雨过中条。",
-      "pinyin": ["shū", "yǔ", "guò", "zhōng", "tiáo"],
+      "pinyin": [
+        "shū",
+        "yǔ",
+        "guò",
+        "zhōng",
+        "tiáo"
+      ],
       "translation": "稀疏的秋雨掠过中条山。",
-      "noteIds": ["n-zhongtiao"]
+      "noteIds": [
+        "n-zhongtiao"
+      ]
     },
     {
       "text": "树色随山迥，",
-      "pinyin": ["shù", "sè", "suí", "shān", "jiǒng"],
+      "pinyin": [
+        "shù",
+        "sè",
+        "suí",
+        "shān",
+        "jiǒng"
+      ],
       "translation": "树木的颜色随着山势越看越远。",
-      "noteIds": ["n-jiong"]
+      "noteIds": [
+        "n-jiong"
+      ]
     },
     {
       "text": "河声入海遥。",
-      "pinyin": ["hé", "shēng", "rù", "hǎi", "yáo"],
+      "pinyin": [
+        "hé",
+        "shēng",
+        "rù",
+        "hǎi",
+        "yáo"
+      ],
       "translation": "黄河的水声流向遥远的大海。",
       "noteIds": []
     },
     {
       "text": "帝乡明日到，",
-      "pinyin": ["dì", "xiāng", "míng", "rì", "dào"],
+      "pinyin": [
+        "dì",
+        "xiāng",
+        "míng",
+        "rì",
+        "dào"
+      ],
       "translation": "明天就要到京城长安了。",
-      "noteIds": ["n-dixiang"]
+      "noteIds": [
+        "n-dixiang"
+      ]
     },
     {
       "text": "犹自梦渔樵。",
-      "pinyin": ["yóu", "zì", "mèng", "yú", "qiáo"],
+      "pinyin": [
+        "yóu",
+        "zì",
+        "mèng",
+        "yú",
+        "qiáo"
+      ],
       "translation": "我却还在梦里惦记着打鱼砍柴的山林生活。",
-      "noteIds": ["n-yuqiao"]
+      "noteIds": [
+        "n-yuqiao"
+      ]
     }
   ],
   "notes": [
@@ -138,8 +201,22 @@
       "standard": "不要读成 jiù"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》", "《丁卯集》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》",
+    "《丁卯集》"
+  ],
   "no": 1102,
   "status": "published",
-  "updatedAt": "2026-11-26"
+  "updatedAt": "2026-11-26",
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/qiurifuquetongguanyilou-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《秋日赴阙题潼关驿楼》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

@@ -255,5 +255,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 2008
+  "no": 2008,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/dieslianhua-tingyuan-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《蝶恋花·庭院深深深几许》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

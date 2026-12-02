@@ -213,10 +213,10 @@
   "updatedAt": "2026-11-26",
   "images": {
     "cover": {
-      "src": "/assets/img/poems/busuanzi-story.jpg",
-      "width": 2560,
-      "height": 1440,
-      "alt": "《卜算子·送鲍浩然之浙东》四格分镜：水像眼睛、山像眉毛、问去哪里、和春同住",
+      "src": "/assets/img/poems/busuanzi-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《卜算子·送鲍浩然之浙东》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true
     }

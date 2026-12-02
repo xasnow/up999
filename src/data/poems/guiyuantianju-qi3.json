@@ -10,7 +10,12 @@
   "authorId": "taoyuanming",
   "gradeBand": "ext",
   "difficulty": 3,
-  "tags": ["田园", "五言古诗", "月亮", "劳动"],
+  "tags": [
+    "田园",
+    "五言古诗",
+    "月亮",
+    "劳动"
+  ],
   "writtenYear": 406,
   "writtenLabel": "公元 406 年（义熙二年，陶渊明辞官归隐次年，躬耕田园时所作）",
   "orderInAuthor": 1,
@@ -21,51 +26,113 @@
   "lines": [
     {
       "text": "种豆南山下，",
-      "pinyin": ["zhòng", "dòu", "nán", "shān", "xià"],
+      "pinyin": [
+        "zhòng",
+        "dòu",
+        "nán",
+        "shān",
+        "xià"
+      ],
       "translation": "我在南山脚下种豆子，",
       "noteIds": []
     },
     {
       "text": "草盛豆苗稀。",
-      "pinyin": ["cǎo", "shèng", "dòu", "miáo", "xī"],
+      "pinyin": [
+        "cǎo",
+        "shèng",
+        "dòu",
+        "miáo",
+        "xī"
+      ],
       "translation": "地里野草长得茂盛，豆苗却很稀少。",
-      "noteIds": ["n-sheng"]
+      "noteIds": [
+        "n-sheng"
+      ]
     },
     {
       "text": "晨兴理荒秽，",
-      "pinyin": ["chén", "xīng", "lǐ", "huāng", "huì"],
+      "pinyin": [
+        "chén",
+        "xīng",
+        "lǐ",
+        "huāng",
+        "huì"
+      ],
       "translation": "清晨早起去清理田里的杂草，",
-      "noteIds": ["n-chenxing", "n-huanghui"]
+      "noteIds": [
+        "n-chenxing",
+        "n-huanghui"
+      ]
     },
     {
       "text": "带月荷锄归。",
-      "pinyin": ["dài", "yuè", "hè", "chú", "guī"],
+      "pinyin": [
+        "dài",
+        "yuè",
+        "hè",
+        "chú",
+        "guī"
+      ],
       "translation": "傍晚顶着月亮，扛着锄头回家。",
-      "noteIds": ["n-he"]
+      "noteIds": [
+        "n-he"
+      ]
     },
     {
       "text": "道狭草木长，",
-      "pinyin": ["dào", "xiá", "cǎo", "mù", "cháng"],
+      "pinyin": [
+        "dào",
+        "xiá",
+        "cǎo",
+        "mù",
+        "cháng"
+      ],
       "translation": "田间小路窄窄的，草木长得又高又密，",
-      "noteIds": ["n-caomuchang"]
+      "noteIds": [
+        "n-caomuchang"
+      ]
     },
     {
       "text": "夕露沾我衣。",
-      "pinyin": ["xī", "lù", "zhān", "wǒ", "yī"],
+      "pinyin": [
+        "xī",
+        "lù",
+        "zhān",
+        "wǒ",
+        "yī"
+      ],
       "translation": "傍晚的露水沾湿了我的衣裳。",
-      "noteIds": ["n-xilu"]
+      "noteIds": [
+        "n-xilu"
+      ]
     },
     {
       "text": "衣沾不足惜，",
-      "pinyin": ["yī", "zhān", "bù", "zú", "xī"],
+      "pinyin": [
+        "yī",
+        "zhān",
+        "bù",
+        "zú",
+        "xī"
+      ],
       "translation": "衣服湿了并不值得惋惜，",
       "noteIds": []
     },
     {
       "text": "但使愿无违。",
-      "pinyin": ["dàn", "shǐ", "yuàn", "wú", "wéi"],
+      "pinyin": [
+        "dàn",
+        "shǐ",
+        "yuàn",
+        "wú",
+        "wéi"
+      ],
       "translation": "只要不违背归隐田园的心愿就好。",
-      "noteIds": ["n-danshi", "n-yuanwuwei"]
+      "noteIds": [
+        "n-danshi",
+        "n-yuanwuwei"
+      ]
     }
   ],
   "notes": [
@@ -122,18 +189,61 @@
   "appreciation": "这首诗写得像一篇劳动日记。诗人亲手在南山下种豆，草比苗多，他也老老实实地写出来，一点也不装样子。最动人的是“带月荷锄归”：月亮升起来了，一个人扛着锄头走在窄窄的田埂上，虽然劳累，心里却踏实。因为种地是他自己选的生活，“愿无违”三个字，就是全诗的心里话。",
   "background": "公元405年，陶渊明辞去彭泽县令，从此归隐田园，第二年写下组诗《归园田居》。这首是第三首，写的就是他种豆锄草的一天：清晨出门劳作，直到月亮升起才扛着锄头回家。",
   "storyline": [
-    { "step": 1, "title": "南山种豆", "text": "诗人在南山脚下开出一块豆田，亲手播下豆种。" },
-    { "step": 2, "title": "早起锄草", "text": "天刚亮他就下地清理荒草，可田里草多苗稀，活儿实在不少。" },
-    { "step": 3, "title": "带月而归", "text": "月亮升起来了，他扛着锄头，沿着窄窄的小路往家走。" },
-    { "step": 4, "title": "衣湿心不悔", "text": "露水打湿衣裳，他一点也不心疼，只要心愿不被违背就满足。" }
+    {
+      "step": 1,
+      "title": "南山种豆",
+      "text": "诗人在南山脚下开出一块豆田，亲手播下豆种。"
+    },
+    {
+      "step": 2,
+      "title": "早起锄草",
+      "text": "天刚亮他就下地清理荒草，可田里草多苗稀，活儿实在不少。"
+    },
+    {
+      "step": 3,
+      "title": "带月而归",
+      "text": "月亮升起来了，他扛着锄头，沿着窄窄的小路往家走。"
+    },
+    {
+      "step": 4,
+      "title": "衣湿心不悔",
+      "text": "露水打湿衣裳，他一点也不心疼，只要心愿不被违背就满足。"
+    }
   ],
   "pinyinNotes": [
-    { "char": "荷", "reading": "hè", "reason": "“带月荷锄归”的“荷”是扛着的意思，读 hè。", "standard": "不要读成 hé（荷花的荷）" },
-    { "char": "秽", "reading": "huì", "reason": "“荒秽”指田里的杂草，读 huì。", "standard": "不要误读成 suì" },
-    { "char": "兴", "reading": "xīng", "reason": "“晨兴”是早晨起床的意思，读 xīng。", "standard": "不要读成 xìng" }
+    {
+      "char": "荷",
+      "reading": "hè",
+      "reason": "“带月荷锄归”的“荷”是扛着的意思，读 hè。",
+      "standard": "不要读成 hé（荷花的荷）"
+    },
+    {
+      "char": "秽",
+      "reading": "huì",
+      "reason": "“荒秽”指田里的杂草，读 huì。",
+      "standard": "不要误读成 suì"
+    },
+    {
+      "char": "兴",
+      "reading": "xīng",
+      "reason": "“晨兴”是早晨起床的意思，读 xīng。",
+      "standard": "不要读成 xìng"
+    }
   ],
-  "sources": ["《陶渊明集》"],
+  "sources": [
+    "《陶渊明集》"
+  ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 3007
+  "no": 3007,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/guiyuantianju-qi3-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《归园田居·其三》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

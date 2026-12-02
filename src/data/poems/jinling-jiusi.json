@@ -194,5 +194,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1208
+  "no": 1208,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/jinling-jiusi-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《金陵酒肆留别》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

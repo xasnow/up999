@@ -10,7 +10,12 @@
   "authorId": "changjian",
   "gradeBand": "ext",
   "difficulty": 3,
-  "tags": ["友情", "五言古诗", "孤云", "松月"],
+  "tags": [
+    "友情",
+    "五言古诗",
+    "孤云",
+    "松月"
+  ],
   "writtenYear": 734,
   "writtenLabel": "约公元 734 年（常建 27 岁，夜宿王昌龄旧日隐居处）",
   "orderInAuthor": 1,
@@ -20,51 +25,111 @@
   "lines": [
     {
       "text": "清溪深不测，",
-      "pinyin": ["qīng", "xī", "shēn", "bú", "cè"],
+      "pinyin": [
+        "qīng",
+        "xī",
+        "shēn",
+        "bú",
+        "cè"
+      ],
       "translation": "清溪深得望不到底，",
       "noteIds": []
     },
     {
       "text": "隐处唯孤云。",
-      "pinyin": ["yǐn", "chù", "wéi", "gū", "yún"],
+      "pinyin": [
+        "yǐn",
+        "chù",
+        "wéi",
+        "gū",
+        "yún"
+      ],
       "translation": "隐居的地方只见一朵孤云。",
-      "noteIds": ["n-yinchu"]
+      "noteIds": [
+        "n-yinchu"
+      ]
     },
     {
       "text": "松际露微月，",
-      "pinyin": ["sōng", "jì", "lù", "wēi", "yuè"],
+      "pinyin": [
+        "sōng",
+        "jì",
+        "lù",
+        "wēi",
+        "yuè"
+      ],
       "translation": "松树间露出细细的月牙，",
       "noteIds": []
     },
     {
       "text": "清光犹为君。",
-      "pinyin": ["qīng", "guāng", "yóu", "wèi", "jūn"],
+      "pinyin": [
+        "qīng",
+        "guāng",
+        "yóu",
+        "wèi",
+        "jūn"
+      ],
       "translation": "清亮的光还在照着你。",
-      "noteIds": ["n-weiwei"]
+      "noteIds": [
+        "n-weiwei"
+      ]
     },
     {
       "text": "茅亭宿花影，",
-      "pinyin": ["máo", "tíng", "sù", "huā", "yǐng"],
+      "pinyin": [
+        "máo",
+        "tíng",
+        "sù",
+        "huā",
+        "yǐng"
+      ],
       "translation": "茅亭边花影安睡，",
-      "noteIds": ["n-maoting"]
+      "noteIds": [
+        "n-maoting"
+      ]
     },
     {
       "text": "药院滋苔纹。",
-      "pinyin": ["yào", "yuàn", "zī", "tái", "wén"],
+      "pinyin": [
+        "yào",
+        "yuàn",
+        "zī",
+        "tái",
+        "wén"
+      ],
       "translation": "药院里青苔的纹路悄悄生长。",
-      "noteIds": ["n-yaoyuan"]
+      "noteIds": [
+        "n-yaoyuan"
+      ]
     },
     {
       "text": "余亦谢时去，",
-      "pinyin": ["yú", "yì", "xiè", "shí", "qù"],
+      "pinyin": [
+        "yú",
+        "yì",
+        "xiè",
+        "shí",
+        "qù"
+      ],
       "translation": "我也要辞别尘世而去，",
-      "noteIds": ["n-xieshi"]
+      "noteIds": [
+        "n-xieshi"
+      ]
     },
     {
       "text": "西山鸾鹤群。",
-      "pinyin": ["xī", "shān", "luán", "hè", "qún"],
+      "pinyin": [
+        "xī",
+        "shān",
+        "luán",
+        "hè",
+        "qún"
+      ],
       "translation": "到西山与鸾鸟仙鹤结伴。",
-      "noteIds": ["n-luanhe"]
+      "noteIds": [
+        "n-luanhe"
+      ]
     }
   ],
   "notes": [
@@ -134,15 +199,13 @@
     {
       "char": "为",
       "reading": "wèi",
-      "reason": "“清光犹为君”的“为”是“照向、给予”的意思，读 wèi。"
-      ,
+      "reason": "“清光犹为君”的“为”是“照向、给予”的意思，读 wèi。",
       "standard": "不要读成 wéi"
     },
     {
       "char": "宿花影",
       "reading": "sù",
-      "reason": "宿指花影像安歇睡去一样静静不动，读 sù。"
-      ,
+      "reason": "宿指花影像安歇睡去一样静静不动，读 sù。",
       "standard": "不要读成 xiǔ"
     },
     {
@@ -151,8 +214,21 @@
       "reason": "鸾是传说中凤凰一类的神鸟，鸾鹤指隐士的仙伴。"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1194
+  "no": 1194,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/suwangchanglingyinju-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《宿王昌龄隐居》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

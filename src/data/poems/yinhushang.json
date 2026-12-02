@@ -160,5 +160,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 119
+  "no": 119,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/yinhushang-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《饮湖上初晴后雨》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

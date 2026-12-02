@@ -213,10 +213,10 @@
   "updatedAt": "2026-11-26",
   "images": {
     "cover": {
-      "src": "/assets/img/poems/chunyexiyu-story.jpg",
-      "width": 2560,
-      "height": 1440,
-      "alt": "《春夜喜雨》四格分镜：盼雨、雨来了、听雨、想象花开",
+      "src": "/assets/img/poems/chunyexiyu-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《春夜喜雨》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true
     }

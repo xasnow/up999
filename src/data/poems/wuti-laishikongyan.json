@@ -26,51 +26,131 @@
   "lines": [
     {
       "text": "来是空言去绝踪，",
-      "pinyin": ["lái", "shì", "kōng", "yán", "qù", "jué", "zōng"],
+      "pinyin": [
+        "lái",
+        "shì",
+        "kōng",
+        "yán",
+        "qù",
+        "jué",
+        "zōng"
+      ],
       "translation": "说要来终究是空话，一去便再无踪影，",
-      "noteIds": ["n-kongyan"]
+      "noteIds": [
+        "n-kongyan"
+      ]
     },
     {
       "text": "月斜楼上五更钟。",
-      "pinyin": ["yuè", "xié", "lóu", "shàng", "wǔ", "gēng", "zhōng"],
+      "pinyin": [
+        "yuè",
+        "xié",
+        "lóu",
+        "shàng",
+        "wǔ",
+        "gēng",
+        "zhōng"
+      ],
       "translation": "月亮西斜，楼上响起了五更的钟声。",
       "noteIds": []
     },
     {
       "text": "梦为远别啼难唤，",
-      "pinyin": ["mèng", "wéi", "yuǎn", "bié", "tí", "nán", "huàn"],
+      "pinyin": [
+        "mèng",
+        "wéi",
+        "yuǎn",
+        "bié",
+        "tí",
+        "nán",
+        "huàn"
+      ],
       "translation": "梦中因远别而悲啼，醒来却难再唤回，",
-      "noteIds": ["n-tinanhuan"]
+      "noteIds": [
+        "n-tinanhuan"
+      ]
     },
     {
       "text": "书被催成墨未浓。",
-      "pinyin": ["shū", "bèi", "cuī", "chéng", "mò", "wèi", "nóng"],
+      "pinyin": [
+        "shū",
+        "bèi",
+        "cuī",
+        "chéng",
+        "mò",
+        "wèi",
+        "nóng"
+      ],
       "translation": "急切之下写成书信，墨还没有磨浓。",
-      "noteIds": ["n-cuicheng"]
+      "noteIds": [
+        "n-cuicheng"
+      ]
     },
     {
       "text": "蜡照半笼金翡翠，",
-      "pinyin": ["là", "zhào", "bàn", "lóng", "jīn", "fěi", "cuì"],
+      "pinyin": [
+        "là",
+        "zhào",
+        "bàn",
+        "lóng",
+        "jīn",
+        "fěi",
+        "cuì"
+      ],
       "translation": "烛光半照着绣有金翡翠的帷幕，",
-      "noteIds": ["n-jinfeicui"]
+      "noteIds": [
+        "n-jinfeicui"
+      ]
     },
     {
       "text": "麝熏微度绣芙蓉。",
-      "pinyin": ["shè", "xūn", "wēi", "dù", "xiù", "fú", "róng"],
+      "pinyin": [
+        "shè",
+        "xūn",
+        "wēi",
+        "dù",
+        "xiù",
+        "fú",
+        "róng"
+      ],
       "translation": "麝香轻轻飘过绣有芙蓉的帐褥。",
-      "noteIds": ["n-shexun", "n-xiufurong"]
+      "noteIds": [
+        "n-shexun",
+        "n-xiufurong"
+      ]
     },
     {
       "text": "刘郎已恨蓬山远，",
-      "pinyin": ["liú", "láng", "yǐ", "hèn", "péng", "shān", "yuǎn"],
+      "pinyin": [
+        "liú",
+        "láng",
+        "yǐ",
+        "hèn",
+        "péng",
+        "shān",
+        "yuǎn"
+      ],
       "translation": "刘郎早已怨恨蓬莱仙山遥远，",
-      "noteIds": ["n-liulang", "n-pengshan"]
+      "noteIds": [
+        "n-liulang",
+        "n-pengshan"
+      ]
     },
     {
       "text": "更隔蓬山一万重。",
-      "pinyin": ["gèng", "gé", "péng", "shān", "yī", "wàn", "chóng"],
+      "pinyin": [
+        "gèng",
+        "gé",
+        "péng",
+        "shān",
+        "yī",
+        "wàn",
+        "chóng"
+      ],
       "translation": "而你所居的地方，更隔着蓬山一万重。",
-      "noteIds": ["n-gengge"]
+      "noteIds": [
+        "n-gengge"
+      ]
     }
   ],
   "notes": [
@@ -172,5 +252,15 @@
     "《唐诗三百首》"
   ],
   "status": "published",
-  "updatedAt": "2026-11-26"
+  "updatedAt": "2026-11-26",
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/wuti-laishikongyan-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《无题·来是空言去绝踪》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

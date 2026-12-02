@@ -10,7 +10,12 @@
   "authorId": "zhangqiao",
   "gradeBand": "ext",
   "difficulty": 3,
-  "tags": ["边塞", "五言律诗", "青冢", "号角"],
+  "tags": [
+    "边塞",
+    "五言律诗",
+    "青冢",
+    "号角"
+  ],
   "writtenYear": 851,
   "writtenLabel": "约公元 851 年（唐宣宗大中年间，河湟归唐、边地安定）",
   "orderInAuthor": 1,
@@ -20,49 +25,107 @@
   "lines": [
     {
       "text": "调角断清秋，",
-      "pinyin": ["tiáo", "jiǎo", "duàn", "qīng", "qiū"],
+      "pinyin": [
+        "tiáo",
+        "jiǎo",
+        "duàn",
+        "qīng",
+        "qiū"
+      ],
       "translation": "号角声停了，清秋的边地一片安宁，",
-      "noteIds": ["n-tiaojiao"]
+      "noteIds": [
+        "n-tiaojiao"
+      ]
     },
     {
       "text": "征人倚戍楼。",
-      "pinyin": ["zhēng", "rén", "yǐ", "shù", "lóu"],
+      "pinyin": [
+        "zhēng",
+        "rén",
+        "yǐ",
+        "shù",
+        "lóu"
+      ],
       "translation": "士兵们悠闲地靠着戍楼。",
-      "noteIds": ["n-shulou"]
+      "noteIds": [
+        "n-shulou"
+      ]
     },
     {
       "text": "春风对青冢，",
-      "pinyin": ["chūn", "fēng", "duì", "qīng", "zhǒng"],
+      "pinyin": [
+        "chūn",
+        "fēng",
+        "duì",
+        "qīng",
+        "zhǒng"
+      ],
       "translation": "仿佛春风正对着昭君的青冢吹拂，",
-      "noteIds": ["n-qingzhong"]
+      "noteIds": [
+        "n-qingzhong"
+      ]
     },
     {
       "text": "白日落梁州。",
-      "pinyin": ["bái", "rì", "luò", "liáng", "zhōu"],
+      "pinyin": [
+        "bái",
+        "rì",
+        "luò",
+        "liáng",
+        "zhōu"
+      ],
       "translation": "太阳缓缓落向梁州。",
-      "noteIds": ["n-liangzhou"]
+      "noteIds": [
+        "n-liangzhou"
+      ]
     },
     {
       "text": "大汉无兵阻，",
-      "pinyin": ["dà", "hàn", "wú", "bīng", "zǔ"],
+      "pinyin": [
+        "dà",
+        "hàn",
+        "wú",
+        "bīng",
+        "zǔ"
+      ],
       "translation": "大唐境内再没有兵戈阻拦，",
       "noteIds": []
     },
     {
       "text": "穷边有客游。",
-      "pinyin": ["qióng", "biān", "yǒu", "kè", "yóu"],
+      "pinyin": [
+        "qióng",
+        "biān",
+        "yǒu",
+        "kè",
+        "yóu"
+      ],
       "translation": "极远的边地上也有游人往来。",
       "noteIds": []
     },
     {
       "text": "蕃情似此水，",
-      "pinyin": ["fān", "qíng", "sì", "cǐ", "shuǐ"],
+      "pinyin": [
+        "fān",
+        "qíng",
+        "sì",
+        "cǐ",
+        "shuǐ"
+      ],
       "translation": "边地各族人民的心就像眼前的河水，",
-      "noteIds": ["n-fanqing"]
+      "noteIds": [
+        "n-fanqing"
+      ]
     },
     {
       "text": "长愿向南流。",
-      "pinyin": ["cháng", "yuàn", "xiàng", "nán", "liú"],
+      "pinyin": [
+        "cháng",
+        "yuàn",
+        "xiàng",
+        "nán",
+        "liú"
+      ],
       "translation": "但愿长长久久地向南流去。",
       "noteIds": []
     }
@@ -128,27 +191,37 @@
     {
       "char": "调角",
       "reading": "tiáo jiǎo",
-      "reason": "“调”指吹奏乐曲，读 tiáo；角指号角。"
-      ,
+      "reason": "“调”指吹奏乐曲，读 tiáo；角指号角。",
       "standard": "“调”不要读成 diào"
     },
     {
       "char": "戍楼",
       "reading": "shù lóu",
-      "reason": "戍指驻守边防。"
-      ,
+      "reason": "戍指驻守边防。",
       "standard": "注意与“戌”（xū）、“戊”（wù）区分"
     },
     {
       "char": "青冢",
       "reading": "qīng zhǒng",
-      "reason": "冢指坟墓，青冢即王昭君墓。"
-      ,
+      "reason": "冢指坟墓，青冢即王昭君墓。",
       "standard": "不要读成 zhòng"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1100
+  "no": 1100,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/shubianshi-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《书边事》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

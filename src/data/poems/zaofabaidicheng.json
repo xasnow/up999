@@ -166,10 +166,10 @@
   "updatedAt": "2026-11-24",
   "images": {
     "cover": {
-      "src": "/assets/img/poems/zaofabaidicheng-story.jpg",
-      "width": 2560,
-      "height": 1440,
-      "alt": "《早发白帝城》四格分镜：突然遇赦、清早出发、猿声相伴、顺水回家",
+      "src": "/assets/img/poems/zaofabaidicheng-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《早发白帝城》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true
     }

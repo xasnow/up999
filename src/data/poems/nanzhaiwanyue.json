@@ -265,5 +265,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1168
+  "no": 1168,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/nanzhaiwanyue-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《同从弟销南斋玩月忆山阴崔少府》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

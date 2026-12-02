@@ -9,7 +9,12 @@
   "form": "七言绝句",
   "authorId": "zhuqingyu",
   "gradeBand": "ext",
-  "tags": ["应试", "七言绝句", "红烛", "画眉"],
+  "tags": [
+    "应试",
+    "七言绝句",
+    "红烛",
+    "画眉"
+  ],
   "difficulty": 3,
   "writtenYear": 826,
   "writtenLabel": "约公元 826 年（朱庆馀 30 岁，进京应进士科考试前，以此诗行卷求张籍指点）",
@@ -20,27 +25,67 @@
   "lines": [
     {
       "text": "洞房昨夜停红烛，",
-      "pinyin": ["dòng", "fáng", "zuó", "yè", "tíng", "hóng", "zhú"],
+      "pinyin": [
+        "dòng",
+        "fáng",
+        "zuó",
+        "yè",
+        "tíng",
+        "hóng",
+        "zhú"
+      ],
       "translation": "新婚的屋子里，昨夜点着一对红烛。",
-      "noteIds": ["n-dongfang", "n-ting"]
+      "noteIds": [
+        "n-dongfang",
+        "n-ting"
+      ]
     },
     {
       "text": "待晓堂前拜舅姑。",
-      "pinyin": ["dài", "xiǎo", "táng", "qián", "bài", "jiù", "gū"],
+      "pinyin": [
+        "dài",
+        "xiǎo",
+        "táng",
+        "qián",
+        "bài",
+        "jiù",
+        "gū"
+      ],
       "translation": "新娘等到天亮，就要到堂前拜见公婆。",
-      "noteIds": ["n-jiugu"]
+      "noteIds": [
+        "n-jiugu"
+      ]
     },
     {
       "text": "妆罢低声问夫婿，",
-      "pinyin": ["zhuāng", "bà", "dī", "shēng", "wèn", "fū", "xù"],
+      "pinyin": [
+        "zhuāng",
+        "bà",
+        "dī",
+        "shēng",
+        "wèn",
+        "fū",
+        "xù"
+      ],
       "translation": "梳妆完毕，她轻轻问身旁的丈夫：",
       "noteIds": []
     },
     {
       "text": "画眉深浅入时无。",
-      "pinyin": ["huà", "méi", "shēn", "qiǎn", "rù", "shí", "wú"],
+      "pinyin": [
+        "huà",
+        "méi",
+        "shēn",
+        "qiǎn",
+        "rù",
+        "shí",
+        "wú"
+      ],
       "translation": "我眉毛画的浓淡，时髦不时髦？",
-      "noteIds": ["n-rushi", "n-wu"]
+      "noteIds": [
+        "n-rushi",
+        "n-wu"
+      ]
     }
   ],
   "notes": [
@@ -117,8 +162,21 @@
       "reason": "句末的疑问语气词，相当于“吗”，读 wú。"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1016
+  "no": 1016,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/jinshishangzhangshuibu-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《近试上张水部》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

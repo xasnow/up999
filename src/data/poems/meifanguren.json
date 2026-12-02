@@ -10,7 +10,12 @@
   "authorId": "zhangzhi",
   "gradeBand": "ext",
   "difficulty": 3,
-  "tags": ["思念", "五言律诗", "边城", "残旗"],
+  "tags": [
+    "思念",
+    "五言律诗",
+    "边城",
+    "残旗"
+  ],
   "writtenYear": 808,
   "writtenLabel": "约公元 808 年（中唐边地战事频仍，友人戍边覆没后）",
   "orderInAuthor": 1,
@@ -20,49 +25,105 @@
   "lines": [
     {
       "text": "前年戍月支，",
-      "pinyin": ["qián", "nián", "shù", "yuè", "zhī"],
+      "pinyin": [
+        "qián",
+        "nián",
+        "shù",
+        "yuè",
+        "zhī"
+      ],
       "translation": "前年你驻守在月支一带，",
-      "noteIds": ["n-shuyuezhi"]
+      "noteIds": [
+        "n-shuyuezhi"
+      ]
     },
     {
       "text": "城下没全师。",
-      "pinyin": ["chéng", "xià", "mò", "quán", "shī"],
+      "pinyin": [
+        "chéng",
+        "xià",
+        "mò",
+        "quán",
+        "shī"
+      ],
       "translation": "城下唐军全军覆没。",
-      "noteIds": ["n-moquanshi"]
+      "noteIds": [
+        "n-moquanshi"
+      ]
     },
     {
       "text": "蕃汉断消息，",
-      "pinyin": ["fān", "hàn", "duàn", "xiāo", "xī"],
+      "pinyin": [
+        "fān",
+        "hàn",
+        "duàn",
+        "xiāo",
+        "xī"
+      ],
       "translation": "蕃汉之间消息断绝，",
       "noteIds": []
     },
     {
       "text": "死生长别离。",
-      "pinyin": ["sǐ", "shēng", "zhǎng", "bié", "lí"],
+      "pinyin": [
+        "sǐ",
+        "shēng",
+        "zhǎng",
+        "bié",
+        "lí"
+      ],
       "translation": "是死是生，从此天各一方。",
       "noteIds": []
     },
     {
       "text": "无人收废帐，",
-      "pinyin": ["wú", "rén", "shōu", "fèi", "zhàng"],
+      "pinyin": [
+        "wú",
+        "rén",
+        "shōu",
+        "fèi",
+        "zhàng"
+      ],
       "translation": "无人去收拾废弃的营帐，",
-      "noteIds": ["n-feizhang"]
+      "noteIds": [
+        "n-feizhang"
+      ]
     },
     {
       "text": "归马识残旗。",
-      "pinyin": ["guī", "mǎ", "shí", "cán", "qí"],
+      "pinyin": [
+        "guī",
+        "mǎ",
+        "shí",
+        "cán",
+        "qí"
+      ],
       "translation": "逃回的战马还认得残破的军旗。",
       "noteIds": []
     },
     {
       "text": "欲祭疑君在，",
-      "pinyin": ["yù", "jì", "yí", "jūn", "zài"],
+      "pinyin": [
+        "yù",
+        "jì",
+        "yí",
+        "jūn",
+        "zài"
+      ],
       "translation": "我想祭奠你，又疑心你还活着，",
-      "noteIds": ["n-yuji"]
+      "noteIds": [
+        "n-yuji"
+      ]
     },
     {
       "text": "天涯哭此时。",
-      "pinyin": ["tiān", "yá", "kū", "cǐ", "shí"],
+      "pinyin": [
+        "tiān",
+        "yá",
+        "kū",
+        "cǐ",
+        "shí"
+      ],
       "translation": "只能在天涯之外，为你痛哭在这时候。",
       "noteIds": []
     }
@@ -122,27 +183,37 @@
     {
       "char": "没",
       "reading": "mò",
-      "reason": "“没全师”指全军覆没，读 mò。"
-      ,
+      "reason": "“没全师”指全军覆没，读 mò。",
       "standard": "不要读成 méi"
     },
     {
       "char": "戍",
       "reading": "shù",
-      "reason": "戍指驻守边防。"
-      ,
+      "reason": "戍指驻守边防。",
       "standard": "注意与“戌”（xū）区分"
     },
     {
       "char": "蕃",
       "reading": "fān",
-      "reason": "这里通“番”，指吐蕃等外族；单独用于国名“吐蕃”时读 bō。"
-      ,
+      "reason": "这里通“番”，指吐蕃等外族；单独用于国名“吐蕃”时读 bō。",
       "standard": "不要读成 fán"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1101
+  "no": 1101,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/meifanguren-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《没蕃故人》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

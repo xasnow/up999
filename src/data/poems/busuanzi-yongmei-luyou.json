@@ -204,5 +204,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 2017
+  "no": 2017,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/busuanzi-yongmei-luyou-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《卜算子·咏梅》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

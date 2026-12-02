@@ -9,7 +9,12 @@
   "form": "五言乐府",
   "authorId": "lulun",
   "gradeBand": "ext",
-  "tags": ["边塞", "五言乐府", "鼓声", "山川"],
+  "tags": [
+    "边塞",
+    "五言乐府",
+    "鼓声",
+    "山川"
+  ],
   "difficulty": 3,
   "writtenYear": 790,
   "writtenLabel": "约公元 790 年（卢纶 51 岁，《塞下曲》组诗第三首，写将士凯旋庆功）",
@@ -20,27 +25,59 @@
   "lines": [
     {
       "text": "野幕敞琼筵，",
-      "pinyin": ["yě", "mù", "chǎng", "qióng", "yán"],
+      "pinyin": [
+        "yě",
+        "mù",
+        "chǎng",
+        "qióng",
+        "yán"
+      ],
       "translation": "野外的营帐里摆开了精美的筵席，",
-      "noteIds": ["n-yemu", "n-qiongyan"]
+      "noteIds": [
+        "n-yemu",
+        "n-qiongyan"
+      ]
     },
     {
       "text": "羌戎贺劳旋。",
-      "pinyin": ["qiāng", "róng", "hè", "láo", "xuán"],
+      "pinyin": [
+        "qiāng",
+        "róng",
+        "hè",
+        "láo",
+        "xuán"
+      ],
       "translation": "边疆各族的人都来庆贺、慰劳凯旋的将士。",
-      "noteIds": ["n-qiangrong", "n-helaoxuan"]
+      "noteIds": [
+        "n-qiangrong",
+        "n-helaoxuan"
+      ]
     },
     {
       "text": "醉和金甲舞，",
-      "pinyin": ["zuì", "hé", "jīn", "jiǎ", "wǔ"],
+      "pinyin": [
+        "zuì",
+        "hé",
+        "jīn",
+        "jiǎ",
+        "wǔ"
+      ],
       "translation": "将士们喝得高兴，披着铁甲跳起舞来，",
       "noteIds": []
     },
     {
       "text": "雷鼓动山川。",
-      "pinyin": ["léi", "gǔ", "dòng", "shān", "chuān"],
+      "pinyin": [
+        "léi",
+        "gǔ",
+        "dòng",
+        "shān",
+        "chuān"
+      ],
       "translation": "擂鼓的声音像雷一样，震动了山川。",
-      "noteIds": ["n-leigu"]
+      "noteIds": [
+        "n-leigu"
+      ]
     }
   ],
   "notes": [
@@ -112,8 +149,21 @@
       "reason": "羌是古代西北的民族名，读 qiāng。"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "no": 1262,
   "status": "published",
-  "updatedAt": "2026-11-26"
+  "updatedAt": "2026-11-26",
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/saixiaqu-3-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《塞下曲·野幕敞琼筵》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

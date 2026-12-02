@@ -26,51 +26,128 @@
   "lines": [
     {
       "text": "相见时难别亦难，",
-      "pinyin": ["xiāng", "jiàn", "shí", "nán", "bié", "yì", "nán"],
+      "pinyin": [
+        "xiāng",
+        "jiàn",
+        "shí",
+        "nán",
+        "bié",
+        "yì",
+        "nán"
+      ],
       "translation": "相见本就艰难，离别时更难分难舍，",
       "noteIds": []
     },
     {
       "text": "东风无力百花残。",
-      "pinyin": ["dōng", "fēng", "wú", "lì", "bǎi", "huā", "cán"],
+      "pinyin": [
+        "dōng",
+        "fēng",
+        "wú",
+        "lì",
+        "bǎi",
+        "huā",
+        "cán"
+      ],
       "translation": "东风已经无力，百花纷纷凋残。",
-      "noteIds": ["n-dongfeng"]
+      "noteIds": [
+        "n-dongfeng"
+      ]
     },
     {
       "text": "春蚕到死丝方尽，",
-      "pinyin": ["chūn", "cán", "dào", "sǐ", "sī", "fāng", "jìn"],
+      "pinyin": [
+        "chūn",
+        "cán",
+        "dào",
+        "sǐ",
+        "sī",
+        "fāng",
+        "jìn"
+      ],
       "translation": "春蚕直到死去，才把丝吐尽，",
-      "noteIds": ["n-sifangjin"]
+      "noteIds": [
+        "n-sifangjin"
+      ]
     },
     {
       "text": "蜡炬成灰泪始干。",
-      "pinyin": ["là", "jù", "chéng", "huī", "lèi", "shǐ", "gān"],
+      "pinyin": [
+        "là",
+        "jù",
+        "chéng",
+        "huī",
+        "lèi",
+        "shǐ",
+        "gān"
+      ],
       "translation": "蜡烛烧成灰烬，蜡泪才会流干。",
-      "noteIds": ["n-laju"]
+      "noteIds": [
+        "n-laju"
+      ]
     },
     {
       "text": "晓镜但愁云鬓改，",
-      "pinyin": ["xiǎo", "jìng", "dàn", "chóu", "yún", "bìn", "gǎi"],
+      "pinyin": [
+        "xiǎo",
+        "jìng",
+        "dàn",
+        "chóu",
+        "yún",
+        "bìn",
+        "gǎi"
+      ],
       "translation": "早晨照镜，只愁鬓发如云却日渐改变，",
-      "noteIds": ["n-yunbin"]
+      "noteIds": [
+        "n-yunbin"
+      ]
     },
     {
       "text": "夜吟应觉月光寒。",
-      "pinyin": ["yè", "yín", "yīng", "jué", "yuè", "guāng", "hán"],
+      "pinyin": [
+        "yè",
+        "yín",
+        "yīng",
+        "jué",
+        "yuè",
+        "guāng",
+        "hán"
+      ],
       "translation": "夜里吟诗，应觉得月光的寒意。",
       "noteIds": []
     },
     {
       "text": "蓬山此去无多路，",
-      "pinyin": ["péng", "shān", "cǐ", "qù", "wú", "duō", "lù"],
+      "pinyin": [
+        "péng",
+        "shān",
+        "cǐ",
+        "qù",
+        "wú",
+        "duō",
+        "lù"
+      ],
       "translation": "对方的住处从这里去本没有多少路，",
-      "noteIds": ["n-pengshan"]
+      "noteIds": [
+        "n-pengshan"
+      ]
     },
     {
       "text": "青鸟殷勤为探看。",
-      "pinyin": ["qīng", "niǎo", "yīn", "qín", "wèi", "tàn", "kān"],
+      "pinyin": [
+        "qīng",
+        "niǎo",
+        "yīn",
+        "qín",
+        "wèi",
+        "tàn",
+        "kān"
+      ],
       "translation": "希望青鸟殷勤地替我去探望。",
-      "noteIds": ["n-qingniao", "n-tankan"]
+      "noteIds": [
+        "n-qingniao",
+        "n-tankan"
+      ]
     }
   ],
   "notes": [
@@ -155,5 +232,15 @@
     "《唐诗三百首》"
   ],
   "status": "published",
-  "updatedAt": "2026-11-26"
+  "updatedAt": "2026-11-26",
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/wuti-xiangjianshinan-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《无题·相见时难别亦难》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

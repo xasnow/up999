@@ -158,5 +158,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1012
+  "no": 1012,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/guiyuan-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《闺怨》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

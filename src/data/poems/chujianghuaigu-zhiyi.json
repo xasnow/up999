@@ -10,7 +10,12 @@
   "authorId": "madai",
   "gradeBand": "ext",
   "difficulty": 3,
-  "tags": ["怀古", "五言律诗", "洞庭", "明月"],
+  "tags": [
+    "怀古",
+    "五言律诗",
+    "洞庭",
+    "明月"
+  ],
   "writtenYear": 852,
   "writtenLabel": "约公元 852 年（马戴 54 岁，贬龙阳尉，南下经洞庭湖）",
   "orderInAuthor": 1,
@@ -20,51 +25,107 @@
   "lines": [
     {
       "text": "露气寒光集，",
-      "pinyin": ["lù", "qì", "hán", "guāng", "jí"],
+      "pinyin": [
+        "lù",
+        "qì",
+        "hán",
+        "guāng",
+        "jí"
+      ],
       "translation": "露水之气带着寒光凝集，",
       "noteIds": []
     },
     {
       "text": "微阳下楚丘。",
-      "pinyin": ["wēi", "yáng", "xià", "chǔ", "qiū"],
+      "pinyin": [
+        "wēi",
+        "yáng",
+        "xià",
+        "chǔ",
+        "qiū"
+      ],
       "translation": "微弱的夕阳落向楚地的山丘。",
-      "noteIds": ["n-chuqiu"]
+      "noteIds": [
+        "n-chuqiu"
+      ]
     },
     {
       "text": "猿啼洞庭树，",
-      "pinyin": ["yuán", "tí", "dòng", "tíng", "shù"],
+      "pinyin": [
+        "yuán",
+        "tí",
+        "dòng",
+        "tíng",
+        "shù"
+      ],
       "translation": "猿猴在洞庭湖边的树上啼叫，",
       "noteIds": []
     },
     {
       "text": "人在木兰舟。",
-      "pinyin": ["rén", "zài", "mù", "lán", "zhōu"],
+      "pinyin": [
+        "rén",
+        "zài",
+        "mù",
+        "lán",
+        "zhōu"
+      ],
       "translation": "我正坐在木兰舟里漂流。",
-      "noteIds": ["n-mulan"]
+      "noteIds": [
+        "n-mulan"
+      ]
     },
     {
       "text": "广泽生明月，",
-      "pinyin": ["guǎng", "zé", "shēng", "míng", "yuè"],
+      "pinyin": [
+        "guǎng",
+        "zé",
+        "shēng",
+        "míng",
+        "yuè"
+      ],
       "translation": "广阔的湖泽上升起一轮明月，",
       "noteIds": []
     },
     {
       "text": "苍山夹乱流。",
-      "pinyin": ["cāng", "shān", "jiā", "luàn", "liú"],
+      "pinyin": [
+        "cāng",
+        "shān",
+        "jiā",
+        "luàn",
+        "liú"
+      ],
       "translation": "苍翠的山岭夹着奔涌的乱流。",
       "noteIds": []
     },
     {
       "text": "云中君不见，",
-      "pinyin": ["yún", "zhōng", "jūn", "bù", "jiàn"],
+      "pinyin": [
+        "yún",
+        "zhōng",
+        "jūn",
+        "bù",
+        "jiàn"
+      ],
       "translation": "云中的神灵终究看不见，",
-      "noteIds": ["n-yunzhong"]
+      "noteIds": [
+        "n-yunzhong"
+      ]
     },
     {
       "text": "竟夕自悲秋。",
-      "pinyin": ["jìng", "xī", "zì", "bēi", "qiū"],
+      "pinyin": [
+        "jìng",
+        "xī",
+        "zì",
+        "bēi",
+        "qiū"
+      ],
       "translation": "我整夜对着秋色独自悲愁。",
-      "noteIds": ["n-jingxi"]
+      "noteIds": [
+        "n-jingxi"
+      ]
     }
   ],
   "notes": [
@@ -127,13 +188,25 @@
     {
       "char": "竟夕",
       "reading": "jìng xī",
-      "reason": "竟夕就是整夜，“竟”有从头到尾的意思。"
-      ,
+      "reason": "竟夕就是整夜，“竟”有从头到尾的意思。",
       "standard": "不要读成 jìn"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1096
+  "no": 1096,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/chujianghuaigu-zhiyi-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《楚江怀古三首·其一》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

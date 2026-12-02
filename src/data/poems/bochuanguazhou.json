@@ -172,5 +172,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 115
+  "no": 115,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/bochuanguazhou-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《泊船瓜洲》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

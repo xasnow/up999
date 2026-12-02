@@ -288,5 +288,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 159
+  "no": 159,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/tiaotiaoqiannvxing-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《迢迢牵牛星》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

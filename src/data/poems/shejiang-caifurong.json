@@ -10,7 +10,11 @@
   "authorId": "gushishijiu",
   "gradeBand": "ext",
   "difficulty": 3,
-  "tags": ["思念", "五言古诗", "荷花"],
+  "tags": [
+    "思念",
+    "五言古诗",
+    "荷花"
+  ],
   "writtenYear": 180,
   "writtenLabel": "东汉末年（《古诗十九首》之一）",
   "orderInAuthor": 3,
@@ -20,51 +24,115 @@
   "lines": [
     {
       "text": "涉江采芙蓉，",
-      "pinyin": ["shè", "jiāng", "cǎi", "fú", "róng"],
+      "pinyin": [
+        "shè",
+        "jiāng",
+        "cǎi",
+        "fú",
+        "róng"
+      ],
       "translation": "划着船到江中去采荷花，",
-      "noteIds": ["n-furong"]
+      "noteIds": [
+        "n-furong"
+      ]
     },
     {
       "text": "兰泽多芳草。",
-      "pinyin": ["lán", "zé", "duō", "fāng", "cǎo"],
+      "pinyin": [
+        "lán",
+        "zé",
+        "duō",
+        "fāng",
+        "cǎo"
+      ],
       "translation": "长满兰草的水泽里，芳草真多啊。",
-      "noteIds": ["n-lanze"]
+      "noteIds": [
+        "n-lanze"
+      ]
     },
     {
       "text": "采之欲遗谁？",
-      "pinyin": ["cǎi", "zhī", "yù", "wèi", "shuí"],
+      "pinyin": [
+        "cǎi",
+        "zhī",
+        "yù",
+        "wèi",
+        "shuí"
+      ],
       "translation": "采了花想要送给谁呢？",
-      "noteIds": ["n-wei"]
+      "noteIds": [
+        "n-wei"
+      ]
     },
     {
       "text": "所思在远道。",
-      "pinyin": ["suǒ", "sī", "zài", "yuǎn", "dào"],
+      "pinyin": [
+        "suǒ",
+        "sī",
+        "zài",
+        "yuǎn",
+        "dào"
+      ],
       "translation": "我思念的人正在遥远的路上。",
-      "noteIds": ["n-suosi"]
+      "noteIds": [
+        "n-suosi"
+      ]
     },
     {
       "text": "还顾望旧乡，",
-      "pinyin": ["huán", "gù", "wàng", "jiù", "xiāng"],
+      "pinyin": [
+        "huán",
+        "gù",
+        "wàng",
+        "jiù",
+        "xiāng"
+      ],
       "translation": "回过头去望望故乡，",
-      "noteIds": ["n-huangu"]
+      "noteIds": [
+        "n-huangu"
+      ]
     },
     {
       "text": "长路漫浩浩。",
-      "pinyin": ["cháng", "lù", "màn", "hào", "hào"],
+      "pinyin": [
+        "cháng",
+        "lù",
+        "màn",
+        "hào",
+        "hào"
+      ],
       "translation": "长长的路漫漫无边，望不到头。",
-      "noteIds": ["n-haohao"]
+      "noteIds": [
+        "n-haohao"
+      ]
     },
     {
       "text": "同心而离居，",
-      "pinyin": ["tóng", "xīn", "ér", "lí", "jū"],
+      "pinyin": [
+        "tóng",
+        "xīn",
+        "ér",
+        "lí",
+        "jū"
+      ],
       "translation": "心意相通的两个人，却分离在不同的地方，",
-      "noteIds": ["n-tongxin"]
+      "noteIds": [
+        "n-tongxin"
+      ]
     },
     {
       "text": "忧伤以终老。",
-      "pinyin": ["yōu", "shāng", "yǐ", "zhōng", "lǎo"],
+      "pinyin": [
+        "yōu",
+        "shāng",
+        "yǐ",
+        "zhōng",
+        "lǎo"
+      ],
       "translation": "只能怀着这份忧伤，一直到老。",
-      "noteIds": ["n-zhonglao"]
+      "noteIds": [
+        "n-zhonglao"
+      ]
     }
   ],
   "notes": [
@@ -162,8 +230,21 @@
       "standard": "三点水，与水有关"
     }
   ],
-  "sources": ["《文选》", "《古诗十九首》"],
+  "sources": [
+    "《文选》",
+    "《古诗十九首》"
+  ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 3002
+  "no": 3002,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/shejiang-caifurong-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《涉江采芙蓉》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

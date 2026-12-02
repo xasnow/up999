@@ -9,7 +9,12 @@
   "form": "五言古诗",
   "authorId": "weiyingwu",
   "gradeBand": "ext",
-  "tags": ["友情", "五言古诗", "春雨", "飞燕"],
+  "tags": [
+    "友情",
+    "五言古诗",
+    "春雨",
+    "飞燕"
+  ],
   "difficulty": 3,
   "writtenYear": 777,
   "writtenLabel": "约公元 777 年（韦应物 40 岁，在长安任职，遇见失意归来的老友冯著）",
@@ -21,51 +26,107 @@
   "lines": [
     {
       "text": "客从东方来，",
-      "pinyin": ["kè", "cóng", "dōng", "fāng", "lái"],
+      "pinyin": [
+        "kè",
+        "cóng",
+        "dōng",
+        "fāng",
+        "lái"
+      ],
       "translation": "客人从东方来到长安，",
       "noteIds": []
     },
     {
       "text": "衣上灞陵雨。",
-      "pinyin": ["yī", "shàng", "bà", "líng", "yǔ"],
+      "pinyin": [
+        "yī",
+        "shàng",
+        "bà",
+        "líng",
+        "yǔ"
+      ],
       "translation": "衣服上还带着灞陵的春雨。",
-      "noteIds": ["n-baling"]
+      "noteIds": [
+        "n-baling"
+      ]
     },
     {
       "text": "问客何为来，",
-      "pinyin": ["wèn", "kè", "hé", "wéi", "lái"],
+      "pinyin": [
+        "wèn",
+        "kè",
+        "hé",
+        "wéi",
+        "lái"
+      ],
       "translation": "问客人是为了什么而来，",
       "noteIds": []
     },
     {
       "text": "采山因买斧。",
-      "pinyin": ["cǎi", "shān", "yīn", "mǎi", "fǔ"],
+      "pinyin": [
+        "cǎi",
+        "shān",
+        "yīn",
+        "mǎi",
+        "fǔ"
+      ],
       "translation": "他说想进山砍柴谋生，所以要买一把斧头。",
-      "noteIds": ["n-caishan"]
+      "noteIds": [
+        "n-caishan"
+      ]
     },
     {
       "text": "冥冥花正开，",
-      "pinyin": ["míng", "míng", "huā", "zhèng", "kāi"],
+      "pinyin": [
+        "míng",
+        "míng",
+        "huā",
+        "zhèng",
+        "kāi"
+      ],
       "translation": "眼前花开得正好，",
       "noteIds": []
     },
     {
       "text": "飏飏燕新乳。",
-      "pinyin": ["yáng", "yáng", "yàn", "xīn", "rǔ"],
+      "pinyin": [
+        "yáng",
+        "yáng",
+        "yàn",
+        "xīn",
+        "rǔ"
+      ],
       "translation": "燕子轻快地飞来飞去，正哺育着刚出生的雏燕。",
-      "noteIds": ["n-xinru"]
+      "noteIds": [
+        "n-xinru"
+      ]
     },
     {
       "text": "昨别今已春，",
-      "pinyin": ["zuó", "bié", "jīn", "yǐ", "chūn"],
+      "pinyin": [
+        "zuó",
+        "bié",
+        "jīn",
+        "yǐ",
+        "chūn"
+      ],
       "translation": "去年一别，转眼又到春天，",
       "noteIds": []
     },
     {
       "text": "鬓丝生几缕。",
-      "pinyin": ["bìn", "sī", "shēng", "jǐ", "lǚ"],
+      "pinyin": [
+        "bìn",
+        "sī",
+        "shēng",
+        "jǐ",
+        "lǚ"
+      ],
       "translation": "你的鬓角又添了几缕白丝。",
-      "noteIds": ["n-lü"]
+      "noteIds": [
+        "n-lü"
+      ]
     }
   ],
   "notes": [
@@ -139,7 +200,20 @@
       "standard": "生僻字，注意读音"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "status": "published",
-  "updatedAt": "2026-11-26"
+  "updatedAt": "2026-11-26",
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/changanyufengzhu-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《长安遇冯著》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

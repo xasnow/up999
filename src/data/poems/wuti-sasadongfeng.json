@@ -26,49 +26,133 @@
   "lines": [
     {
       "text": "飒飒东风细雨来，",
-      "pinyin": ["sà", "sà", "dōng", "fēng", "xì", "yǔ", "lái"],
+      "pinyin": [
+        "sà",
+        "sà",
+        "dōng",
+        "fēng",
+        "xì",
+        "yǔ",
+        "lái"
+      ],
       "translation": "东风飒飒，夹着细雨飘来，",
-      "noteIds": ["n-sasa"]
+      "noteIds": [
+        "n-sasa"
+      ]
     },
     {
       "text": "芙蓉塘外有轻雷。",
-      "pinyin": ["fú", "róng", "táng", "wài", "yǒu", "qīng", "léi"],
+      "pinyin": [
+        "fú",
+        "róng",
+        "táng",
+        "wài",
+        "yǒu",
+        "qīng",
+        "léi"
+      ],
       "translation": "荷花塘外，传来隐隐的轻雷。",
-      "noteIds": ["n-furongtang", "n-qinglei"]
+      "noteIds": [
+        "n-furongtang",
+        "n-qinglei"
+      ]
     },
     {
       "text": "金蟾啮锁烧香入，",
-      "pinyin": ["jīn", "chán", "niè", "suǒ", "shāo", "xiāng", "rù"],
+      "pinyin": [
+        "jīn",
+        "chán",
+        "niè",
+        "suǒ",
+        "shāo",
+        "xiāng",
+        "rù"
+      ],
       "translation": "香炉的蟾蜍咬着锁钮，锁虽紧，香气仍能飘入，",
-      "noteIds": ["n-jinchan", "n-niesuo"]
+      "noteIds": [
+        "n-jinchan",
+        "n-niesuo"
+      ]
     },
     {
       "text": "玉虎牵丝汲井回。",
-      "pinyin": ["yù", "hǔ", "qiān", "sī", "jí", "jǐng", "huí"],
+      "pinyin": [
+        "yù",
+        "hǔ",
+        "qiān",
+        "sī",
+        "jí",
+        "jǐng",
+        "huí"
+      ],
       "translation": "玉虎装饰的辘轳牵引丝绳，深井的水照样汲回。",
-      "noteIds": ["n-yuhu", "n-qiansi"]
+      "noteIds": [
+        "n-yuhu",
+        "n-qiansi"
+      ]
     },
     {
       "text": "贾氏窥帘韩掾少，",
-      "pinyin": ["jiǎ", "shì", "kuī", "lián", "hán", "yuàn", "shào"],
+      "pinyin": [
+        "jiǎ",
+        "shì",
+        "kuī",
+        "lián",
+        "hán",
+        "yuàn",
+        "shào"
+      ],
       "translation": "贾家女子隔帘窥望，只因韩寿年轻俊美，",
-      "noteIds": ["n-jiashi", "n-hanyuan"]
+      "noteIds": [
+        "n-jiashi",
+        "n-hanyuan"
+      ]
     },
     {
       "text": "宓妃留枕魏王才。",
-      "pinyin": ["fú", "fēi", "liú", "zhěn", "wèi", "wáng", "cái"],
+      "pinyin": [
+        "fú",
+        "fēi",
+        "liú",
+        "zhěn",
+        "wèi",
+        "wáng",
+        "cái"
+      ],
       "translation": "宓妃留枕相赠，只因曹植才气纵横。",
-      "noteIds": ["n-mifei", "n-liuzhen", "n-weiwang"]
+      "noteIds": [
+        "n-mifei",
+        "n-liuzhen",
+        "n-weiwang"
+      ]
     },
     {
       "text": "春心莫共花争发，",
-      "pinyin": ["chūn", "xīn", "mò", "gòng", "huā", "zhēng", "fā"],
+      "pinyin": [
+        "chūn",
+        "xīn",
+        "mò",
+        "gòng",
+        "huā",
+        "zhēng",
+        "fā"
+      ],
       "translation": "爱恋之心啊，不要与春花争相开放，",
-      "noteIds": ["n-chunxin"]
+      "noteIds": [
+        "n-chunxin"
+      ]
     },
     {
       "text": "一寸相思一寸灰。",
-      "pinyin": ["yī", "cùn", "xiāng", "sī", "yī", "cùn", "huī"],
+      "pinyin": [
+        "yī",
+        "cùn",
+        "xiāng",
+        "sī",
+        "yī",
+        "cùn",
+        "huī"
+      ],
       "translation": "一寸相思，终会化作一寸冷灰。",
       "noteIds": []
     }
@@ -202,5 +286,15 @@
     "《唐诗三百首》"
   ],
   "status": "published",
-  "updatedAt": "2026-11-26"
+  "updatedAt": "2026-11-26",
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/wuti-sasadongfeng-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《无题·飒飒东风细雨来》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

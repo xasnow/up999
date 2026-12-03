@@ -135,5 +135,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-24",
-  "no": 2
+  "no": 2,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/yonge-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《咏鹅》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

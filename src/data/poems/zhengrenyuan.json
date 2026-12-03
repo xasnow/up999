@@ -9,7 +9,12 @@
   "form": "七言绝句",
   "authorId": "liuzhongyong",
   "gradeBand": "ext",
-  "tags": ["边塞", "七言绝句", "白雪", "黄河"],
+  "tags": [
+    "边塞",
+    "七言绝句",
+    "白雪",
+    "黄河"
+  ],
   "difficulty": 3,
   "writtenYear": 770,
   "writtenLabel": "约公元 770 年（柳中庸 36 岁，大历年间，唐诗多写边塞征戍之苦）",
@@ -20,27 +25,69 @@
   "lines": [
     {
       "text": "岁岁金河复玉关，",
-      "pinyin": ["suì", "suì", "jīn", "hé", "fù", "yù", "guān"],
+      "pinyin": [
+        "suì",
+        "suì",
+        "jīn",
+        "hé",
+        "fù",
+        "yù",
+        "guān"
+      ],
       "translation": "年年辗转在金河和玉门关，",
-      "noteIds": ["n-jinhe", "n-yuguan"]
+      "noteIds": [
+        "n-jinhe",
+        "n-yuguan"
+      ]
     },
     {
       "text": "朝朝马策与刀环。",
-      "pinyin": ["zhāo", "zhāo", "mǎ", "cè", "yǔ", "dāo", "huán"],
+      "pinyin": [
+        "zhāo",
+        "zhāo",
+        "mǎ",
+        "cè",
+        "yǔ",
+        "dāo",
+        "huán"
+      ],
       "translation": "天天与马鞭、刀枪相伴。",
-      "noteIds": ["n-mace", "n-daohuan"]
+      "noteIds": [
+        "n-mace",
+        "n-daohuan"
+      ]
     },
     {
       "text": "三春白雪归青冢，",
-      "pinyin": ["sān", "chūn", "bái", "xuě", "guī", "qīng", "zhǒng"],
+      "pinyin": [
+        "sān",
+        "chūn",
+        "bái",
+        "xuě",
+        "guī",
+        "qīng",
+        "zhǒng"
+      ],
       "translation": "暮春三月还有白雪飞落在青冢上，",
-      "noteIds": ["n-qingzhong"]
+      "noteIds": [
+        "n-qingzhong"
+      ]
     },
     {
       "text": "万里黄河绕黑山。",
-      "pinyin": ["wàn", "lǐ", "huáng", "hé", "rào", "hēi", "shān"],
+      "pinyin": [
+        "wàn",
+        "lǐ",
+        "huáng",
+        "hé",
+        "rào",
+        "hēi",
+        "shān"
+      ],
       "translation": "万里黄河绕着黑山流淌。",
-      "noteIds": ["n-heishan"]
+      "noteIds": [
+        "n-heishan"
+      ]
     }
   ],
   "notes": [
@@ -119,8 +166,21 @@
       "reason": "“青冢”指坟墓，读 zhǒng。"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1030
+  "no": 1030,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/zhengrenyuan-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《征人怨》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

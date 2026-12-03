@@ -157,5 +157,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1011
+  "no": 1011,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/yutaiti-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《玉台体》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

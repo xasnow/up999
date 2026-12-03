@@ -9,7 +9,12 @@
   "form": "七言绝句",
   "authorId": "yiming",
   "gradeBand": "ext",
-  "tags": ["思乡", "七言绝句", "春天", "杜鹃"],
+  "tags": [
+    "思乡",
+    "七言绝句",
+    "春天",
+    "杜鹃"
+  ],
   "difficulty": 3,
   "writtenYear": 870,
   "writtenLabel": "约公元 870 年前后（唐末，此诗在民间流传，作者佚名）",
@@ -20,27 +25,66 @@
   "lines": [
     {
       "text": "近寒食雨草萋萋，",
-      "pinyin": ["jìn", "hán", "shí", "yǔ", "cǎo", "qī", "qī"],
+      "pinyin": [
+        "jìn",
+        "hán",
+        "shí",
+        "yǔ",
+        "cǎo",
+        "qī",
+        "qī"
+      ],
       "translation": "快到寒食节了，细雨中春草长得又密又绿，",
-      "noteIds": ["n-hanshi", "n-qiqi"]
+      "noteIds": [
+        "n-hanshi",
+        "n-qiqi"
+      ]
     },
     {
       "text": "著麦苗风柳映堤。",
-      "pinyin": ["zhuó", "mài", "miáo", "fēng", "liǔ", "yìng", "dī"],
+      "pinyin": [
+        "zhuó",
+        "mài",
+        "miáo",
+        "fēng",
+        "liǔ",
+        "yìng",
+        "dī"
+      ],
       "translation": "风拂过麦苗，柳荫掩映着长堤。",
       "noteIds": []
     },
     {
       "text": "等是有家归未得，",
-      "pinyin": ["děng", "shì", "yǒu", "jiā", "guī", "wèi", "dé"],
+      "pinyin": [
+        "děng",
+        "shì",
+        "yǒu",
+        "jiā",
+        "guī",
+        "wèi",
+        "dé"
+      ],
       "translation": "同样是有家的人，却回不去，",
-      "noteIds": ["n-dengshi"]
+      "noteIds": [
+        "n-dengshi"
+      ]
     },
     {
       "text": "杜鹃休向耳边啼。",
-      "pinyin": ["dù", "juān", "xiū", "xiàng", "ěr", "biān", "tí"],
+      "pinyin": [
+        "dù",
+        "juān",
+        "xiū",
+        "xiàng",
+        "ěr",
+        "biān",
+        "tí"
+      ],
       "translation": "杜鹃鸟啊，请别再对着我的耳朵啼叫了。",
-      "noteIds": ["n-dujuan"]
+      "noteIds": [
+        "n-dujuan"
+      ]
     }
   ],
   "notes": [
@@ -112,8 +156,21 @@
       "reason": "“等是”即“同样是”，读 děng。"
     }
   ],
-  "sources": ["《全唐诗》", "《唐诗三百首》"],
+  "sources": [
+    "《全唐诗》",
+    "《唐诗三百首》"
+  ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 1038
+  "no": 1038,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/zashi-yiming-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《杂诗》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

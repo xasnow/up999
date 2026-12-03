@@ -9,7 +9,12 @@
   "form": "词（小令）",
   "authorId": "liyu",
   "gradeBand": "ext",
-  "tags": ["思念", "月亮", "春天", "词"],
+  "tags": [
+    "思念",
+    "月亮",
+    "春天",
+    "词"
+  ],
   "difficulty": 3,
   "writtenYear": 978,
   "writtenLabel": "约公元 978 年（李煜 42 岁，被囚汴京，相传写下此词后不久离世）",
@@ -20,49 +25,126 @@
   "lines": [
     {
       "text": "春花秋月何时了，",
-      "pinyin": ["chūn", "huā", "qiū", "yuè", "hé", "shí", "liǎo"],
+      "pinyin": [
+        "chūn",
+        "huā",
+        "qiū",
+        "yuè",
+        "hé",
+        "shí",
+        "liǎo"
+      ],
       "translation": "花年年开，月月圆，这样的日子什么时候才是尽头？",
-      "noteIds": ["n-liao"]
+      "noteIds": [
+        "n-liao"
+      ]
     },
     {
       "text": "往事知多少。",
-      "pinyin": ["wǎng", "shì", "zhī", "duō", "shǎo"],
+      "pinyin": [
+        "wǎng",
+        "shì",
+        "zhī",
+        "duō",
+        "shǎo"
+      ],
       "translation": "过去那些宫廷里的日子，还记得多少呢？",
       "noteIds": []
     },
     {
       "text": "小楼昨夜又东风，",
-      "pinyin": ["xiǎo", "lóu", "zuó", "yè", "yòu", "dōng", "fēng"],
+      "pinyin": [
+        "xiǎo",
+        "lóu",
+        "zuó",
+        "yè",
+        "yòu",
+        "dōng",
+        "fēng"
+      ],
       "translation": "昨夜小楼上又吹来了春风。",
-      "noteIds": ["n-dongfeng"]
+      "noteIds": [
+        "n-dongfeng"
+      ]
     },
     {
       "text": "故国不堪回首月明中。",
-      "pinyin": ["gù", "guó", "bù", "kān", "huí", "shǒu", "yuè", "míng", "zhōng"],
+      "pinyin": [
+        "gù",
+        "guó",
+        "bù",
+        "kān",
+        "huí",
+        "shǒu",
+        "yuè",
+        "míng",
+        "zhōng"
+      ],
       "translation": "在明亮的月光下回头想念故国，心里实在承受不了。",
-      "noteIds": ["n-guguo", "n-kanbu"]
+      "noteIds": [
+        "n-guguo",
+        "n-kanbu"
+      ]
     },
     {
       "text": "雕栏玉砌应犹在，",
-      "pinyin": ["diāo", "lán", "yù", "qì", "yīng", "yóu", "zài"],
+      "pinyin": [
+        "diāo",
+        "lán",
+        "yù",
+        "qì",
+        "yīng",
+        "yóu",
+        "zài"
+      ],
       "translation": "金陵宫殿里雕花的栏杆和玉石的台阶，应该还在吧。",
-      "noteIds": ["n-diaolan"]
+      "noteIds": [
+        "n-diaolan"
+      ]
     },
     {
       "text": "只是朱颜改。",
-      "pinyin": ["zhǐ", "shì", "zhū", "yán", "gǎi"],
+      "pinyin": [
+        "zhǐ",
+        "shì",
+        "zhū",
+        "yán",
+        "gǎi"
+      ],
       "translation": "只是人的容颜已经衰老变样了。",
-      "noteIds": ["n-zhuyan"]
+      "noteIds": [
+        "n-zhuyan"
+      ]
     },
     {
       "text": "问君能有几多愁，",
-      "pinyin": ["wèn", "jūn", "néng", "yǒu", "jǐ", "duō", "chóu"],
+      "pinyin": [
+        "wèn",
+        "jūn",
+        "néng",
+        "yǒu",
+        "jǐ",
+        "duō",
+        "chóu"
+      ],
       "translation": "问我心中有多少忧愁？",
-      "noteIds": ["n-jiduo"]
+      "noteIds": [
+        "n-jiduo"
+      ]
     },
     {
       "text": "恰似一江春水向东流。",
-      "pinyin": ["qià", "sì", "yī", "jiāng", "chūn", "shuǐ", "xiàng", "dōng", "liú"],
+      "pinyin": [
+        "qià",
+        "sì",
+        "yī",
+        "jiāng",
+        "chūn",
+        "shuǐ",
+        "xiàng",
+        "dōng",
+        "liú"
+      ],
       "translation": "就像满满一江春水，日夜不停地向东流去。",
       "noteIds": []
     }
@@ -156,5 +238,15 @@
   ],
   "status": "published",
   "updatedAt": "2026-11-26",
-  "no": 2001
+  "no": 2001,
+  "images": {
+    "cover": {
+      "src": "/assets/img/poems/yumeiren-chunhua-cover.jpg",
+      "width": 1120,
+      "height": 840,
+      "alt": "《虞美人·春花秋月何时了》场景插画",
+      "credit": "AI 辅助生成 · up999.cn",
+      "aiGenerated": true
+    }
+  }
 }

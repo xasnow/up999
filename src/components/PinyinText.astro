@@ -1,7 +1,7 @@
 ---
 // 原文逐字拼音（ruby）+ 逐句译文（受"释义"开关控制）+ 注释词弹层
 // pinyin[] 与 text 去标点后的字符一一对齐（构建脚本校验长度）
-// 整齐的五言/七言两两合并为一行展示（联句），长短句保持一句一行
+// 上句停顿且两句合计放得下时两两并排（联句），过长或上句已收束则单独成行
 const { lines, notes = [] } = Astro.props;
 
 const PUNCT = /[，。？！、；：""''《》（）·—…,.?!;:'"()]/;
@@ -60,22 +60,21 @@ function renderLineHTML(line) {
   return html;
 }
 
-// 联句分组：按句末标点配对，避免"行中间是句号、行尾却是逗号"的不工整排版。
-// 规则："逗号停顿的上句 + 句号/问号/叹号收束的下句"、字数相同时合并为一行，行尾必是句末标点；
-// 等长保证视觉工整，长度上限避免溢出；落单的句子（含逗号句）各自单独成行。
+// 联句分组：紧凑优先——上句以逗号等停顿结尾（语义未完结）时，只要与下句
+// 合起来的字数能放进一行，就并排显示；下句可以是句号收束，也可以继续停顿。
+// 不强求等长（如"君不见青海头，/古来白骨无人收。"），但设上限避免窄屏溢出。
 const strippedLen = (t) => [...t].filter((c) => !PUNCT.test(c)).length;
-const END_RE = /[。？！?!…]/;
 const PAUSE_RE = /[，、；：,;:]/;
 const lastChar = (t) => [...t].filter((c) => !/\s/.test(c)).pop() || '';
-const lineKind = (t) => (END_RE.test(lastChar(t)) ? 'E' : PAUSE_RE.test(lastChar(t)) ? 'P' : 'O');
+const MAX_ROW_LEN = 14;
 const groups = [];
 for (let i = 0; i < lines.length; ) {
   const cur = lines[i];
   const next = lines[i + 1];
   const lenCur = strippedLen(cur.text);
-  const lenNext = next ? strippedLen(next.text) : -1;
-  // 上句逗号停顿 + 下句句末收束 + 等长不过长 → 合并成工整的句号结尾行
-  if (next && lineKind(cur.text) === 'P' && lineKind(next.text) === 'E' && lenCur === lenNext && lenCur <= 8) {
+  const lenNext = next ? strippedLen(next.text) : 0;
+  // 上句逗号停顿 + 两句合计不超过一行 → 合并（短句+长句也允许，只要放得下）
+  if (next && PAUSE_RE.test(lastChar(cur.text)) && lenCur + lenNext <= MAX_ROW_LEN) {
     groups.push([cur, next]);
     i += 2;
   } else {

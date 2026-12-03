@@ -6,7 +6,7 @@ const author = getAuthor(poem.authorId);
 const cover = poem.images?.cover;
 ---
 
-<a class="poem-card" href={poemPath(poem)}>
+<a class="poem-card" href={poemPath(poem)} data-grade={poem.gradeBand}>
   <span class="grade-tag">{gradeLabel(poem.gradeBand)}</span>
   <h3>{poem.title}</h3>
   <p class="poem-card-meta">{author ? `${author.name} · ${author.yearsLabel}` : poem.authorId}</p>

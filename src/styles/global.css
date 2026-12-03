@@ -460,6 +460,11 @@ h1, h2, h3, h4 {
   color: var(--moon);
 }
 
+.grade-pill small {
+  opacity: 0.65;
+  font-size: 12px;
+}
+
 .poem-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
@@ -508,6 +513,25 @@ h1, h2, h3, h4 {
   border-radius: 999px;
   padding: 1px 8px;
   align-self: flex-start;
+}
+
+/* 初中/高中/拓展学段标签配色 */
+.poem-card[data-grade="junior"] .grade-tag {
+  color: #1a6b52;
+  border-color: #1a6b52;
+}
+.poem-card[data-grade="senior"] .grade-tag {
+  color: #8a4b9e;
+  border-color: #8a4b9e;
+}
+.poem-card[data-grade="ext"] .grade-tag {
+  color: var(--ink-soft);
+  border-color: var(--ink-soft);
+}
+.stage-note {
+  font-size: 12px;
+  color: var(--ink-soft);
+  margin: 0;
 }
 
 /* ========= 列表页通用 ========= */

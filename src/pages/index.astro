@@ -1,17 +1,20 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { getDynasty, getCover, gradeLabel, poems, todayPoem, poemPath, getAuthor } from '../lib/content';
+import { getDynasty, getCover, gradeLabel, poems, todayPoem, poemPath, getAuthor, STAGE_BANDS } from '../lib/content';
 import { pageKeywords, siteJsonLd } from '../lib/seo';
 
 const today = todayPoem();
 const todayAuthor = getAuthor(today.authorId);
 const catList = ['tangshi', 'songci', 'qita'].map((id) => getDynasty(id));
-const GRADES = ['g1-2', 'g3-4', 'g5-6'];
+const STAGES = STAGE_BANDS.map((g) => ({
+  g,
+  count: poems.filter((p) => p.gradeBand === g).length
+}));
 ---
 
 <BaseLayout
-  title="小学生古诗词拼音版·译文讲解 · 每天一首小古诗"
-  description="为小学生做的古诗词学习网站：唐诗、宋词带拼音、注释、译文和时间线讲解，跟着漫画读懂每一首诗。小学生必背古诗、部编版教材同步学习。"
+  title="古诗词拼音版·译文讲解 · 每天一首小古诗"
+  description="古诗词学习网站：小学一至六年级、初中、高中名篇与拓展篇目，唐诗宋词带拼音、注释、译文和时间线讲解，跟着漫画读懂每一首诗。部编版教材同步学习。"
   keywords={pageKeywords('home')}
   jsonLd={siteJsonLd()}
   image={getCover(today)?.src}
@@ -63,12 +66,12 @@ const GRADES = ['g1-2', 'g3-4', 'g5-6'];
 
     <section class="section">
       <div class="section-title">
-        <h2>按年级找</h2>
-        <small>点一点，找适合你的诗</small>
+        <h2>按学段找</h2>
+        <small>小学分年级、初中部编篇目、高中名篇与拓展</small>
       </div>
       <div class="grade-pills" id="grade-filter">
         <button type="button" class="grade-pill active" data-grade="all">全部</button>
-        {GRADES.map((g) => <button type="button" class="grade-pill" data-grade={g}>{gradeLabel(g)}</button>)}
+        {STAGES.map(({ g, count }) => <button type="button" class="grade-pill" data-grade={g}>{gradeLabel(g)} <small>({count})</small></button>)}
       </div>
       <div class="poem-grid" id="poem-grid">
         {
@@ -87,7 +90,7 @@ const GRADES = ['g1-2', 'g3-4', 'g5-6'];
 </BaseLayout>
 
 <script>
-  // 学段筛选：本地过滤，无网络请求
+  // 学段筛选：小学分年级 → 初中 → 高中名篇 → 拓展，本地过滤无网络请求
   const pills = document.querySelectorAll('#grade-filter .grade-pill');
   const cards = document.querySelectorAll('#poem-grid .poem-card');
   pills.forEach((pill) => {

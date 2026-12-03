@@ -19,7 +19,7 @@ const cover = getCover(poem);
 
 <BaseLayout
   title={`《${poem.title}》${poem.dynasty === 'songci' ? '词' : '诗'}拼音版·译文讲解 · ${author.name} · 每天一首小古诗`}
-  description={`${poem.title}（${author.name}）带拼音、注释、译文和时间线讲解，${gradeLabel(poem.gradeBand)}必背，小学生也能读懂。${poem.famousLines?.[0] ?? ''}`}
+  description={`${poem.title}（${author.name}）带拼音、注释、译文和时间线讲解，${gradeLabel(poem.gradeBand)}诗词，学生也能读懂。${poem.famousLines?.[0] ?? ''}`}
   keywords={poemKeywords(poem, author)}
   jsonLd={poemJsonLd(poem, author, dynasty.label, era.label, cover?.src)}
   ogType="article"

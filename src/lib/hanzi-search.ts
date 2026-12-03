@@ -23,7 +23,7 @@ export interface PoemDoc {
   e: string;
   /** 体裁，如「七言绝句」 */
   f: string;
-  /** 学段代码：g1-2 / g3-4 / g5-6 / ext */
+  /** 学段代码：g1-2 / g3-4 / g5-6 / junior / senior / ext */
   g: string;
   /** 教材篇目，非教材为空串 */
   tb: string;
@@ -102,6 +102,8 @@ export function gradeLabel(band: string): string {
     'g1-2': '一~二年级',
     'g3-4': '三~四年级',
     'g5-6': '五~六年级',
+    junior: '初中',
+    senior: '高中名篇',
     ext: '拓展'
   };
   return map[band] ?? band;
@@ -112,7 +114,9 @@ const GRADE_RANK: Record<string, number> = {
   'g1-2': 0,
   'g3-4': 1,
   'g5-6': 2,
-  ext: 3
+  junior: 3,
+  senior: 4,
+  ext: 5
 };
 
 function layerOf(text: string, query: string): number {

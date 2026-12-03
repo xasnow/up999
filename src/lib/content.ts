@@ -99,10 +99,15 @@ export function gradeLabel(band: string): string {
     'g1-2': '一~二年级',
     'g3-4': '三~四年级',
     'g5-6': '五~六年级',
+    junior: '初中',
+    senior: '高中名篇',
     ext: '拓展'
   };
   return map[band] ?? band;
 }
+
+/** 首页/落地页学段筛选顺序：小学分年级 → 初中 → 高中名篇 → 拓展 */
+export const STAGE_BANDS: string[] = ['g1-2', 'g3-4', 'g5-6', 'junior', 'senior', 'ext'];
 
 /** 今日一诗：构建期按日期轮换，无需接口 */
 export function todayPoem(): any {
@@ -122,7 +127,9 @@ export function topicTagPool(topic: any): string[] {
   return topic.tags ?? [];
 }
 
-const GRADE_ORDER: Record<string, number> = { 'g1-2': 0, 'g3-4': 1, 'g5-6': 2, ext: 3 };
+const GRADE_ORDER: Record<string, number> = {
+  'g1-2': 0, 'g3-4': 1, 'g5-6': 2, junior: 3, senior: 4, ext: 5
+};
 
 /** 匹配某主题的作品：按学段由低到高、再按拼音排序，方便按难度阅读 */
 export function poemsOfTopic(topic: any): any[] {

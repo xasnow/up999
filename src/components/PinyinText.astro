@@ -60,14 +60,23 @@ function renderLineHTML(line) {
   return html;
 }
 
-// 联句分组：全诗都是整齐五言/七言时两句合并一行；杂言、词保持一句一行
+// 联句分组：相邻两句字数相同且不过长时合并为一行（五/七言两两成对；
+// 词/杂言中的 3、4、6 言对句也能并排）；字数差异大或过长的句子单独成行，避免溢出。
 const strippedLen = (t) => [...t].filter((c) => !PUNCT.test(c)).length;
-const uniform = lines.every((l) => [5, 7].includes(strippedLen(l.text)));
 const groups = [];
-if (uniform) {
-  for (let i = 0; i < lines.length; i += 2) groups.push(lines.slice(i, i + 2));
-} else {
-  for (const l of lines) groups.push([l]);
+for (let i = 0; i < lines.length; ) {
+  const cur = lines[i];
+  const next = lines[i + 1];
+  const lenCur = strippedLen(cur.text);
+  const lenNext = next ? strippedLen(next.text) : -1;
+  // 两句字数相同、且每行不超过 8 字时合并；否则当前句单独一行
+  if (next && lenCur === lenNext && lenCur <= 8) {
+    groups.push([cur, next]);
+    i += 2;
+  } else {
+    groups.push([cur]);
+    i += 1;
+  }
 }
 ---
 

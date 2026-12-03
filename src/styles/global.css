@@ -851,18 +851,20 @@ h1, h2, h3, h4 {
   color: var(--moon);
 }
 
-/* 原文（ruby 拼音） */
+/* 原文（ruby 拼音）—— 紧凑排版：缩小两侧留白与行距，减少纵向翻页 */
 .poem-body {
   background: var(--card);
   border: 1px solid var(--line);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
-  padding: 20px 16px;
+  /* 左右内边距收窄，让正文更充分利用宽度 */
+  padding: 16px 8px;
   margin-top: 12px;
 }
 
+/* 行间距收紧：一行接一行，减少翻页 */
 .poem-line {
-  margin: 0 0 10px;
+  margin: 0 0 4px;
 }
 
 .poem-line:last-child {
@@ -870,42 +872,47 @@ h1, h2, h3, h4 {
 }
 
 .line-text {
-  font-size: 26px;
+  /* 字号略降、字距收紧，配合联句让两行更饱满 */
+  font-size: clamp(20px, 4.4vw, 26px);
   font-weight: 600;
-  letter-spacing: 3px;
+  letter-spacing: 1px;
   text-align: center;
-  /* 预留拼音行高，开关切换不跳动 */
-  line-height: 1.95;
+  /* 预留拼音行高；关拼音时下方覆盖为紧凑值 */
+  line-height: 1.85;
   /* 楷体更贴近孩子课本上的字形 */
   font-family: 'Kaiti SC', 'STKaiti', 'KaiTi', 'PingFang SC', 'Microsoft YaHei', serif;
 }
 
-/* 联句合并后两句之间的空隙 */
+/* 联句合并后两句之间的空隙：响应式，窄屏更小 */
 .line-gap {
   display: inline-block;
-  width: 22px;
+  width: clamp(10px, 3vw, 18px);
 }
 
-/* 每个字独立留白：拼音比汉字宽，不留白会互相贴住，孩子分不清音节 */
+/* 每个字独立留白：拼音比汉字宽，留一点避免音节贴住，但不再各占 3px */
 .line-text ruby {
   ruby-align: center;
-  margin: 0 3px;
+  margin: 0 1px;
 }
 
 .line-text rt {
-  font-size: 14px;
+  font-size: 12px;
   color: var(--pinyin-color);
   letter-spacing: 0;
-  padding: 0 2px;
+  padding: 0 1px;
   white-space: nowrap;
 }
 
-/* 关掉拼音后汉字之间仍需呼吸感 */
+/* 关掉拼音后汉字之间仍留一点呼吸感，行高同步收紧 */
 body.hide-pinyin .line-text ruby {
-  margin: 0 5px;
+  margin: 0 3px;
 }
 
-/* 拼音开关：整体隐藏 rt，不改行高 */
+/* 拼音开关：整体隐藏 rt，并把行高收紧，避免空翻一倍页 */
+body.hide-pinyin .line-text {
+  line-height: 1.4;
+}
+
 body.hide-pinyin .line-text rt {
   display: none;
 }

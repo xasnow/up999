@@ -60,17 +60,22 @@ function renderLineHTML(line) {
   return html;
 }
 
-// 联句分组：相邻两句字数相同且不过长时合并为一行（五/七言两两成对；
-// 词/杂言中的 3、4、6 言对句也能并排）；字数差异大或过长的句子单独成行，避免溢出。
+// 联句分组：按句末标点配对，避免"行中间是句号、行尾却是逗号"的不工整排版。
+// 规则："逗号停顿的上句 + 句号/问号/叹号收束的下句"、字数相同时合并为一行，行尾必是句末标点；
+// 等长保证视觉工整，长度上限避免溢出；落单的句子（含逗号句）各自单独成行。
 const strippedLen = (t) => [...t].filter((c) => !PUNCT.test(c)).length;
+const END_RE = /[。？！?!…]/;
+const PAUSE_RE = /[，、；：,;:]/;
+const lastChar = (t) => [...t].filter((c) => !/\s/.test(c)).pop() || '';
+const lineKind = (t) => (END_RE.test(lastChar(t)) ? 'E' : PAUSE_RE.test(lastChar(t)) ? 'P' : 'O');
 const groups = [];
 for (let i = 0; i < lines.length; ) {
   const cur = lines[i];
   const next = lines[i + 1];
   const lenCur = strippedLen(cur.text);
   const lenNext = next ? strippedLen(next.text) : -1;
-  // 两句字数相同、且每行不超过 8 字时合并；否则当前句单独一行
-  if (next && lenCur === lenNext && lenCur <= 8) {
+  // 上句逗号停顿 + 下句句末收束 + 等长不过长 → 合并成工整的句号结尾行
+  if (next && lineKind(cur.text) === 'P' && lineKind(next.text) === 'E' && lenCur === lenNext && lenCur <= 8) {
     groups.push([cur, next]);
     i += 2;
   } else {

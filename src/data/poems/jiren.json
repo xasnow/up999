@@ -174,9 +174,9 @@
   "no": 1032,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/jiren-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/jiren-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《寄人》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

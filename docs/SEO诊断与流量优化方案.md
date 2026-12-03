@@ -241,3 +241,31 @@ integrations: [sitemap({
 - `src/pages/search.astro:49-86` — 前端按需加载搜索索引
 - `.github/workflows/deploy.yml:3-6` — 仅 push 触发，无 schedule
 - `public/robots.txt:1-4` — 爬虫规则与 sitemap 指向
+
+---
+
+## 八、实施状态（2026-12-03 更新）
+
+本方案 P0–P2 的代码工作已全部落地，构建通过（649 页）。逐项状态：
+
+| 项 | 状态 | 落地位置 |
+|---|---|---|
+| 每日定时构建 + sitemap changefreq/priority | ✅ | `.github/workflows/deploy.yml`（cron `0 1 * * *`）、`astro.config.mjs` serialize |
+| 全站 JSON-LD（WebSite/Organization/SearchAction、Collection、Article、ProfilePage、Breadcrumb、Era、Topic） | ✅ | `src/lib/seo.ts` 重写 + 各页面模板 |
+| OG / Twitter Card 完善（og:type/image/alt、summary_large_image） | ✅ | `src/layouts/BaseLayout.astro` |
+| 作品页 title 前置主关键词、description 植入学段与名句 | ✅ | 三大类 `[poem].astro` |
+| 教材/年级/名句/诗人索引落地页（20 页） | ✅ | `src/pages/{grade,textbook,authors,famous}/`；`src/lib/content.ts` 新增 textbookGroups 等 |
+| 描述与关键词治理（首页/大类/时期/作者/专题） | ✅ | 各页面模板 + `src/data/seo.json` |
+| 图片 WebP（等比缩至宽 960，q70，逐张择优，63.8→38.7MB） | ✅ | `scripts/convert-images-webp.cjs` + 467 个 JSON + 464 张 WebP |
+| 图片懒加载 / decoding | ✅ | `AuthorDetail.astro`、`AuthorCard.astro`、`TimelineStory.astro` |
+| Image Sitemap（`<image:image>` 467 条） | ✅ | `astro.config.mjs` buildPoemCoverMap + namespaces.image |
+| IndexNow 自动推送（每日首页 / push 全站） | ✅ | `scripts/indexnow.cjs` + `deploy.yml`；key 文件随 public 部署 |
+| 搜索页 noindex（薄内容） | ✅ | `src/pages/search.astro` |
+| 百度站长验证 | ✅（原有） | `BaseLayout.astro` meta |
+| 其余站长验证（Google/Bing/360/搜狗） | ⏳ 待用户提供验证码 | `BaseLayout.astro` 已留注释位，填入即可 |
+
+**仍需人工在站外完成（代码无法代劳）**：
+1. 到 Google Search Console、Bing Webmaster Tools、360 站长、搜狗站长注册并验证域名，把各自验证码填入 `BaseLayout.astro` 对应 meta 位，提交 `sitemap-index.xml`。
+2. 在百度站长提交 sitemap、确认 IndexNow key 文件可访问（https://up999.cn/880b58cf12614411b141c0d86f96d62c.txt）。
+3. 按"验收指标"每周用 GSC / 百度统计复盘，围绕核心词迭代 title/description。
+

@@ -162,9 +162,9 @@
   "updatedAt": "2026-11-24",
   "images": {
     "cover": {
-      "src": "/assets/img/poems/tianjingsha-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/tianjingsha-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《天净沙·秋思》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

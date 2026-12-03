@@ -1,9 +1,23 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { pageKeywords } from '../../lib/seo';
+import { pageKeywords, collectionJsonLd } from '../../lib/seo';
+import { poemsOfDynasty, authorsOfDynasty } from '../../lib/content';
 import CategoryOverview from '../../components/CategoryOverview.astro';
+const poemCount = poemsOfDynasty('qita').length;
+const authorCount = authorsOfDynasty('qita').length;
 ---
 
-<BaseLayout title="其他朝代 · 每天一首小古诗" description="汉魏六朝的乐府民歌、元曲和明清诗歌，带拼音和讲解，小学生也能读懂。" keywords={pageKeywords('qita')}>
+<BaseLayout
+  title="诗经汉乐府元曲·历代古诗词精选 · 每天一首小古诗"
+  description={`收录诗经、楚辞、汉乐府、元曲、明清诗歌等 ${poemCount} 首作品、${authorCount} 位作者，带拼音、注释与译文讲解。`}
+  keywords={pageKeywords('qita')}
+  jsonLd={collectionJsonLd({
+    name: '历代诗词（其他朝代）',
+    url: '/qita/',
+    description: '诗经、汉乐府、元曲、明清诗歌等历代诗词，带拼音与讲解。',
+    numberOfItems: poemCount,
+    crumbs: [{ name: '首页', url: '/' }, { name: '历代诗词', url: '/qita/' }]
+  })}
+>
   <CategoryOverview dynastyId="qita" />
 </BaseLayout>

@@ -241,9 +241,9 @@
   "no": 2001,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/yumeiren-chunhua-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/yumeiren-chunhua-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《虞美人·春花秋月何时了》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

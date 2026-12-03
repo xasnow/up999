@@ -1,8 +1,8 @@
 ---
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import AuthorDetail from '../../../../components/AuthorDetail.astro';
-import { authorsOfDynasty } from '../../../../lib/content';
-import { authorKeywords } from '../../../../lib/seo';
+import { authorsOfDynasty, getEra, poemsOfAuthor } from '../../../../lib/content';
+import { authorKeywords, authorJsonLd } from '../../../../lib/seo';
 
 export function getStaticPaths() {
   return authorsOfDynasty('qita').map((author) => ({
@@ -11,12 +11,15 @@ export function getStaticPaths() {
   }));
 }
 const { author } = Astro.props;
+const era = getEra('qita', author.era);
+const poemCount = poemsOfAuthor(author.id).length;
 ---
 
 <BaseLayout
-  title={`${author.name} · 其他朝代 · 每天一首小古诗`}
-  description={`${author.name}（${author.yearsLabel}）：${author.summary}`}
+  title={`${author.name}简介·生平与作品 · 历代诗人 · 每天一首小古诗`}
+  description={`${author.name}（${author.yearsLabel}）${author.summary} 本站收录其作品 ${poemCount} 首，带拼音、注释与译文讲解。`}
   keywords={authorKeywords(author, '历代')}
+  jsonLd={authorJsonLd(author, '历代诗词', era?.label ?? '')}
 >
   <AuthorDetail author={author} />
 </BaseLayout>

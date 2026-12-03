@@ -219,9 +219,9 @@
   "no": 1155,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/jiuridengwangxiantai-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/jiuridengwangxiantai-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《九日登望仙台呈刘明府》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

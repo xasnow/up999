@@ -258,9 +258,9 @@
   "no": 1045,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/songzizhou-fujun-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/songzizhou-fujun-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《送梓州李使君》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

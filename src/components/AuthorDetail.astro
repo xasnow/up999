@@ -27,6 +27,8 @@ const poetNoun = author.dynasty === 'songci' ? '词人' : '诗人';
             width={author.portrait.width}
             height={author.portrait.height}
             alt={author.portrait.alt}
+            loading="lazy"
+            decoding="async"
           />
         ) : (
           author.name.slice(0, 1)

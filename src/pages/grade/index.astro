@@ -1,0 +1,45 @@
+---
+// 按年级/学段找古诗（SEO 落地页）：承接"三年级必背古诗"等词
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { poemsOfGrade, gradeLabel } from '../../lib/content';
+import { pageKeywords, collectionJsonLd } from '../../lib/seo';
+
+const GRADES = ['g1-2', 'g3-4', 'g5-6'];
+const list = GRADES.map((g) => ({ g, poems: poemsOfGrade(g) }));
+const total = list.reduce((s, x) => s + x.poems.length, 0);
+---
+
+<BaseLayout
+  title="小学生必背古诗·按年级找诗 · 每天一首小古诗"
+  description={`按年级找小学生必背古诗：${list.map((x) => `${gradeLabel(x.g)} ${x.poems.length} 首`).join('、')}，共 ${total} 首，带拼音、注释与译文讲解。`}
+  keywords={pageKeywords('grade')}
+  jsonLd={collectionJsonLd({
+    name: '按年级找古诗',
+    url: '/grade/',
+    description: '按学段聚合的小学生必背古诗，带拼音与讲解。',
+    numberOfItems: total,
+    crumbs: [{ name: '首页', url: '/' }, { name: '按年级找诗', url: '/grade/' }]
+  })}
+>
+  <div class="container">
+    <div class="page-head">
+      <p class="breadcrumb"><a href="/">首页</a> / 按年级找诗</p>
+      <h1>按年级找古诗</h1>
+      <p class="page-desc">点开学段，看这个阶段适合读哪些诗，全部带拼音、注释和译文讲解。</p>
+    </div>
+    <section class="section">
+      <div class="poem-grid">
+        {
+          list.map(({ g, poems }) => (
+            <a class="poem-card" href={`/grade/${g}/`}>
+              <span class="grade-tag">{gradeLabel(g)}</span>
+              <h3>{gradeLabel(g)}必背古诗</h3>
+              <p class="poem-card-meta">共 {poems.length} 首 · 拼音版 + 译文讲解</p>
+              <p class="poem-card-famous">{poems.slice(0, 3).map((p) => p.title).join('、')}……</p>
+            </a>
+          ))
+        }
+      </div>
+    </section>
+  </div>
+</BaseLayout>

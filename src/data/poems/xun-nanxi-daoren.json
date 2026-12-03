@@ -207,9 +207,9 @@
   "no": 1106,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/xun-nanxi-daoren-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/xun-nanxi-daoren-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《寻南溪常山道人隐居》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

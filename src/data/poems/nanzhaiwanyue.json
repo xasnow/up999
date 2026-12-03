@@ -268,9 +268,9 @@
   "no": 1168,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/nanzhaiwanyue-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/nanzhaiwanyue-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《同从弟销南斋玩月忆山阴崔少府》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

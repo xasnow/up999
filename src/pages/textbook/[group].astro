@@ -1,0 +1,46 @@
+---
+// 某册教材的古诗列表（SEO 落地页）
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PoemCard from '../../components/PoemCard.astro';
+import { textbookGroups, poemsOfTextbook } from '../../lib/content';
+import { pageKeywords, collectionJsonLd } from '../../lib/seo';
+
+export function getStaticPaths() {
+  return textbookGroups().map((g) => ({
+    params: { group: g.id },
+    props: { group: g }
+  }));
+}
+const { group } = Astro.props;
+const list = poemsOfTextbook(group.id);
+---
+
+<BaseLayout
+  title={`部编版${group.label}古诗${list.length}首·拼音版与译文 · 每天一首小古诗`}
+  description={`部编版语文${group.label}课本里的古诗有哪些？共 ${list.length} 首，带拼音、注释、译文和时间线讲解，课前预习课后复习都用得上。`}
+  keywords={pageKeywords('textbook')}
+  jsonLd={collectionJsonLd({
+    name: `部编版${group.label}古诗`,
+    url: `/textbook/${group.id}/`,
+    description: `部编版语文${group.label}教材古诗，带拼音、注释与译文讲解。`,
+    numberOfItems: list.length,
+    crumbs: [
+      { name: '首页', url: '/' },
+      { name: '教材同步', url: '/textbook/' },
+      { name: group.label, url: `/textbook/${group.id}/` }
+    ]
+  })}
+>
+  <div class="container">
+    <div class="page-head">
+      <p class="breadcrumb"><a href="/">首页</a> / <a href="/textbook/">教材同步</a> / {group.label}</p>
+      <h1>部编版语文{group.label}古诗</h1>
+      <p class="page-desc">课本里的 {list.length} 首古诗，点击标题看拼音、注释和译文讲解。</p>
+    </div>
+    <section class="section">
+      <div class="poem-grid">
+        {list.map((p) => <PoemCard poem={p} />)}
+      </div>
+    </section>
+  </div>
+</BaseLayout>

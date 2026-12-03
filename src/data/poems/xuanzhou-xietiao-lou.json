@@ -356,9 +356,9 @@
   "no": 1205,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/xuanzhou-xietiao-lou-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/xuanzhou-xietiao-lou-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《宣州谢朓楼饯别校书叔云》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

@@ -225,9 +225,9 @@
   "no": 1159,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/jiangzhou-chongbie-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/jiangzhou-chongbie-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《江州重别薛六柳八二员外》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

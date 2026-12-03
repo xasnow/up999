@@ -156,9 +156,9 @@
   "updatedAt": "2026-11-24",
   "images": {
     "cover": {
-      "src": "/assets/img/poems/saixiaqu-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/saixiaqu-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《塞下曲》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

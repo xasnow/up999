@@ -187,9 +187,9 @@
   "no": 1229,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/qiuyequ-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/qiuyequ-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《秋夜曲》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

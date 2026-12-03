@@ -27,6 +27,20 @@ jobs:
           # Astro 7 要求 Node >= 22.23.4，与本地开发环境保持一致
           node-version: 24
 
+      # IndexNow 推送：加速 Bing/360/搜狗 收录。key 按协议公开，
+      # key 文件已随 public/ 部署到 https://up999.cn/<key>.txt。
+      # 如需用自有 key，在仓库 Secrets 中配置 INDEXNOW_KEY 覆盖即可。
+      - name: IndexNow 推送变更 URL
+        env:
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ]; then
+            MODE=daily   # 每日定时只变首页（今日一诗）
+          else
+            MODE=all     # 代码推送时提交全站 URL
+          fi
+          node scripts/indexnow.cjs "$MODE"
+
   deploy:
     needs: build
     runs-on: ubuntu-latest

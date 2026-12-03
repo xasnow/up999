@@ -208,9 +208,9 @@
   "no": 1101,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/meifanguren-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/meifanguren-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《没蕃故人》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

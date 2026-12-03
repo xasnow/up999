@@ -270,9 +270,9 @@
   "no": 3008,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/yinjiu-qi5-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/yinjiu-qi5-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《饮酒·其五》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

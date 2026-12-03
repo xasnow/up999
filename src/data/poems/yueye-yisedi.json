@@ -200,9 +200,9 @@
   "no": 1075,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/yueye-yisedi-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/yueye-yisedi-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《月夜忆舍弟》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

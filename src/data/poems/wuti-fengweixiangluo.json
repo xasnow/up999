@@ -249,9 +249,9 @@
   "updatedAt": "2026-11-26",
   "images": {
     "cover": {
-      "src": "/assets/img/poems/wuti-fengweixiangluo-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/wuti-fengweixiangluo-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《无题·凤尾香罗薄几重》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

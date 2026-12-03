@@ -216,9 +216,9 @@
   "no": 1100,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/shubianshi-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/shubianshi-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《书边事》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

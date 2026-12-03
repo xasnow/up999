@@ -218,9 +218,9 @@
   "no": 1139,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/yonghuaiguji-1-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/yonghuaiguji-1-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《咏怀古迹·其一》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

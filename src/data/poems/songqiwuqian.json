@@ -375,9 +375,9 @@
   "no": 1172,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/songqiwuqian-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/songqiwuqian-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《送綦毋潜落第还乡》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

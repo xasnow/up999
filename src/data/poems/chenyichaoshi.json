@@ -295,9 +295,9 @@
   "no": 1185,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/chenyichaoshi-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/chenyichaoshi-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《晨诣超师院读禅经》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

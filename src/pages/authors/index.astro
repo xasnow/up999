@@ -1,0 +1,52 @@
+---
+// 诗人索引（SEO 落地页）：承接"唐代诗人有哪些/宋代词人有哪些"等词
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { authors, authorsOfDynasty, authorPath, poemsOfAuthor } from '../../lib/content';
+import { pageKeywords, collectionJsonLd } from '../../lib/seo';
+
+const GROUPS = [
+  { id: 'tangshi', label: '唐代诗人' },
+  { id: 'songci', label: '宋代词人' },
+  { id: 'qita', label: '历代诗人' }
+].map((g) => ({
+  ...g,
+  list: authorsOfDynasty(g.id)
+    .map((a) => ({ a, count: poemsOfAuthor(a.id).length }))
+    .sort((x, y) => y.count - x.count || x.a.name.localeCompare(y.a.name, 'zh'))
+}));
+---
+
+<BaseLayout
+  title="唐代诗人有哪些·宋代词人名录 · 每天一首小古诗"
+  description={`收录 ${authors.length} 位诗人词人：唐代 ${GROUPS[0].list.length} 位、宋代 ${GROUPS[1].list.length} 位、历代 ${GROUPS[2].list.length} 位，按朝代与作品数排列，附生平与作品。`}
+  keywords={pageKeywords('site')}
+  jsonLd={collectionJsonLd({
+    name: '诗人词人索引',
+    url: '/authors/',
+    description: '唐代诗人、宋代词人及历代作者索引，附生平与作品。',
+    numberOfItems: authors.length,
+    crumbs: [{ name: '首页', url: '/' }, { name: '诗人索引', url: '/authors/' }]
+  })}
+>
+  <div class="container">
+    <div class="page-head">
+      <p class="breadcrumb"><a href="/">首页</a> / 诗人索引</p>
+      <h1>诗人词人索引</h1>
+      <p class="page-desc">按朝代浏览，点开看生平、年表和代表作品。</p>
+    </div>
+    {GROUPS.map((g) => (
+      <section class="section">
+        <div class="section-title"><h2>{g.label}</h2><small>{g.list.length} 位</small></div>
+        <div class="poem-grid">
+          {g.list.map(({ a, count }) => (
+            <a class="poem-card" href={authorPath(a)}>
+              <h3>{a.name}</h3>
+              <p class="poem-card-meta">{a.yearsLabel ?? a.dynasty} · {count} 首作品</p>
+              <p class="poem-card-famous">{a.summary}</p>
+            </a>
+          ))}
+        </div>
+      </section>
+    ))}
+  </div>
+</BaseLayout>

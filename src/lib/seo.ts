@@ -1,5 +1,9 @@
 import seoData from '../data/seo.json';
-import { getDynasty, gradeLabel } from './content';
+import { getDynasty, gradeLabel, authorPath, poemPath, eraPath, topicPath } from './content';
+
+/** 全站绝对地址前缀，用于 JSON-LD / OG 等需要绝对 URL 的场景 */
+export const SITE_URL = 'https://up999.cn';
+export const SITE_NAME = '每天一首小古诗 · up999.cn';
 
 export const SITE_KEYWORDS = seoData as {
   site: string;
@@ -19,7 +23,6 @@ export function poemKeywords(poem: any, author: any): string {
     `${poem.title}`,
     `${poem.title}拼音`,
     `${poem.title}${poem.dynasty === 'songci' ? '词意' : '诗意'}`,
-    poem.title,
     `${author.name}的诗`,
     `${author.name}`,
     `${gradeLabel(poem.gradeBand)}必背`,
@@ -50,21 +53,98 @@ function poemNoun(dynastyId: string): string {
   return dynastyId === 'songci' ? '词人' : '诗人';
 }
 
-/** 作品页 JSON-LD：面包屑 + 文章 */
-export function poemJsonLd(poem: any, author: any, dynastyLabel: string, eraLabel: string, coverUrl?: string) {
-  const base = 'https://up999.cn';
-  const url = `${base}/${poem.dynasty}/${poem.era}/${poem.authorId}/${poem.slug}/`;
-  const breadcrumb = {
+function abs(url: string): string {
+  return url.startsWith('http') ? url : `${SITE_URL}${url.startsWith('/') ? '' : '/'}${url}`;
+}
+
+export interface Crumb {
+  name: string;
+  url: string;
+}
+
+/** 通用面包屑 JSON-LD，全站页面共用 */
+export function breadcrumbJsonLd(items: Crumb[]) {
+  return {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
-    itemListElement: [
-      { '@type': 'ListItem', position: 1, name: '首页', item: `${base}/` },
-      { '@type': 'ListItem', position: 2, name: dynastyLabel, item: `${base}/${poem.dynasty}/` },
-      { '@type': 'ListItem', position: 3, name: eraLabel, item: `${base}/${poem.dynasty}/${poem.era}/` },
-      { '@type': 'ListItem', position: 4, name: author.name, item: `${base}/${poem.dynasty}/${poem.era}/${poem.authorId}/` },
-      { '@type': 'ListItem', position: 5, name: poem.title, item: url }
-    ]
+    itemListElement: items.map((it, i) => ({
+      '@type': 'ListItem',
+      position: i + 1,
+      name: it.name,
+      item: abs(it.url)
+    }))
   };
+}
+
+/** 首页结构化数据：WebSite + Organization + 站内搜索 */
+export function siteJsonLd() {
+  return [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'WebSite',
+      '@id': `${SITE_URL}/#website`,
+      url: `${SITE_URL}/`,
+      name: SITE_NAME,
+      inLanguage: 'zh-CN',
+      description: '为小学生做的古诗词学习网站：唐诗宋词带拼音、注释、译文、时间线讲解与 AI 配图。',
+      publisher: { '@id': `${SITE_URL}/#organization` },
+      potentialAction: {
+        '@type': 'SearchAction',
+        target: `${SITE_URL}/search/?q={search_term_string}`,
+        'query-input': 'required name=search_term_string'
+      }
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'Organization',
+      '@id': `${SITE_URL}/#organization`,
+      name: '每天一首小古诗',
+      url: `${SITE_URL}/`,
+      logo: `${SITE_URL}/favicon.svg`
+    }
+  ];
+}
+
+/** 通用集合页结构化数据（大类/时期/专题/年级/教材/索引页） */
+export function collectionJsonLd(opts: {
+  name: string;
+  url: string;
+  description: string;
+  numberOfItems?: number;
+  crumbs: Crumb[];
+}) {
+  return [
+    breadcrumbJsonLd(opts.crumbs),
+    {
+      '@context': 'https://schema.org',
+      '@type': 'CollectionPage',
+      url: abs(opts.url),
+      name: opts.name,
+      description: opts.description,
+      inLanguage: 'zh-CN',
+      isPartOf: { '@type': 'WebSite', '@id': `${SITE_URL}/#website` },
+      ...(opts.numberOfItems !== undefined ? { numberOfItems: opts.numberOfItems } : {})
+    }
+  ];
+}
+
+/** 作品页 JSON-LD：面包屑 + 文章（含真实更新时间、关键词、封面） */
+export function poemJsonLd(
+  poem: any,
+  author: any,
+  dynastyLabel: string,
+  eraLabel: string,
+  coverUrl?: string
+) {
+  const url = `${SITE_URL}${poemPath(poem)}`;
+  const breadcrumb = breadcrumbJsonLd([
+    { name: '首页', url: '/' },
+    { name: dynastyLabel, url: `/${poem.dynasty}/` },
+    { name: eraLabel, url: eraPath(poem.dynasty, poem.era) },
+    { name: author.name, url: authorPath(author) },
+    { name: poem.title, url: poemPath(poem) }
+  ]);
+  const modified = poem.updatedAt ? String(poem.updatedAt) : undefined;
   const article = {
     '@context': 'https://schema.org',
     '@type': 'Article',
@@ -72,10 +152,91 @@ export function poemJsonLd(poem: any, author: any, dynastyLabel: string, eraLabe
     description: `${poem.title}（${author.name}）：带拼音、注释、译文和时间线讲解，适合小学生学习。`,
     inLanguage: 'zh-CN',
     url,
-    mainEntityOfPage: url,
-    ...(coverUrl ? { image: `${base}${coverUrl}` } : {}),
-    author: { '@type': 'Person', name: author.name },
-    publisher: { '@type': 'Organization', name: '每天一首小古诗 · up999.cn' }
+    mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+    ...(modified ? { datePublished: modified, dateModified: modified } : {}),
+    ...(coverUrl ? { image: abs(coverUrl) } : {}),
+    author: {
+      '@type': 'Person',
+      name: author.name,
+      url: `${SITE_URL}${authorPath(author)}`
+    },
+    publisher: {
+      '@type': 'Organization',
+      '@id': `${SITE_URL}/#organization`,
+      name: '每天一首小古诗'
+    },
+    keywords: poemKeywords(poem, author),
+    about: (poem.tags ?? []).map((tag: string) => ({ '@type': 'Thing', name: tag })),
+    isPartOf: { '@type': 'WebSite', '@id': `${SITE_URL}/#website` }
   };
   return [breadcrumb, article];
+}
+
+/** 作者页 JSON-LD：面包屑 + ProfilePage/Person */
+export function authorJsonLd(author: any, dynastyLabel: string, eraLabel: string) {
+  const url = `${SITE_URL}${authorPath(author)}`;
+  const breadcrumb = breadcrumbJsonLd([
+    { name: '首页', url: '/' },
+    { name: dynastyLabel, url: `/${author.dynasty}/` },
+    { name: eraLabel, url: eraPath(author.dynasty, author.era) },
+    { name: author.name, url: authorPath(author) }
+  ]);
+  const alternateName = [...(author.alias ?? []), author.courtesyName].filter(Boolean);
+  const profile = {
+    '@context': 'https://schema.org',
+    '@type': 'ProfilePage',
+    url,
+    name: `${author.name}简介 · ${dynastyLabel}${poemNoun(author.dynasty)}`,
+    inLanguage: 'zh-CN',
+    isPartOf: { '@type': 'WebSite', '@id': `${SITE_URL}/#website` },
+    mainEntity: {
+      '@type': 'Person',
+      name: author.name,
+      ...(alternateName.length ? { alternateName } : {}),
+      description: author.summary,
+      ...(author.birthYear ? { birthDate: String(author.birthYear) } : {}),
+      ...(author.deathYear ? { deathDate: String(author.deathYear) } : {}),
+      url
+    }
+  };
+  return [breadcrumb, profile];
+}
+
+/** 专题页 JSON-LD */
+export function topicJsonLd(topic: any, count: number) {
+  return collectionJsonLd({
+    name: `${topic.title}专题`,
+    url: topicPath(topic),
+    description: `${topic.title}专题：共 ${count} 首带拼音和讲解的古诗词。${topic.intro}`,
+    numberOfItems: count,
+    crumbs: [
+      { name: '首页', url: '/' },
+      { name: '诗词专题', url: '/topics/' },
+      { name: topic.title, url: topicPath(topic) }
+    ]
+  });
+}
+
+/** 时期页结构化数据（含真实数量） */
+export function eraJsonLd(
+  dynastyId: string,
+  eraId: string,
+  dynastyLabel: string,
+  eraLabel: string,
+  authorCount: number,
+  poemCount: number
+) {
+  const path = eraPath(dynastyId, eraId);
+  const dynasty = getDynasty(dynastyId);
+  return collectionJsonLd({
+    name: `${dynastyLabel} · ${eraLabel}`,
+    url: path,
+    description: `${dynastyLabel}${eraLabel}诗人有哪些？共 ${authorCount} 位诗人、${poemCount} 首作品，带拼音、译文与分步讲解。${dynasty?.intro ?? ''}`,
+    numberOfItems: poemCount,
+    crumbs: [
+      { name: '首页', url: '/' },
+      { name: dynastyLabel, url: `/${dynastyId}/` },
+      { name: eraLabel, url: path }
+    ]
+  });
 }

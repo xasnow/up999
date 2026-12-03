@@ -13,6 +13,12 @@ interface Props {
   keywords?: string;
   /** 结构化数据 JSON-LD（可选，对象或数组） */
   jsonLd?: Record<string, unknown> | Record<string, unknown>[];
+  /** Open Graph 类型：作品页传 article，其余默认 website */
+  ogType?: 'website' | 'article';
+  /** 社交分享封面（相对站点根路径，如 /assets/img/poems/xxx.webp），自动补绝对地址 */
+  image?: string;
+  /** 是否禁止索引（搜索结果页等薄内容页用） */
+  noindex?: boolean;
   /** 是否显示双侧目录（首页/关于/404 用 false） */
   nav?: boolean;
 }
@@ -21,11 +27,18 @@ const {
   description = '为小学生做的古诗词学习网站：带拼音、有漫画、跟着时间线读懂每一首诗。',
   keywords,
   jsonLd,
+  ogType = 'website',
+  image,
+  noindex = false,
   nav = true
 } = Astro.props;
 
 // canonical 与 OG 地址：构建期为页面静态路径
 const canonical = new URL(Astro.url.pathname, Astro.site);
+const canonicalStr = canonical.toString().replace(/\/$/, '') + '/';
+const absoluteImage = image
+  ? new URL(image, Astro.site).toString()
+  : new URL('/favicon.svg', Astro.site).toString();
 const keywordStr = keywords ?? SITE_KEYWORDS.site;
 const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 ---
@@ -38,19 +51,30 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
     <title>{title}</title>
     <meta name="description" content={description} />
     <meta name="keywords" content={keywordStr} />
-    <link rel="canonical" href={canonical} />
-    <meta property="og:type" content="website" />
+    <link rel="canonical" href={canonicalStr} />
+    {noindex && <meta name="robots" content="noindex, follow" />}
+    <meta property="og:type" content={ogType} />
     <meta property="og:site_name" content="每天一首小古诗 · up999.cn" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
-    <meta property="og:url" content={canonical} />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:url" content={canonicalStr} />
+    <meta property="og:image" content={absoluteImage} />
+    <meta property="og:image:alt" content={title} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={absoluteImage} />
     {jsonLdList.length > 0 && (
       jsonLdList.map((obj) => <script type="application/ld+json" set:html={JSON.stringify(obj)} />)
     )}
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="generator" content={Astro.generator} />
     <meta name="baidu-site-verification" content="codeva-bRv7o8wU56" />
+    <!-- 站长验证位：拿到各平台验证码后填入即可（Google/Bing/360/搜狗） -->
+    <!-- <meta name="google-site-verification" content="..." /> -->
+    <!-- <meta name="msvalidate.01" content="..." /> -->
+    <!-- <meta name="360-site-verification" content="..." /> -->
+    <!-- <meta name="sogou_site_verification" content="..." /> -->
     <script is:inline>
       // 主题在首屏绘制前生效，避免闪烁
       try {

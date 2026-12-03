@@ -1,9 +1,23 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { pageKeywords } from '../../lib/seo';
+import { pageKeywords, collectionJsonLd } from '../../lib/seo';
+import { poemsOfDynasty, authorsOfDynasty } from '../../lib/content';
 import CategoryOverview from '../../components/CategoryOverview.astro';
+const poemCount = poemsOfDynasty('tangshi').length;
+const authorCount = authorsOfDynasty('tangshi').length;
 ---
 
-<BaseLayout title="唐诗 · 每天一首小古诗" description="唐诗按时期和诗人分类：初唐、盛唐、中唐、晚唐，带拼音和漫画讲解。" keywords={pageKeywords('tangshi')}>
+<BaseLayout
+  title="唐诗三百首·拼音版与译文讲解 · 每天一首小古诗"
+  description={`唐诗按初唐、盛唐、中唐、晚唐分类，收录 ${authorCount} 位诗人、${poemCount} 首作品，带拼音、注释、译文和漫画讲解。`}
+  keywords={pageKeywords('tangshi')}
+  jsonLd={collectionJsonLd({
+    name: '唐诗',
+    url: '/tangshi/',
+    description: '唐诗分类：初唐、盛唐、中唐、晚唐，带拼音与讲解。',
+    numberOfItems: poemCount,
+    crumbs: [{ name: '首页', url: '/' }, { name: '唐诗', url: '/tangshi/' }]
+  })}
+>
   <CategoryOverview dynastyId="tangshi" />
 </BaseLayout>

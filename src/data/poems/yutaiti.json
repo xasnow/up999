@@ -160,9 +160,9 @@
   "no": 1011,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/yutaiti-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/yutaiti-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《玉台体》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

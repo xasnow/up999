@@ -171,9 +171,9 @@
   "no": 1016,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/jinshishangzhangshuibu-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/jinshishangzhangshuibu-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《近试上张水部》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

@@ -156,9 +156,9 @@
   "no": 136,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/suxinshixugongdian-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/suxinshixugongdian-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《宿新市徐公店》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

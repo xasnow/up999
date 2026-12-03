@@ -3,7 +3,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PoemCard from '../../components/PoemCard.astro';
 import { topics, poemsOfTopic, poemsOfTopic as poemsIn, topicPath } from '../../lib/content';
-import { pageKeywords } from '../../lib/seo';
+import { pageKeywords, topicJsonLd } from '../../lib/seo';
 
 export function getStaticPaths() {
   return topics.map((t) => ({ params: { slug: t.slug }, props: { topic: t } }));
@@ -26,9 +26,10 @@ const sections = (topic.sections ?? []).map((s: any) => {
 ---
 
 <BaseLayout
-  title={`${topic.title} · 诗词专题 · 每天一首小古诗`}
-  description={`${topic.title}专题：${all.length} 首带拼音、有讲解的古诗词。${topic.intro}`}
-  keywords={pageKeywords('tangshi')}
+  title={`${topic.title}古诗词有哪些？${all.length}首带拼音讲解 · 每天一首小古诗`}
+  description={`${topic.title}专题：${all.length} 首带拼音、注释与译文讲解的古诗词。${topic.intro}`}
+  keywords={pageKeywords('topics')}
+  jsonLd={topicJsonLd(topic, all.length)}
 >
   <div class="container">
     <p class="breadcrumb" style="text-align:left">

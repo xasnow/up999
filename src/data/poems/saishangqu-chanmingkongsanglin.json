@@ -223,9 +223,9 @@
   "no": 1226,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/saishangqu-chanmingkongsanglin-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/saishangqu-chanmingkongsanglin-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《塞上曲·蝉鸣空桑林》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

@@ -230,9 +230,9 @@
   "no": 125,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/qingpingle-chunguihechu-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/qingpingle-chunguihechu-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《清平乐·春归何处》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

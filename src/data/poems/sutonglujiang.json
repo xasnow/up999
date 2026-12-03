@@ -209,9 +209,9 @@
   "no": 1083,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/sutonglujiang-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/sutonglujiang-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《宿桐庐江寄广陵旧游》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

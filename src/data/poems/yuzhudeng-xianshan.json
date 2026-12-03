@@ -218,9 +218,9 @@
   "no": 1089,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/yuzhudeng-xianshan-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/yuzhudeng-xianshan-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《与诸子登岘山》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

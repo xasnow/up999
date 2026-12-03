@@ -623,9 +623,9 @@
   "no": 1225,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/yehengyuemiao-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/yehengyuemiao-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《谒衡岳庙遂宿岳寺题门楼》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

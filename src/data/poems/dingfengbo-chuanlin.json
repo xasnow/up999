@@ -244,9 +244,9 @@
   "no": 2006,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/dingfengbo-chuanlin-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/dingfengbo-chuanlin-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《定风波·莫听穿林打叶声》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

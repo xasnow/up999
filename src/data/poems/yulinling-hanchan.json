@@ -393,9 +393,9 @@
   "no": 2007,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/yulinling-hanchan-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/yulinling-hanchan-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《雨霖铃·寒蝉凄切》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

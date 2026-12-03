@@ -1,7 +1,8 @@
 ---
 import BaseLayout from '../../../layouts/BaseLayout.astro';
 import EraOverview from '../../../components/EraOverview.astro';
-import { getDynasty } from '../../../lib/content';
+import { getDynasty, authorsOfEra, poemsOfEra } from '../../../lib/content';
+import { eraJsonLd } from '../../../lib/seo';
 
 export function getStaticPaths() {
   const dynasty = getDynasty('tangshi');
@@ -11,8 +12,14 @@ export function getStaticPaths() {
   }));
 }
 const { dynastyId, eraId, eraLabel } = Astro.props;
+const authorCount = authorsOfEra(dynastyId, eraId).length;
+const poemCount = poemsOfEra(dynastyId, eraId).length;
 ---
 
-<BaseLayout title={`唐诗 · ${eraLabel} · 每天一首小古诗`} description="唐诗作者列表，按时期和生年排序。">
+<BaseLayout
+  title={`唐代${eraLabel}诗人有哪些？${authorCount}位诗人作品 · 每天一首小古诗`}
+  description={`唐代${eraLabel}诗人有哪些？共 ${authorCount} 位诗人、${poemCount} 首作品，带拼音、译文与分步讲解。`}
+  jsonLd={eraJsonLd(dynastyId, eraId, '唐诗', eraLabel, authorCount, poemCount)}
+>
   <EraOverview dynastyId={dynastyId} eraId={eraId} />
 </BaseLayout>

@@ -217,9 +217,9 @@
   "no": 1109,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/songli-zhongcheng-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/songli-zhongcheng-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《送李中丞归汉阳别业》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

@@ -216,9 +216,9 @@
   "no": 1114,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/song-seng-gui-ri-ben-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/song-seng-gui-ri-ben-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《送僧归日本》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

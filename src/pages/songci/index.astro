@@ -1,9 +1,23 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import { pageKeywords } from '../../lib/seo';
+import { pageKeywords, collectionJsonLd } from '../../lib/seo';
+import { poemsOfDynasty, authorsOfDynasty } from '../../lib/content';
 import CategoryOverview from '../../components/CategoryOverview.astro';
+const poemCount = poemsOfDynasty('songci').length;
+const authorCount = authorsOfDynasty('songci').length;
 ---
 
-<BaseLayout title="宋词 · 每天一首小古诗" description="宋词按时期和词人分类：北宋、南宋，带拼音和漫画讲解。" keywords={pageKeywords('songci')}>
+<BaseLayout
+  title="宋词三百首·拼音版与译文讲解 · 每天一首小古诗"
+  description={`宋词按北宋、南宋分类，收录 ${authorCount} 位词人、${poemCount} 首作品，带拼音、注释、译文和漫画讲解。`}
+  keywords={pageKeywords('songci')}
+  jsonLd={collectionJsonLd({
+    name: '宋词',
+    url: '/songci/',
+    description: '宋词分类：北宋、南宋，带拼音与讲解。',
+    numberOfItems: poemCount,
+    crumbs: [{ name: '首页', url: '/' }, { name: '宋词', url: '/songci/' }]
+  })}
+>
   <CategoryOverview dynastyId="songci" />
 </BaseLayout>

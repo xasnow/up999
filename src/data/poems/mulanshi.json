@@ -1134,9 +1134,9 @@
   "no": 3009,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/mulanshi-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/mulanshi-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《木兰诗》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

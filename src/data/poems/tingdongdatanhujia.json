@@ -552,9 +552,9 @@
   "no": 1210,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/tingdongdatanhujia-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/tingdongdatanhujia-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《听董大弹胡笳声兼寄语弄房给事》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

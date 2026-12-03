@@ -205,9 +205,9 @@
   "no": 1118,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/chou-cheng-yan-qiu-ye-ji-shi-jian-zeng-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/chou-cheng-yan-qiu-ye-ji-shi-jian-zeng-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《酬程延秋夜即事见赠》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

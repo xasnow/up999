@@ -1,0 +1,64 @@
+---
+// 名句索引（SEO 落地页）：承接"关于月亮的诗句/送别名句"等长尾词
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { poems, poemPath, getAuthor } from '../../lib/content';
+import { pageKeywords, collectionJsonLd } from '../../lib/seo';
+
+// 名句主题：关键词 → 在名句/标题/标签中匹配
+const THEMES = [
+  { id: 'yueliang', title: '关于月亮的诗句', keys: ['月', '月亮', '明月', '皓月'] },
+  { id: 'songbie', title: '送别名句', keys: ['送别', '别', '故人', '友人', '离'] },
+  { id: 'sixiang', title: '思乡诗句', keys: ['乡', '故乡', '思乡', '家', '归'] },
+  { id: 'chuntian', title: '描写春天的诗句', keys: ['春', '春天', '春风', '花开'] },
+  { id: 'qiutian', title: '描写秋天的诗句', keys: ['秋', '秋天', '秋风'] },
+  { id: 'jiangshan', title: '山水风光的诗句', keys: ['山', '水', '江', '河', '湖'] }
+];
+
+const all = poems.flatMap((p) =>
+  (p.famousLines ?? []).map((line: string) => ({
+    line,
+    poem: p,
+    author: getAuthor(p.authorId)?.name ?? ''
+  }))
+);
+const groups = THEMES.map((t) => ({
+  ...t,
+  list: all
+    .filter((x) => t.keys.some((k) => x.line.includes(k)))
+    .slice(0, 24)
+})).filter((g) => g.list.length > 0);
+---
+
+<BaseLayout
+  title="古诗词名句大全·按月送别思乡分类 · 每天一首小古诗"
+  description={`古诗词名句索引：${groups.map((g) => g.title).join('、')}等主题，${all.length} 条名句出自 ${poems.length} 首作品，附作者、译文与讲解。`}
+  keywords={pageKeywords('topics')}
+  jsonLd={collectionJsonLd({
+    name: '古诗词名句索引',
+    url: '/famous/',
+    description: '按主题聚合的古诗词名句，附作者与出处。',
+    numberOfItems: all.length,
+    crumbs: [{ name: '首页', url: '/' }, { name: '名句索引', url: '/famous/' }]
+  })}
+>
+  <div class="container">
+    <div class="page-head">
+      <p class="breadcrumb"><a href="/">首页</a> / 名句索引</p>
+      <h1>古诗词名句索引</h1>
+      <p class="page-desc">按主题找名句，点开看整首诗的拼音、译文和讲解。</p>
+    </div>
+    {groups.map((g) => (
+      <section class="section">
+        <div class="section-title"><h2>{g.title}</h2><small>{g.list.length} 句</small></div>
+        <div class="poem-grid">
+          {g.list.map((x) => (
+            <a class="poem-card" href={poemPath(x.poem)}>
+              <h3 style="font-size:15px">{x.line}</h3>
+              <p class="poem-card-meta">—— {x.author}《{x.poem.title}》</p>
+            </a>
+          ))}
+        </div>
+      </section>
+    ))}
+  </div>
+</BaseLayout>

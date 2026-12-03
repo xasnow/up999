@@ -243,9 +243,9 @@
   "updatedAt": "2026-11-26",
   "images": {
     "cover": {
-      "src": "/assets/img/poems/wenguanjun-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/wenguanjun-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《闻官军收河南河北》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

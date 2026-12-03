@@ -153,9 +153,9 @@
   "no": 1240,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/yujieyuan-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/yujieyuan-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《玉阶怨》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

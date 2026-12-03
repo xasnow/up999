@@ -1,0 +1,47 @@
+---
+// 学段作品列表（SEO 落地页）
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import PoemCard from '../../components/PoemCard.astro';
+import { poemsOfGrade, gradeLabel } from '../../lib/content';
+import { pageKeywords, collectionJsonLd } from '../../lib/seo';
+
+export function getStaticPaths() {
+  return ['g1-2', 'g3-4', 'g5-6'].map((band) => ({
+    params: { band },
+    props: { band }
+  }));
+}
+const { band } = Astro.props;
+const label = gradeLabel(band);
+const list = poemsOfGrade(band);
+---
+
+<BaseLayout
+  title={`${label}必背古诗${list.length}首·拼音版与译文 · 每天一首小古诗`}
+  description={`${label}必背古诗有哪些？共 ${list.length} 首，每首带拼音、注释、译文和时间线讲解，适合小学生学习。`}
+  keywords={pageKeywords('grade')}
+  jsonLd={collectionJsonLd({
+    name: `${label}必背古诗`,
+    url: `/grade/${band}/`,
+    description: `${label}必背古诗，带拼音、注释与译文讲解。`,
+    numberOfItems: list.length,
+    crumbs: [
+      { name: '首页', url: '/' },
+      { name: '按年级找诗', url: '/grade/' },
+      { name: label, url: `/grade/${band}/` }
+    ]
+  })}
+>
+  <div class="container">
+    <div class="page-head">
+      <p class="breadcrumb"><a href="/">首页</a> / <a href="/grade/">按年级找诗</a> / {label}</p>
+      <h1>{label}必背古诗</h1>
+      <p class="page-desc">共 {list.length} 首，点击标题看拼音、注释和译文讲解。</p>
+    </div>
+    <section class="section">
+      <div class="poem-grid">
+        {list.map((p) => <PoemCard poem={p} />)}
+      </div>
+    </section>
+  </div>
+</BaseLayout>

@@ -263,9 +263,9 @@
   "no": 2003,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/dieslianhua-lanju-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/dieslianhua-lanju-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《蝶恋花·槛菊愁烟兰泣露》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

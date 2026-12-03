@@ -410,9 +410,9 @@
   "no": 1211,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/tinganwanshanchubilig-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/tinganwanshanchubilig-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《听安万善吹觱篥歌》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

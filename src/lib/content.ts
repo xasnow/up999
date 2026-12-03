@@ -160,6 +160,64 @@ export function relatedPoems(poem: any, n = 6): any[] {
     .map((x) => x.p);
 }
 
+// ---------- 教材 / 年级聚合（SEO 落地页用） ----------
+
+export interface TextbookGroup {
+  id: string;      // 如 "3-xia"
+  label: string;   // 如 "三年级下册"
+  short: string;   // 如 "三下"
+  poems: any[];
+}
+
+const CN_NUM: Record<string, string> = {
+  一: '1', 二: '2', 三: '3', 四: '4', 五: '5', 六: '6', 七: '7', 八: '8', 九: '9'
+};
+
+/** 把各种 textbook 写法（部编版语文X年级上册/下册、带括号说明等）归一为 年级+册次 */
+function normalizeTextbook(tb: string): { id: string; label: string } | null {
+  const m = tb.match(/([一二三四五六七八九])年级(上册|下册)/);
+  if (!m) return null;
+  return {
+    id: `${CN_NUM[m[1]]}-${m[2] === '上册' ? 'shang' : 'xia'}`,
+    label: `${m[1]}年级${m[2]}`
+  };
+}
+
+/** 归一化后的教材分组（仅含部编版小学/初中教材篇目，按年级册次排序） */
+export function textbookGroups(): TextbookGroup[] {
+  const map = new Map<string, TextbookGroup>();
+  for (const p of poems) {
+    const n = normalizeTextbook(p.textbook ?? '');
+    if (!n) continue;
+    let g = map.get(n.id);
+    if (!g) {
+      const short = n.label.replace('年级', '').replace('上册', '上').replace('下册', '下');
+      g = { id: n.id, label: n.label, short, poems: [] };
+      map.set(n.id, g);
+    }
+    g.poems.push(p);
+  }
+  const order = (g: TextbookGroup) => {
+    const [n, v] = g.id.split('-');
+    return parseInt(n, 10) * 10 + (v === 'shang' ? 0 : 1);
+  };
+  return Array.from(map.values()).sort((a, b) => order(a) - order(b));
+}
+
+/** 某教材册次的作品 */
+export function poemsOfTextbook(id: string): any[] {
+  return textbookGroups().find((g) => g.id === id)?.poems ?? [];
+}
+
+/** 某学段的作品（按拼音排序） */
+export function poemsOfGrade(band: string): any[] {
+  return poems
+    .filter((p) => p.gradeBand === band)
+    .sort((a, b) =>
+      String(a.titlePinyin ?? a.title).localeCompare(String(b.titlePinyin ?? b.title), 'zh')
+    );
+}
+
 /** 大类内代表诗人：按作品数取前 N 位 */
 export function featuredAuthors(dynastyId: string, n = 6): any[] {
   return authorsOfDynasty(dynastyId)

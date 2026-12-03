@@ -163,9 +163,9 @@
   "no": 129,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/sanqudaozhong-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/sanqudaozhong-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《三衢道中》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

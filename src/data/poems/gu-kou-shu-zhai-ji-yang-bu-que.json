@@ -205,9 +205,9 @@
   "no": 1115,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/gu-kou-shu-zhai-ji-yang-bu-que-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/gu-kou-shu-zhai-ji-yang-bu-que-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《谷口书斋寄杨补阙》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

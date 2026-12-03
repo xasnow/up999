@@ -2,15 +2,23 @@
 // 专题目录：按主题聚合的作品入口
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { topics, poemsOfTopic, topicPath } from '../../lib/content';
-import { pageKeywords } from '../../lib/seo';
+import { pageKeywords, collectionJsonLd } from '../../lib/seo';
 
 const list = topics.map((t) => ({ t, count: poemsOfTopic(t).length }));
+const total = list.reduce((s, x) => s + x.count, 0);
 ---
 
 <BaseLayout
-  title="诗词专题 · 按主题找诗 · 每天一首小古诗"
-  description="按主题找古诗词：思乡、春夏秋冬、月亮、送别、边塞、田园、山水、节日、儿童趣事、爱国与志向，带拼音和漫画讲解。"
-  keywords={pageKeywords('tangshi')}
+  title="古诗主题专题·思乡送别边塞田园 · 每天一首小古诗"
+  description={`按主题找古诗词：思乡、四季、月亮、送别、边塞、田园、山水、节日、爱国等 ${topics.length} 个专题，共 ${total} 首作品，带拼音与漫画讲解。`}
+  keywords={pageKeywords('topics')}
+  jsonLd={collectionJsonLd({
+    name: '诗词专题',
+    url: '/topics/',
+    description: '按主题聚合的古诗词专题：思乡、送别、边塞、田园、节日等。',
+    numberOfItems: total,
+    crumbs: [{ name: '首页', url: '/' }, { name: '诗词专题', url: '/topics/' }]
+  })}
 >
   <div class="container">
     <section class="section">

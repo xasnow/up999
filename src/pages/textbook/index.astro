@@ -1,0 +1,44 @@
+---
+// 教材同步索引（SEO 落地页）：承接"部编版X年级下册古诗"等词
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { textbookGroups } from '../../lib/content';
+import { pageKeywords, collectionJsonLd } from '../../lib/seo';
+
+const groups = textbookGroups();
+const total = groups.reduce((s, g) => s + g.poems.length, 0);
+---
+
+<BaseLayout
+  title="部编版小学语文古诗·课文同步目录 · 每天一首小古诗"
+  description={`部编版（人教版）小学语文古诗同步目录：${groups.map((g) => `${g.label} ${g.poems.length} 首`).join('、')}，共 ${total} 首，带拼音与译文讲解。`}
+  keywords={pageKeywords('textbook')}
+  jsonLd={collectionJsonLd({
+    name: '部编版教材古诗同步',
+    url: '/textbook/',
+    description: '部编版小学语文教材各年级上下册古诗同步目录，带拼音与讲解。',
+    numberOfItems: total,
+    crumbs: [{ name: '首页', url: '/' }, { name: '教材同步', url: '/textbook/' }]
+  })}
+>
+  <div class="container">
+    <div class="page-head">
+      <p class="breadcrumb"><a href="/">首页</a> / 教材同步</p>
+      <h1>部编版教材古诗同步</h1>
+      <p class="page-desc">按年级和册次找课文里的古诗，跟着课堂进度读，每首都带拼音和讲解。</p>
+    </div>
+    <section class="section">
+      <div class="poem-grid">
+        {
+          groups.map((g) => (
+            <a class="poem-card" href={`/textbook/${g.id}/`}>
+              <span class="grade-tag">{g.short}</span>
+              <h3>部编版{g.label}古诗</h3>
+              <p class="poem-card-meta">共 {g.poems.length} 首 · 拼音版 + 译文讲解</p>
+              <p class="poem-card-famous">{g.poems.slice(0, 3).map((p) => p.title).join('、')}……</p>
+            </a>
+          ))
+        }
+      </div>
+    </section>
+  </div>
+</BaseLayout>

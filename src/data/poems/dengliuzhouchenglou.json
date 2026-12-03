@@ -229,9 +229,9 @@
   "no": 1149,
   "images": {
     "cover": {
-      "src": "/assets/img/poems/dengliuzhouchenglou-cover.jpg",
-      "width": 1120,
-      "height": 840,
+      "src": "/assets/img/poems/dengliuzhouchenglou-cover.webp",
+      "width": 960,
+      "height": 720,
       "alt": "《登柳州城楼寄漳汀封连四州》场景插画",
       "credit": "AI 辅助生成 · up999.cn",
       "aiGenerated": true

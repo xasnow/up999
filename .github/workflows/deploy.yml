@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  schedule:
+    # UTC 01:00 = 北京时间 09:00，每天重构建"今日一诗"
+    - cron: '0 1 * * *'
 
 permissions:
   contents: read

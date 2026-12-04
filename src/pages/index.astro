@@ -10,6 +10,9 @@ const STAGES = STAGE_BANDS.map((g) => ({
   g,
   count: poems.filter((p) => p.gradeBand === g).length
 }));
+
+// 今日一诗：构建期快照（SEO / 无 JS 兜底）。运行时由 /today.json + 当天日期覆盖，
+// 不依赖 GitHub Actions 定时构建——即使长期不重新部署，也会每天自动换诗。
 ---
 
 <BaseLayout
@@ -20,11 +23,23 @@ const STAGES = STAGE_BANDS.map((g) => ({
   image={getCover(today)?.src}
   nav={false}
 >
+  <Fragment slot="head">
+    <style is:inline>
+      /* 等运行时数据到位再显示今日一诗，避免先闪一下昨天那首；超时/失败会自动显示构建快照 */
+      html.today-pending #today-cta,
+      html.today-pending #today-card { visibility: hidden; }
+    </style>
+    <script is:inline>
+      document.documentElement.classList.add('today-pending');
+      setTimeout(function () { document.documentElement.classList.remove('today-pending'); }, 3000);
+    </script>
+  </Fragment>
+
   <section class="hero">
     <h1>每天一首小古诗</h1>
     <p>带拼音、有漫画、跟着时间线一步一步读懂唐诗和宋词。</p>
     <div class="hero-cta">
-      <a class="btn" href={poemPath(today)}>今天读《{today.title}》</a>
+      <a class="btn" id="today-cta" href={poemPath(today)}>今天读《{today.title}》</a>
       <a class="btn btn-secondary" href="/tangshi/">浏览唐诗</a>
     </div>
   </section>
@@ -35,14 +50,16 @@ const STAGES = STAGE_BANDS.map((g) => ({
         <h2>今日一诗</h2>
         <small>每天换一首</small>
       </div>
-      <a class="today-card" href={poemPath(today)}>
-        <div class="today-cover" aria-hidden="true">
-          {getCover(today) ? <img src={today.images.cover.src} width={today.images.cover.width} height={today.images.cover.height} alt={today.images.cover.alt} /> : today.title}
+      <a class="today-card" id="today-card" href={poemPath(today)}>
+        <div class="today-cover" id="today-cover" aria-hidden="true">
+          {getCover(today)
+            ? <img id="today-cover-img" src={today.images.cover.src} width={today.images.cover.width} height={today.images.cover.height} alt={today.images.cover.alt} />
+            : <span id="today-cover-text">{today.title}</span>}
         </div>
         <div class="today-body">
-          <h3>{today.title}</h3>
-          <p class="poem-card-meta">{todayAuthor?.name} · {todayAuthor?.yearsLabel} · {gradeLabel(today.gradeBand)}</p>
-          <p class="today-famous">{today.famousLines?.[0]}</p>
+          <h3 id="today-title">{today.title}</h3>
+          <p class="poem-card-meta" id="today-meta">{todayAuthor?.name} · {todayAuthor?.yearsLabel} · {gradeLabel(today.gradeBand)}</p>
+          <p class="today-famous" id="today-famous">{today.famousLines?.[0]}</p>
           <span class="btn" style="align-self:flex-start;margin-top:8px">读一读 →</span>
         </div>
       </a>
@@ -88,6 +105,59 @@ const STAGES = STAGE_BANDS.map((g) => ({
     </section>
   </div>
 </BaseLayout>
+
+<script is:inline>
+  // 今日一诗运行时轮换：用 UTC 天数对诗单取模，与 content.ts 的 poemOfDay() 同算法。
+  // 数据来自静态 /today.json，浏览器自己算，因此不依赖任何定时构建。
+  (async function () {
+    var root = document.documentElement;
+    try {
+      var res = await fetch('/today.json', { cache: 'no-cache' });
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      var data = await res.json();
+      if (!data || !data.n || !data.poems || !data.poems.length) throw new Error('bad data');
+      var day = Math.floor(Date.now() / 86400000);
+      var i = ((day % data.n) + data.n) % data.n;
+      var p = data.poems[i];
+
+      var cta = document.getElementById('today-cta');
+      if (cta) { cta.href = p.u; cta.textContent = '今天读《' + p.t + '》'; }
+
+      var card = document.getElementById('today-card');
+      if (card) card.href = p.u;
+      var title = document.getElementById('today-title');
+      if (title) title.textContent = p.t;
+      var meta = document.getElementById('today-meta');
+      if (meta) meta.textContent = p.a + ' · ' + p.y + ' · ' + p.g;
+      var famous = document.getElementById('today-famous');
+      if (famous) famous.textContent = p.q;
+
+      var cover = document.getElementById('today-cover');
+      if (cover) {
+        if (p.c) {
+          var img = document.getElementById('today-cover-img');
+          if (!img) {
+            cover.textContent = '';
+            img = document.createElement('img');
+            img.id = 'today-cover-img';
+            cover.appendChild(img);
+          }
+          img.src = p.c;
+          img.alt = p.ca || p.t;
+          img.width = p.cw || 960;
+          img.height = p.ch || 720;
+        } else {
+          cover.textContent = p.t;
+        }
+      }
+    } catch (e) {
+      // 拉取失败就保留构建期快照，什么都不做
+      console.warn('今日一诗运行时数据加载失败，使用构建快照', e);
+    } finally {
+      root.classList.remove('today-pending');
+    }
+  })();
+</script>
 
 <script>
   // 学段筛选：小学分年级 → 初中 → 高中名篇 → 拓展，本地过滤无网络请求

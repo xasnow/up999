@@ -81,6 +81,7 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
         document.documentElement.dataset.theme = localStorage.getItem('up999-theme') || 'light';
       } catch (e) {}
     </script>
+    <slot name="head" />
   </head>
   <body>
     <SiteHeader />

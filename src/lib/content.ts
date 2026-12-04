@@ -109,10 +109,18 @@ export function gradeLabel(band: string): string {
 /** 首页/落地页学段筛选顺序：小学分年级 → 初中 → 高中名篇 → 拓展 */
 export const STAGE_BANDS: string[] = ['g1-2', 'g3-4', 'g5-6', 'junior', 'senior', 'ext'];
 
-/** 今日一诗：构建期按日期轮换，无需接口 */
+/**
+ * 按 UTC 天数取诗：同一天所有访客看到同一首，跨天自动换。
+ * 前端脚本用同一算法（Date.now()/86400000）从 /today.json 选诗，无需重新构建。
+ */
+export function poemOfDay(dayIndex?: number): any {
+  const day = dayIndex ?? Math.floor(Date.now() / 86400000);
+  return poems[((day % poems.length) + poems.length) % poems.length];
+}
+
+/** 今日一诗：构建期快照（供 SEO），运行时由前端按日期切换 */
 export function todayPoem(): any {
-  const day = Math.floor(Date.now() / 86400000);
-  return poems[day % poems.length];
+  return poemOfDay();
 }
 
 // ---------- 专题（按 tags 聚合，数据见 src/data/topics.json） ----------

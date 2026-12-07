@@ -1,6 +1,8 @@
 import dynastiesData from '../data/dynasties.json';
 import topicsData from '../data/topics.json';
 import siteConfig from '../data/site-config.json';
+import { existsSync } from 'node:fs';
+import path from 'node:path';
 
 /** 全站配图开关（src/data/site-config.json）：false 隐藏封面/分镜，代码与数据保留 */
 export const IMAGES_ENABLED = siteConfig.imagesEnabled !== false;
@@ -8,6 +10,35 @@ export const IMAGES_ENABLED = siteConfig.imagesEnabled !== false;
 /** 取作品封面；配图关闭时返回 null，页面自动退回文字占位 */
 export function getCover(poem: any): any {
   return IMAGES_ENABLED ? (poem.images?.cover ?? null) : null;
+}
+
+const AUDIO_DIR = path.join(process.cwd(), 'public', 'assets', 'audio', 'poems');
+const AUDIO_BASE = '/assets/audio/poems/';
+
+/** 朗读音频地址：仅当预生成 MP3 存在时返回站内路径，否则 null（AudioButton 走浏览器 TTS 降级） */
+export function audioSrcForPoem(poem: any): string | null {
+  return existsSync(path.join(AUDIO_DIR, `${poem.slug}.mp3`))
+    ? `${AUDIO_BASE}${poem.slug}.mp3`
+    : null;
+}
+
+/**
+ * 描述性封面 alt：诗名 + 作者 + 意象（名句），替代千篇一律的"《X》场景插画"。
+ * 用于图片搜索长尾，也是《X》配图/赏析的机器可读信号。
+ */
+export function coverAlt(poem: any, author?: any): string {
+  const cover = getCover(poem);
+  if (!cover) return '';
+  const who = author?.name ?? poem.authorName ?? '';
+  // 取名句的前半句作为意象，去掉标点，限长避免 alt 过长
+  const imagery = String(poem.famousLines?.[0] ?? '')
+    .split(/[，。？！；,?!;]/)[0]
+    .replace(/\s+/g, '')
+    .slice(0, 12);
+  const parts = [`${poem.title}配图`];
+  if (who) parts.push(who);
+  if (imagery) parts.push(imagery);
+  return parts.join('·') + ' · up999.cn';
 }
 
 // 构建期一次性读取全部数据，生成索引（作者→作品、时期→作者、上一首/下一首）

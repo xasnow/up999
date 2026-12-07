@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { getDynasty, getCover, gradeLabel, poems, todayPoem, poemPath, getAuthor, STAGE_BANDS } from '../lib/content';
+import { getDynasty, getCover, gradeLabel, poems, todayPoem, poemPath, getAuthor, STAGE_BANDS, coverAlt } from '../lib/content';
 import { pageKeywords, siteJsonLd } from '../lib/seo';
 
 const today = todayPoem();
@@ -53,7 +53,7 @@ const STAGES = STAGE_BANDS.map((g) => ({
       <a class="today-card" id="today-card" href={poemPath(today)}>
         <div class="today-cover" id="today-cover" aria-hidden="true">
           {getCover(today)
-            ? <img id="today-cover-img" src={today.images.cover.src} width={today.images.cover.width} height={today.images.cover.height} alt={today.images.cover.alt} />
+            ? <img id="today-cover-img" src={today.images.cover.src} width={today.images.cover.width} height={today.images.cover.height} alt={coverAlt(today, todayAuthor)} />
             : <span id="today-cover-text">{today.title}</span>}
         </div>
         <div class="today-body">

@@ -1,5 +1,5 @@
 import seoData from '../data/seo.json';
-import { getDynasty, gradeLabel, authorPath, poemPath, eraPath, topicPath } from './content';
+import { getDynasty, gradeLabel, authorPath, poemPath, eraPath, topicPath, audioSrcForPoem, coverAlt } from './content';
 
 /** 全站绝对地址前缀，用于 JSON-LD / OG 等需要绝对 URL 的场景 */
 export const SITE_URL = 'https://up999.cn';
@@ -31,7 +31,7 @@ export function poemKeywords(poem: any, author: any): string {
     '古诗译文注释'
   ];
   if (poem.famousLines?.[0]) parts.push(poem.famousLines[0]);
-  return `${base}, ${parts.join(', ')}`;
+  return `${base}, ${parts.join(', ')}, ${poemDifferentKeywords(poem)}`;
 }
 
 /** 作者页关键词：大类关键词 + 作者/朝代相关词 */
@@ -51,6 +51,22 @@ export function authorKeywords(author: any, dynastyLabel: string): string {
 
 function poemNoun(dynastyId: string): string {
   return dynastyId === 'songci' ? '词人' : '诗人';
+}
+
+/** 作品页差异化关键词（配图/朗读/赏析/背景），与 poemKeywords 分开便于维护 */
+export function poemDifferentKeywords(poem: any): string {
+  const parts = [
+    `${poem.title}赏析`,
+    `${poem.title}配图`,
+    `${poem.title}朗读`,
+    '古诗赏析',
+    '古诗配图',
+    '看图读诗',
+    '诗词插画',
+    '古诗朗读'
+  ];
+  if (poem.background) parts.push(`${poem.title}写作背景`);
+  return parts.join(', ');
 }
 
 function abs(url: string): string {
@@ -145,16 +161,35 @@ export function poemJsonLd(
     { name: poem.title, url: poemPath(poem) }
   ]);
   const modified = poem.updatedAt ? String(poem.updatedAt) : undefined;
+  const audioSrc = audioSrcForPoem(poem);
+  const sources: string[] = poem.sources ?? [];
   const article = {
     '@context': 'https://schema.org',
     '@type': 'Article',
     headline: `${poem.title} · ${author.name}`,
-    description: `${poem.title}（${author.name}）：带拼音、注释、译文和时间线讲解，适合小学生学习。`,
+    description: `${poem.title}（${author.name}）：带拼音、注释、译文、配图朗读与写作背景，含逐句赏析，适合学生学习。`,
     inLanguage: 'zh-CN',
     url,
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
     ...(modified ? { datePublished: modified, dateModified: modified } : {}),
     ...(coverUrl ? { image: abs(coverUrl) } : {}),
+    // 朗读音频：站点真实托管 MP3，机器可读的差异化信号
+    ...(audioSrc
+      ? {
+          associatedMedia: {
+            '@type': 'AudioObject',
+            name: `${poem.title}朗读`,
+            description: `${poem.title} · ${author.name} 真人朗读音频`,
+            contentUrl: abs(audioSrc),
+            encodingFormat: 'audio/mpeg',
+            inLanguage: 'zh-CN'
+          }
+        }
+      : {}),
+    // 考据来源：正文/注释所依据的教材与典籍，提升可信度
+    ...(sources.length
+      ? { citation: sources.map((s) => ({ '@type': 'CreativeWork', name: s })) }
+      : {}),
     author: {
       '@type': 'Person',
       name: author.name,

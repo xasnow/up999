@@ -1,5 +1,5 @@
 import type { APIRoute } from 'astro';
-import { poems, getAuthor, getCover, gradeLabel, poemPath } from '../lib/content';
+import { poems, getAuthor, getCover, gradeLabel, poemPath, coverAlt } from '../lib/content';
 
 /**
  * 今日一诗运行时轮换数据。
@@ -19,7 +19,7 @@ export const GET: APIRoute = () => {
       g: gradeLabel(p.gradeBand),
       q: p.famousLines?.[0] ?? '',
       c: cover?.src ?? '',
-      ca: cover?.alt ?? '',
+      ca: coverAlt(p, author),
       cw: cover?.width ?? 960,
       ch: cover?.height ?? 720
     };

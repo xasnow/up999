@@ -24,7 +24,7 @@ interface Props {
 }
 const {
   title,
-  description = '为小学生做的古诗词学习网站：带拼音、有漫画、跟着时间线读懂每一首诗。',
+  description = '小诗虫：看图读诗。每首古诗词配一幅画，逐字拼音、四步时间线讲解与真人朗读，看着画面一句一句读懂。',
   keywords,
   jsonLd,
   ogType = 'website',
@@ -54,7 +54,7 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
     <link rel="canonical" href={canonicalStr} />
     {noindex && <meta name="robots" content="noindex, follow" />}
     <meta property="og:type" content={ogType} />
-    <meta property="og:site_name" content="每天一首小古诗 · up999.cn" />
+    <meta property="og:site_name" content="小诗虫 · up999.cn" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonicalStr} />
@@ -111,7 +111,7 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
         <a href="/topics/">专题</a>
         <a href="/about/">关于</a>
       </nav>
-      <p class="footer-note">内容由人工校对，配图由 AI 辅助生成 · © up999.cn 每天一首小古诗</p>
+      <p class="footer-note">每首诗配一幅画，逐字拼音，四步时间线一句一句读懂 · 内容人工逐字校对 · © 小诗虫 up999.cn</p>
     </footer>
     <script>
       // 本页目录：采集正文 h2 生成锚点，滚动时高亮当前章节

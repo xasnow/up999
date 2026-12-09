@@ -16,8 +16,8 @@ const poemCount = poemsOfAuthor(author.id).length;
 ---
 
 <BaseLayout
-  title={`${author.name}简介·生平与诗作 · 唐代诗人 · 每天一首小古诗`}
-  description={`${author.name}（${author.yearsLabel}）${author.summary} 本站收录其诗作 ${poemCount} 首，带拼音、注释与译文讲解。`}
+  title={`${author.name}生平背景与诗作配图详解 · 唐代诗人｜小诗虫`}
+  description={`${author.name}（${author.yearsLabel}）生平、创作背景与代表诗作。收录其诗 ${poemCount} 首，每首配一幅画，带逐字拼音、译文、写作背景与四步时间线讲解。${author.summary}`}
   keywords={authorKeywords(author, '唐代')}
   jsonLd={authorJsonLd(author, '唐诗', era?.label ?? '')}
 >

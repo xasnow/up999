@@ -9,7 +9,7 @@ const total = groups.reduce((s, g) => s + g.poems.length, 0);
 ---
 
 <BaseLayout
-  title="部编版小学语文古诗·课文同步目录 · 每天一首小古诗"
+  title="部编版小学语文古诗·课文同步目录｜小诗虫"
   description={`部编版（人教版）小学语文古诗同步目录：${groups.map((g) => `${g.label} ${g.poems.length} 首`).join('、')}，共 ${total} 首，带拼音与译文讲解。`}
   keywords={pageKeywords('textbook')}
   jsonLd={collectionJsonLd({

@@ -16,8 +16,8 @@ const STAGES = STAGE_BANDS.map((g) => ({
 ---
 
 <BaseLayout
-  title="古诗词拼音版·译文讲解 · 每天一首小古诗"
-  description="古诗词学习网站：小学一至六年级、初中、高中名篇与拓展篇目，唐诗宋词带拼音、注释、译文和时间线讲解，跟着漫画读懂每一首诗。部编版教材同步学习。"
+  title="小诗虫｜古诗词配图带拼音，看图读诗一句一句读懂"
+  description="467 首唐诗宋词，每首一幅画、逐字拼音、四步时间线讲解和真人朗读，跟着画面一句一句读懂，小学到高中都能用。部编版教材同步。"
   keywords={pageKeywords('home')}
   jsonLd={siteJsonLd()}
   image={getCover(today)?.src}
@@ -36,11 +36,16 @@ const STAGES = STAGE_BANDS.map((g) => ({
   </Fragment>
 
   <section class="hero">
-    <h1>每天一首小古诗</h1>
-    <p>带拼音、有漫画、跟着时间线一步一步读懂唐诗和宋词。</p>
+    <h1>小诗虫 · 看图读诗</h1>
+    <p>每首诗配一幅画，逐字注音，按四步时间线一句一句读懂——不是背诗打卡。</p>
+    <ul class="hero-points">
+      <li>467 首诗，每首一幅画</li>
+      <li>逐字拼音，点一下就朗读</li>
+      <li>四步时间线，一句一句读懂</li>
+    </ul>
     <div class="hero-cta">
       <a class="btn" id="today-cta" href={poemPath(today)}>今天读《{today.title}》</a>
-      <a class="btn btn-secondary" href="/tangshi/">浏览唐诗</a>
+      <a class="btn btn-secondary" href="/tangshi/">先看唐诗</a>
     </div>
   </section>
 

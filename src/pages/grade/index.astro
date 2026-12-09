@@ -9,7 +9,7 @@ const total = list.reduce((s, x) => s + x.poems.length, 0);
 ---
 
 <BaseLayout
-  title="按年级找古诗·小学初中高中名篇 · 每天一首小古诗"
+  title="按年级找古诗·小学初中高中名篇｜小诗虫"
   description={`按学段找必背古诗：${list.map((x) => `${gradeLabel(x.g)} ${x.poems.length} 首`).join('、')}，共 ${total} 首，带拼音、注释与译文讲解。`}
   keywords={pageKeywords('grade')}
   jsonLd={collectionJsonLd({

@@ -3,7 +3,7 @@ import { getDynasty, gradeLabel, authorPath, poemPath, eraPath, topicPath, audio
 
 /** 全站绝对地址前缀，用于 JSON-LD / OG 等需要绝对 URL 的场景 */
 export const SITE_URL = 'https://up999.cn';
-export const SITE_NAME = '每天一首小古诗 · up999.cn';
+export const SITE_NAME = '小诗虫 · up999.cn';
 
 export const SITE_KEYWORDS = seoData as {
   site: string;
@@ -16,35 +16,39 @@ export function pageKeywords(key: string): string {
   return SITE_KEYWORDS.pages[key] ?? SITE_KEYWORDS.site;
 }
 
-/** 作品页关键词：大类关键词 + 标题/作者/学段/名句 */
+/** 作品页关键词：大类关键词 + 标题/作者/学段/名句 + 配图详解朗读 */
 export function poemKeywords(poem: any, author: any): string {
   const base = pageKeywords(poem.dynasty);
+  const isCi = poem.dynasty === 'songci';
   const parts = [
     `${poem.title}`,
-    `${poem.title}拼音`,
-    `${poem.title}${poem.dynasty === 'songci' ? '词意' : '诗意'}`,
+    `${poem.title}拼音版`,
+    `${poem.title}译文`,
+    `${poem.title}详解`,
     `${author.name}的诗`,
     `${author.name}`,
     `${gradeLabel(poem.gradeBand)}必背`,
-    '小学生古诗词',
-    '古诗拼音版',
-    '古诗译文注释'
+    '古诗词配图',
+    '逐字拼音',
+    isCi ? '宋词朗读' : '古诗朗读'
   ];
   if (poem.famousLines?.[0]) parts.push(poem.famousLines[0]);
   return `${base}, ${parts.join(', ')}, ${poemDifferentKeywords(poem)}`;
 }
 
-/** 作者页关键词：大类关键词 + 作者/朝代相关词 */
+/** 作者页关键词：大类关键词 + 作者背景/生平/代表作 */
 export function authorKeywords(author: any, dynastyLabel: string): string {
   const base = pageKeywords(author.dynasty);
   const parts = [
     `${author.name}`,
     `${author.name}简介`,
     `${author.name}生平`,
+    `${author.name}背景`,
     `${author.name}的诗`,
+    `${author.name}代表作`,
     `${dynastyLabel}${poemNoun(author.dynasty)}`,
-    '小学生古诗词',
-    '古诗拼音版'
+    '古诗词配图',
+    '逐字拼音'
   ];
   return `${base}, ${parts.join(', ')}`;
 }
@@ -53,19 +57,23 @@ function poemNoun(dynastyId: string): string {
   return dynastyId === 'songci' ? '词人' : '诗人';
 }
 
-/** 作品页差异化关键词（配图/朗读/赏析/背景），与 poemKeywords 分开便于维护 */
+/** 作品页差异化关键词（配图/详解/朗读/背景），按大类出词：唐诗不说"宋词"，反之亦然 */
 export function poemDifferentKeywords(poem: any): string {
+  const isCi = poem.dynasty === 'songci';
+  const kind = isCi ? '宋词' : '古诗';
+  const noun = isCi ? '词' : '诗';
   const parts = [
     `${poem.title}赏析`,
     `${poem.title}配图`,
+    `${poem.title}${noun}意`,
     `${poem.title}朗读`,
-    '古诗赏析',
-    '古诗配图',
+    `${kind}配图`,
+    `${kind}详解`,
+    `${kind}赏析`,
     '看图读诗',
-    '诗词插画',
-    '古诗朗读'
+    '诗词插画'
   ];
-  if (poem.background) parts.push(`${poem.title}写作背景`);
+  if (poem.background) parts.push(`${poem.title}写作背景`, `${kind}写作背景`);
   return parts.join(', ');
 }
 
@@ -102,7 +110,7 @@ export function siteJsonLd() {
       url: `${SITE_URL}/`,
       name: SITE_NAME,
       inLanguage: 'zh-CN',
-      description: '为小学生做的古诗词学习网站：唐诗宋词带拼音、注释、译文、时间线讲解与 AI 配图。',
+      description: '小诗虫：看图读诗。每首古诗词配一幅画，逐字拼音、四步时间线讲解与真人朗读，看着画面一句一句读懂。',
       publisher: { '@id': `${SITE_URL}/#organization` },
       potentialAction: {
         '@type': 'SearchAction',
@@ -114,7 +122,7 @@ export function siteJsonLd() {
       '@context': 'https://schema.org',
       '@type': 'Organization',
       '@id': `${SITE_URL}/#organization`,
-      name: '每天一首小古诗',
+      name: SITE_NAME,
       url: `${SITE_URL}/`,
       logo: `${SITE_URL}/favicon.svg`
     }
@@ -198,7 +206,7 @@ export function poemJsonLd(
     publisher: {
       '@type': 'Organization',
       '@id': `${SITE_URL}/#organization`,
-      name: '每天一首小古诗'
+      name: SITE_NAME
     },
     keywords: poemKeywords(poem, author),
     about: (poem.tags ?? []).map((tag: string) => ({ '@type': 'Thing', name: tag })),

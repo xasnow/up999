@@ -116,7 +116,30 @@ h1, h2, h3, h4 {
 }
 
 .brand-mark {
-  font-size: 20px;
+  width: 34px;
+  height: 23px;
+  display: block;
+}
+
+.brand-name {
+  font-size: 19px;
+  letter-spacing: 0.5px;
+}
+
+.brand-tag {
+  font-size: 12px;
+  font-weight: 400;
+  color: #9fb0c2;
+  padding-left: 8px;
+  margin-left: 2px;
+  border-left: 1px solid rgba(255, 255, 255, 0.18);
+  letter-spacing: 0.5px;
+}
+
+@media (max-width: 560px) {
+  .brand-tag {
+    display: none;
+  }
 }
 
 .site-nav {
@@ -186,6 +209,27 @@ h1, h2, h3, h4 {
   display: inline-flex;
   gap: 12px;
   margin-top: 20px;
+}
+
+/* 首页三条卖点：配图 / 拼音朗读 / 时间线 */
+.hero-points {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  list-style: none;
+  margin: 18px auto 0;
+  padding: 0;
+}
+
+.hero-points li {
+  font-size: 13px;
+  color: #dbe4ec;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 999px;
+  padding: 5px 12px;
+  letter-spacing: 0.3px;
 }
 
 .btn {
@@ -843,10 +887,11 @@ h1, h2, h3, h4 {
 }
 
 .cover-caption {
-  margin: 6px 0 0;
-  font-size: 12px;
+  margin: 8px 0 0;
+  font-size: 13px;
   color: var(--pinyin-color);
   text-align: center;
+  letter-spacing: 0.4px;
 }
 
 /* 工具条 */

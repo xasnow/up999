@@ -18,8 +18,8 @@ const cover = getCover(poem);
 ---
 
 <BaseLayout
-  title={`《${poem.title}》词拼音版·译文赏析·配图 · ${author.name} · 每天一首小古诗`}
-  description={`${poem.title}（${author.name}）带拼音、注释、译文、配图朗读与写作背景，${gradeLabel(poem.gradeBand)}诗词，含逐句赏析，学生也能读懂。${poem.famousLines?.[0] ?? ''}`}
+  title={`《${poem.title}》配图·逐字拼音·译文与时间线讲解 · ${author.name}｜小诗虫`}
+  description={`《${poem.title}》${author.name}：看图读诗——原文逐字注音、可听朗读，配图解读、白话译文、写作背景与四步时间线，一句一句读懂。${gradeLabel(poem.gradeBand)}篇目。${poem.famousLines?.[0] ?? ''}`}
   keywords={poemKeywords(poem, author)}
   jsonLd={poemJsonLd(poem, author, dynasty.label, era.label, cover?.src)}
   ogType="article"

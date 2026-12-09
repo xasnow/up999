@@ -783,6 +783,54 @@ h1, h2, h3, h4 {
   color: var(--ink-soft);
 }
 
+/* 作者页「代表名句」 */
+.famous-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.famous-list li {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--moon-deep);
+  border-radius: var(--radius);
+  padding: 12px 16px;
+  box-shadow: var(--shadow);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.famous-list a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.famous-list a:hover {
+  color: var(--moon-deep);
+}
+
+.famous-from {
+  display: block;
+  margin-top: 4px;
+  font-size: 13px;
+  color: var(--ink-soft);
+}
+
+/* 作品页 → 作者背景 的回链 */
+.author-link {
+  margin: 14px 0 0;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+
+.author-link a {
+  color: var(--moon-deep);
+  font-weight: 600;
+}
+
 .fact-list li {
   border-left: 4px solid var(--moon);
 }

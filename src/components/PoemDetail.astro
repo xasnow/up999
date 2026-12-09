@@ -130,6 +130,9 @@ const firstStep = poem.storyline?.[0]?.title?.trim() || '';
     <div class="prose">
       <p>{poem.background}</p>
     </div>
+    <p class="author-link">
+      {author.name}当时在什么处境？<a href={`${authorPath(author)}#背景`}>看{author.name}的生平与创作背景 →</a>
+    </p>
   </section>
 
   <section class="block">

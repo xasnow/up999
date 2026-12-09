@@ -44,6 +44,14 @@ const sections = (topic.sections ?? []).map((s: any) => {
       </div>
     </section>
 
+    {topic.guide && (
+      <section class="section">
+        <div class="prose">
+          <p>{topic.guide}</p>
+        </div>
+      </section>
+    )}
+
     {
       sections.length > 0
         ? sections.map(

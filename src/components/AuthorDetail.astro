@@ -1,6 +1,6 @@
 ---
 // 作者详情：画像、生平、事迹、年表、冷知识、作品列表（按写作时间）
-import { getDynasty, getEra, poemsOfAuthor } from '../lib/content';
+import { getDynasty, getEra, poemsOfAuthor, poemPath } from '../lib/content';
 import PoemCard from './PoemCard.astro';
 
 const { author } = Astro.props;
@@ -8,6 +8,14 @@ const dynasty = getDynasty(author.dynasty);
 const era = getEra(author.dynasty, author.era);
 const poetPoems = poemsOfAuthor(author.id);
 const poetNoun = author.dynasty === 'songci' ? '词人' : '诗人';
+// 代表名句：从各篇 famousLines 里取，最多 5 条，去重
+const famous = [];
+for (const p of poetPoems) {
+  for (const line of p.famousLines ?? []) {
+    if (!famous.some((f) => f.line === line)) famous.push({ line, poem: p });
+  }
+}
+const topFamous = famous.slice(0, 5);
 ---
 
 <div class="container">
@@ -49,7 +57,11 @@ const poetNoun = author.dynasty === 'songci' ? '词人' : '诗人';
     </div>
   </div>
 
-  <section class="section">
+  <section class="section" id="背景">
+    <div class="section-title">
+      <h2>作者背景</h2>
+      <small>生平与所处时代</small>
+    </div>
     <div class="prose">
       <p style="font-size:18px">{author.summary}</p>
       {author.biography.map((para) => <p>{para}</p>)}
@@ -109,7 +121,26 @@ const poetNoun = author.dynasty === 'songci' ? '词人' : '诗人';
     )
   }
 
-  <section class="section">
+  {
+    topFamous.length > 0 && (
+      <section class="section" id="名句">
+        <div class="section-title">
+          <h2>代表名句</h2>
+          <small>点一句看整首</small>
+        </div>
+        <ul class="famous-list">
+          {topFamous.map((f) => (
+            <li>
+              <a href={poemPath(f.poem)}>「{f.line}」</a>
+              <span class="famous-from">—《{f.poem.title}》</span>
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+
+  <section class="section" id="作品">
     <div class="section-title">
       <h2>作品列表</h2>
       <small>按写作时间排序 · 共 {poetPoems.length} 首</small>

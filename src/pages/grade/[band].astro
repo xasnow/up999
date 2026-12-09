@@ -14,6 +14,17 @@ export function getStaticPaths() {
 const { band } = Astro.props;
 const label = gradeLabel(band);
 const list = poemsOfGrade(band);
+
+// 这个年级读什么：每个学段一段说明（列表页不能只有卡片）
+const READING: Record<string, string> = {
+  'g1-2': '一二年级的篇目短、字少、画面清楚，大多是四句写景或生活小事。重点是读准字音、看清楚诗里有什么，不必急着讲深意。陪读时可以指着插图问"你看到了什么"，让孩子先说出画面，再回到诗句，这一遍就够。',
+  'g3-4': '三四年级开始出现完整的写景与叙事，也有了一些情感转折。这个阶段最该练的是"读懂句子之间的顺序"——先写什么、后写什么、为什么这样排。带拼音读两遍，再用自己的话说一遍，比背下来更有用。',
+  'g5-6': '五六年级的篇目里，诗人开始把自己的处境写进景物：借月说想家，借柳说送别。读的时候注意找那个"藏在景里的情绪"，并从写作背景里找线索。这个能力一旦建立，初中古诗文会轻松很多。',
+  junior: '初中篇目跨度大：有短小的律诗绝句，也有长篇歌行和词。除了字词与内容，还要留意体裁和手法——对偶、用典、借景抒情。读长诗别硬背，先按时间线把情节理一遍，句子自然就串起来了。',
+  senior: '高中名篇多为长篇古体与豪放、婉约两类词，思想分量重。读的时候要能说清"诗人为什么这样写"：时代背景、个人遭遇、以及他选择用什么意象承担情绪。有争议的解读不必强求统一，能自圆其说更重要。',
+  ext: '拓展篇目是教材之外的经典，难度不齐，适合按兴趣挑。建议先读有故事、有场景的，比如长篇叙事诗；读懂一首比扫过十首划算。遇到生僻字不要跳过，拼音和注释就在正文里，边读边点开看。'
+};
+const reading = READING[band] ?? '';
 ---
 
 <BaseLayout
@@ -38,6 +49,18 @@ const list = poemsOfGrade(band);
       <h1>{label}古诗词</h1>
       <p class="page-desc">{band === 'junior' ? '部编版初中语文教材中的古诗词篇目。' : band === 'senior' ? '全国通行教材中的高中经典名篇（各地教材差异较大，仅收录最有代表性的篇目）。' : '点击标题看拼音、注释和译文讲解。'}共 {list.length} 首。</p>
     </div>
+
+    {reading && (
+      <section class="section">
+        <div class="section-title">
+          <h2>这个年级读什么</h2>
+          <small>按学段安排读法</small>
+        </div>
+        <div class="prose">
+          <p>{reading}</p>
+        </div>
+      </section>
+    )}
     <section class="section">
       <div class="poem-grid">
         {list.map((p) => <PoemCard poem={p} />)}

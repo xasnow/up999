@@ -28,6 +28,10 @@ VOICE_PROFILES = {
 }
 DEFAULT_PROFILE = "female"
 
+# 标题拼音数据本身有误、先不据其校正的篇目（待修 json 后再移出）
+# （yunyangguanyuhanhensubie 的 xiù→sù 已于 2026-12-09 修正，故此处为空）
+SKIP_TITLE_FIX = set()
+
 
 def load_config():
     return json.loads(CONFIG_FILE.read_text(encoding="utf-8"))
@@ -36,7 +40,27 @@ def load_config():
 def load_poem(slug: str):
     poem = json.loads((POEMS_DIR / f"{slug}.json").read_text(encoding="utf-8"))
     author = json.loads((AUTHORS_DIR / f"{poem['authorId']}.json").read_text(encoding="utf-8"))
-    return poem, author["name"]
+    return poem, author["name"], author.get("namePinyin", "")
+
+
+def head_text(poem, author_name, author_pinyin):
+    """标题、作者同样以 json 拼音为权威口径校正读音（titlePinyin / namePinyin）。"""
+    title = poem["title"]
+    logs = []
+    tp = (poem.get("titlePinyin") or "").split()
+    if tp and poem["slug"] not in SKIP_TITLE_FIX:
+        title, lg = fix_line(title, tp)
+        logs += [f"T {x}" for x in lg]
+    elif tp:
+        logs.append("T 标题拼音数据待修，跳过校正")
+    if author_pinyin:
+        author_name, lg = fix_line(author_name, author_pinyin.split())
+        logs += [f"A {x}" for x in lg]
+    # 间隔号「·」直接吞掉，不发音也不留停顿
+    if "·" in title:
+        title = title.replace("·", "")
+        logs.append("T 间隔号已移除")
+    return title, author_name, logs
 
 
 def build_text(poem, author_name, fix_pronunciation=True) -> str:
@@ -162,17 +186,23 @@ async def main():
 
 
 async def gen_one(session, api_key, slug, out_dir: Path, speaker, speed, args) -> Path:
-    poem, author_name = load_poem(slug)
+    poem, author_name, author_pinyin = load_poem(slug)
     out_dir.mkdir(parents=True, exist_ok=True)
+
+    # 标题、作者同样按 json 拼音校正（T/A 前缀写在 pron-fix.log 里）
+    title_txt = poem["title"]
+    head_log = []
+    if not args.no_fix:
+        title_txt, author_name, head_log = head_text(poem, author_name, author_pinyin)
 
     # 标题、作者各自单独成段（短文本合在一起读容易被赶快），正文再按 chunk_lines 分组
     chunks = [
-        {"text": f"{poem['title']}。", "speed": args.head_speed, "gap": args.title_gap_ms},
+        {"text": f"{title_txt}。", "speed": args.head_speed, "gap": args.title_gap_ms},
         {"text": f"{author_name}。", "speed": args.head_speed, "gap": args.head_gap_ms},
     ]
 
     body_lines = []
-    fix_log = []
+    fix_log = list(head_log)
     for ln in poem["lines"]:
         txt = ln["text"].strip()
         if not txt:
@@ -190,8 +220,8 @@ async def gen_one(session, api_key, slug, out_dir: Path, speaker, speed, args) -
         seg = "\n".join(body_lines[i:i + args.chunk_lines])
         chunks.append({"text": seg, "speed": speed, "gap": args.gap_ms})
 
-    part_dir = out_dir / "_parts"
-    part_dir.mkdir(exist_ok=True)
+    part_dir = out_dir / "_parts" / poem["slug"]
+    part_dir.mkdir(parents=True, exist_ok=True)
 
     parts = []
     for idx, ck in enumerate(chunks):

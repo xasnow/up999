@@ -18,3 +18,8 @@ scripts/volc-config.local.json
 # 系统文件
 Thumbs.db
 .DS_Store
+
+# Python 缓存与 IDE
+__pycache__/
+*.pyc
+.idea/

@@ -62,6 +62,41 @@
 - 音量峰值：整轨 mean 波动不超过 ±1dB
 - 放置于 `audio-samples/` 试听确认后再移入 `public/assets/audio/poems/`（该目录前端直读，不放试听稿）
 
+## 六、批次①重录口径（2026-12-08 决定）
+
+- 音色：**第四批女声**，即女声轨 `multi_female_yingyujiaoxue_v3_uranus_bigtts` + 语速 1.0，弃用批次①原来的温柔淑女 ICL（3.63 字/秒，快约 40%）
+- 朗读节奏、静音、响度、格式全部沿用本文第二、三节（标题/作者 0.75、0.4s / 1.2s 静音、段间 0.5s、loudnorm I=-16）
+- 发音一律以 `src/data/poems/{slug}.json` 的 `lines[].pinyin` 为准，由 `pron_fix.py` 自动校正，替换明细写 `pron-fix.log`
+- 命令：`python scripts/gen-audio-long.py --ids <slug> --voice female --out audio-samples\_redo-batch1 --force`
+- 样音先落 `audio-samples/_redo-batch1/`，试听确认后再替换 `public/assets/audio/poems/{slug}.mp3`
+
+## 七、首字起音修复（2026-12-09 定稿）
+
+问题不是首字音量小，而是起音慢：A 版前 150ms 能量从 -65dB 爬到 -13dB，豆包内置生成版 50ms 内即到位，听感上是「从远处飘来」。
+
+处理（`scripts/audio-head-fix.py`，文件级后处理，无需重录）：
+
+- `silenceremove` 裁掉前导静音，只留 20ms（起始点从约 118ms 提前到约 21ms）
+- 首 **250ms** 施加 **+2.2dB**（线性 0.28）指数衰减增益，补偿起音斜率
+- `alimiter=limit=0.85` 封顶，防削波
+- 实测首 50ms 从 -65dB 提到 -26dB，100ms 内到 -12dB，接近生成式模型的硬度
+
+定稿参数：`--boost 0.28 --ms 250 --keep-silence 0.02`。强档 +3.5dB 偏顶，弃用。
+
+## 八、标题与作者读音（2026-12-09 补全）
+
+- 标题、作者名**同样以 json 拼音为权威口径**：标题用 `titlePinyin`，作者用 `authors/{id}.json` 的 `namePinyin`，由 `fix_line` 逐字校正；`pron-fix.log` 里以 `T`（标题）/`A`（作者）/`L`（正文）区分来源
+- 标题里的间隔号「·」直接吞掉：`卜算子·咏梅` → `卜算子咏梅`，不发音、不加停顿（2026-12-09 之前生成的 87 首未追溯重录）
+- 括号内文字照念：`（节选）`「其一」正常读出，括号符号本身不发音；括号标题的 `titlePinyin` 若字数不全，`fix_line` 结构校验不过就整条跳过，不会误改
+- `titlePinyin` 数据本身有误的篇目先跳过、不据其校正，名单在 `gen-audio-long.py` 的 `SKIP_TITLE_FIX`。目前为空：`yunyangguanyuhanhensubie`（《云阳馆与韩绅宿别》，原标 xiù，已改为 sù）已在 2026-12-09 修正 json
+- 审计脚本 `scripts/title-audit.py`：全量比对标题/作者拼音与默认读音，输出 `audio-samples/_batch/title-audit.json`；新增篇目入库前先跑一遍
+
+### 2026-12-09 修正结果
+
+- 标题读音异常 61 首、作者读音异常 8 位（陈子昂、李峤、刘长卿、丘为、翁卷、汉乐府、曾几、查慎行），去重后 **77 首**已重录替换（女声 21 / 男声 56），无缺失、无重复
+- 典型修正：泊 bó（泊船瓜洲）、柴 zhài（鹿柴）、姥 mǔ（梦游天姥）、相 xiàng（蜀相）、将 qiāng（将进酒）、塞 sài（出塞）、燕 yān（燕歌行）、华 huà（行经华阴）、降 xiáng（夜上受降城）
+- `gen-audio-long.py` 同批修掉分段缓存 bug：`_parts` 原先全局共享，一次传多首会复用第一首的音频，现按 `_parts/{slug}/` 分目录
+
 ## 五、批量补齐（脚本与结果）
 
 - 单首：`python scripts/gen-audio-long.py --ids <slug> --voice female|male`

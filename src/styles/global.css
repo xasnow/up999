@@ -928,25 +928,25 @@ h1, h2, h3, h4 {
 }
 
 /* 关掉拼音后汉字之间仍留一点呼吸感，行高同步收紧 */
-body.hide-pinyin .line-text ruby {
+html.hide-pinyin .line-text ruby {
   margin: 0 3px;
 }
 
 /* 拼音开关：整体隐藏 rt，并把行高收紧，避免空翻一倍页 */
-body.hide-pinyin .line-text {
+html.hide-pinyin .line-text {
   line-height: 1.4;
 }
 
-body.hide-pinyin .line-text rt {
+html.hide-pinyin .line-text rt {
   display: none;
 }
 
 /* 标题拼音同样受开关控制：ruby 注音 + 无拼音数据时的独立拼音行 */
-body.hide-pinyin .poem-header h1 rt {
+html.hide-pinyin .poem-header h1 rt {
   display: none;
 }
 
-body.hide-pinyin .poem-title-pinyin {
+html.hide-pinyin .poem-title-pinyin {
   display: none;
 }
 

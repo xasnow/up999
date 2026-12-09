@@ -186,17 +186,20 @@ const audioSrc = audioSrcForPoem(poem);
 </div>
 
 <script>
-  // 拼音开关：localStorage 全站记忆
+  // 拼音开关：状态挂在 <html> 上（由 BaseLayout 内联脚本在首屏前恢复），按钮只做同步与切换
   const toggle = document.getElementById('pinyin-toggle');
   if (toggle) {
-    const isOff = document.body.classList.contains('hide-pinyin');
-    toggle.setAttribute('aria-pressed', String(!isOff));
-    toggle.textContent = isOff ? '拼音：关' : '拼音：开';
-    toggle.addEventListener('click', () => {
-      const off = document.body.classList.toggle('hide-pinyin');
+    const root = document.documentElement;
+    const sync = () => {
+      const off = root.classList.contains('hide-pinyin');
       toggle.setAttribute('aria-pressed', String(!off));
       toggle.textContent = off ? '拼音：关' : '拼音：开';
+    };
+    sync();
+    toggle.addEventListener('click', () => {
+      const off = root.classList.toggle('hide-pinyin');
       localStorage.setItem('up999-pinyin', off ? 'off' : 'on');
+      sync();
     });
   }
 </script>

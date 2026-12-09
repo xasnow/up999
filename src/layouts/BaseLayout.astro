@@ -78,9 +78,12 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
     <!-- 搜狗站长验证（首页 <head>，2026-12-07 填入） -->
     <meta name="sogou_site_verification" content="QiRvUTs7lA" />
     <script is:inline>
-      // 主题在首屏绘制前生效，避免闪烁
+      // 主题与拼音开关在首屏绘制前生效：避免闪烁，也保证任何延迟脚本读到的状态都是最终态
       try {
         document.documentElement.dataset.theme = localStorage.getItem('up999-theme') || 'light';
+        if (localStorage.getItem('up999-pinyin') === 'off') {
+          document.documentElement.classList.add('hide-pinyin');
+        }
       } catch (e) {}
     </script>
     <slot name="head" />
@@ -110,11 +113,6 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
       </nav>
       <p class="footer-note">内容由人工校对，配图由 AI 辅助生成 · © up999.cn 每天一首小古诗</p>
     </footer>
-    <script>
-      // 拼音开关状态全站记忆（localStorage）
-      const saved = localStorage.getItem('up999-pinyin');
-      if (saved === 'off') document.body.classList.add('hide-pinyin');
-    </script>
     <script>
       // 本页目录：采集正文 h2 生成锚点，滚动时高亮当前章节
       const main = document.getElementById('page-main');

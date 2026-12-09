@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 """长篇诗词朗读生成：分段调用豆包 TTS 3.0 -> ffmpeg 拼停顿 -> 统一 24kHz/64kbps 单声道 mp3。
 
-用法：
-  python scripts/gen-audio-long.py --ids changhenge --speaker multi_male_youyoujunzi_v3_uranus_bigtts \
+用法（全站统一英语教学女声 1.0，无需再指定音色）：
+  python scripts/gen-audio-long.py --ids changhenge \
       --out D:\\tmp\\audio-test --chunk-lines 12 --gap-ms 500
 """
 import argparse, asyncio, base64, json, re, subprocess, sys, tempfile, uuid
@@ -19,12 +19,13 @@ AUTHORS_DIR = ROOT / "src" / "data" / "authors"
 CONFIG_FILE = ROOT / "scripts" / "volc-config.local.json"
 MODEL = "doubao-seed-tts-3.0"
 
-# 站内定稿口径（2026-12-01）：两条音轨
-#   女声 = 英语教学女声 3.0 + 正常语速 1.0
-#   男声 = 一直偏男 3.0 + 0.85（与女声对齐到同一节奏线 2.45 字/秒）
+# 站内定稿口径（2026-12-09 起统一单音色）：全站英语教学女声 3.0 + 正常语速 1.0
+# 历史上有过男声轨（一直偏男 0.85），已废弃；--voice male 作为兼容别名指向女声。
 VOICE_PROFILES = {
     "female": ("multi_female_yingyujiaoxue_v3_uranus_bigtts", 1.0),
-    "male": ("multi_male_yizhipiannan_v3_uranus_bigtts", 0.85),
+}
+VOICE_ALIASES = {
+    "male": "female",   # 兼容旧脚本/旧命令，实际仍出女声
 }
 DEFAULT_PROFILE = "female"
 
@@ -150,8 +151,8 @@ def concat_with_gap(parts, out_file: Path, gaps, sample_rate=24000, normalize=Tr
 async def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--ids", required=True, help="slug，多个用逗号分隔")
-    ap.add_argument("--voice", default=DEFAULT_PROFILE, choices=list(VOICE_PROFILES),
-                    help="音色口径：female=女声1.0 / male=男声0.85")
+    ap.add_argument("--voice", default=DEFAULT_PROFILE, choices=list(VOICE_PROFILES) + list(VOICE_ALIASES),
+                    help="音色口径：female=英语教学女声1.0（全站统一，male 为兼容别名，同样出女声）")
     ap.add_argument("--speaker", default=None, help="覆盖音色 ID（调试用）")
     ap.add_argument("--speed", type=float, default=None, help="覆盖语速（调试用）")
     ap.add_argument("--chunk-lines", type=int, default=12)
@@ -163,7 +164,10 @@ async def main():
     ap.add_argument("--no-fix", action="store_true", help="不做多音字校正（对比用）")
     ap.add_argument("--force", action="store_true", help="强制重生成分段（缺省复用已存在的分段）")
     args = ap.parse_args()
-    speaker, speed = VOICE_PROFILES[args.voice]
+    voice = VOICE_ALIASES.get(args.voice, args.voice)
+    if voice != args.voice:
+        print(f"[提示] --voice {args.voice} 已并入女声口径，仍用英语教学女声 1.0", flush=True)
+    speaker, speed = VOICE_PROFILES[voice]
     if args.speaker:
         speaker = args.speaker
     if args.speed:

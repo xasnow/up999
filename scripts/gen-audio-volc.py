@@ -37,8 +37,10 @@ CONFIG_FILE = ROOT / "scripts" / "volc-config.local.json"
 DEFAULT_OUT = ROOT / "public" / "assets" / "audio" / "poems"
 API_URL = "https://openspeech.bytedance.com/api/v3/tts/unidirectional"
 
+# 旧版 1.0 单向接口，仅作历史参考，站内已统一走 gen-audio-long.py（英语教学女声 1.0）。
+# 该接口的音色编号体系与 3.0 不同，这里的 DEFAULT_SPEAKER 不参与正式出片。
 DEFAULT_SPEAKER = "ICL_uranus_zh_female_wenrouwenya_tob"
-DEFAULT_SPEED = 0.7  # 朗诵宜放慢
+DEFAULT_SPEED = 1.0
 
 
 def load_config() -> dict:

@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """重录受标题/作者读音影响的篇目：生成 -> 首字修复 -> 校验 -> 替换。
 
-音轨判定：批次① 全女声（2026-12-09 重录口径）；其余按 FEMALE 集合，之外男声。
+音轨判定：2026-12-09 起全站统一英语教学女声 1.0，不再区分男女声。
 用法：python scripts/_rerun_title_fix.py [--dry]
 """
 import argparse, csv, json, subprocess, sys
@@ -16,7 +16,7 @@ OUT = ROOT / "audio-samples" / "_title-fix"
 FIXED = OUT / "fixed"
 POEMS = ROOT / "src" / "data" / "poems"
 DEST = ROOT / "public" / "assets" / "audio" / "poems"
-FEMALE = {"jiaren", "changganxing-zhiyi", "luoyangnverxing", "lirenxing", "mulanshi"}
+VOICE = "female"  # 全站统一英语教学女声 1.0
 
 
 def duration(p):
@@ -45,17 +45,14 @@ def main():
     batch1 = {r["slug"] for r in csv.DictReader(open(ROOT / "docs" / "audio-batches.csv", encoding="utf-8-sig"))
               if r["批次"] == "①"}
     slugs = sorted(need)
-    female = [s for s in slugs if s in batch1 or s in FEMALE]
-    male = [s for s in slugs if s not in female]
-    print(f"待重录 {len(slugs)} 首：女声 {len(female)}、男声 {len(male)}")
+    print(f"待重录 {len(slugs)} 首（全部女声 1.0）")
     if a.dry:
-        print("女:", female)
-        print("男:", male)
+        print(slugs)
         return
 
     OUT.mkdir(parents=True, exist_ok=True)
     FIXED.mkdir(parents=True, exist_ok=True)
-    for voice, group in (("female", female), ("male", male)):
+    for voice, group in ((VOICE, slugs),):
         for i in range(0, len(group), 20):
             grp = group[i:i + 20]
             print(f"== {voice} 第 {i+1}-{i+len(grp)} 首", flush=True)

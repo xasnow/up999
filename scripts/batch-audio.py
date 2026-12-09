@@ -21,14 +21,8 @@ STAGE = ROOT / "audio-samples" / "_batch"
 GEN = ROOT / "scripts" / "gen-audio-long.py"
 PUNCT = "，。？！、；：·…—《》（）“”‘’"
 
-# 女声篇目（其余走男声）
-FEMALE = {
-    "jiaren",                # 佳人（写弃妇，女性主体）
-    "changganxing-zhiyi",    # 长干行·其一（商人妇自述）
-    "luoyangnverxing",       # 洛阳女儿行（贵族少女）
-    "lirenxing",             # 丽人行（曲江丽人）
-    "mulanshi",              # 木兰诗（木兰自述）
-}
+# 音色：全站统一英语教学女声 1.0（2026-12-09 起不再按篇目分男女声）
+VOICE = "female"
 
 import imageio_ffmpeg
 FF = imageio_ffmpeg.get_ffmpeg_exe()
@@ -76,7 +70,7 @@ def main():
     for s in targets:
         d = json.loads((POEMS / f"{s}.json").read_text(encoding="utf-8"))
         a = json.loads((AUTHORS / f"{d['authorId']}.json").read_text(encoding="utf-8"))
-        print(f"  [{'女' if s in FEMALE else '男'}] {s:<26}{d['title']:<14}{a['name']:<8}{chars_of(s):>4}字")
+        print(f"  [女] {s:<26}{d['title']:<14}{a['name']:<8}{chars_of(s):>4}字")
     if args.dry:
         return
 
@@ -84,7 +78,7 @@ def main():
     STAGE.mkdir(parents=True, exist_ok=True)
     rows, fails = [], []
     for s in targets:
-        voice = "female" if s in FEMALE else "male"
+        voice = VOICE
         cmd = [sys.executable, str(GEN), "--ids", s, "--voice", voice, "--out", str(STAGE / s)]
         if args.force:
             cmd.append("--force")

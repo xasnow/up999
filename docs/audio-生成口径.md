@@ -2,22 +2,22 @@
 
 最后更新：2026-12-01
 
-## 一、音色与语速（两条音轨，已定稿）
+## 一、音色与语速（单音色，已定稿）
 
-| 音轨 | 音色 | 语速 | 实测节奏 |
-|---|---|---|---|
-| 女声 | `multi_female_yingyujiaoxue_v3_uranus_bigtts`（英语教学女声 3.0） | **1.0** | 2.45–2.51 字/秒 |
-| 男声 | `multi_male_yizhipiannan_v3_uranus_bigtts`（一直偏男 3.0） | **0.85** | 2.45 字/秒 |
+| 音色 | 语速 | 实测节奏 |
+|---|---|---|
+| `multi_female_yingyujiaoxue_v3_uranus_bigtts`（英语教学女声 3.0） | **1.0** | 2.26 字/秒（批次①重录实测） |
 
-两条音轨时长口径一致（每条 100 字约 40 秒），切换音色不会造成页面节奏突变。
+全站**统一一个音色**（2026-12-09 决定），不再按篇目分男女声。原男声轨 `multi_male_yizhipiannan_v3_uranus_bigtts`（0.85）已废弃。
 模型统一 `doubao-seed-tts-3.0`（火山 voice.cn-beijing /api/v3 流式接口）。
 标题、作者另用 0.75 语速单独合成。
 
-### 分工规则（按作者与诗境，不按朝代/难度）
+### 音色统一后的脚本口径
 
-- **男声**：男性作者的史述、抒怀、边塞、怀古、咏物长篇（杜甫、李白、岑参、白居易、韩愈、王维、高适、李颀、李商隐、王安石、柳永等）
-- **女声**：以女性为主角或女性口吻的篇目——《佳人》《长干行·其一》《洛阳女儿行》《丽人行》《木兰诗》
-- 同一篇目不因页面难度、年级、朝代改换音色；新增篇目按上述两条判定
+- `gen-audio-long.py`：`VOICE_PROFILES` 只剩 `female`；`--voice male` 保留为兼容别名，实际仍出女声（会打一行提示）
+- `batch-audio.py`、`_rerun_title_fix.py`：删掉 `FEMALE` 篇目集合，一律 `female`
+- `gen-audio-volc3.py`：`DEFAULT_SPEAKER` 改为英语教学女声、`DEFAULT_SPEED=1.0`
+- `gen-audio-volc.py` 属旧 1.0 接口，仅留作参考，不参与出片
 
 ### 试过但未采用
 
@@ -93,16 +93,16 @@
 
 ### 2026-12-09 修正结果
 
-- 标题读音异常 61 首、作者读音异常 8 位（陈子昂、李峤、刘长卿、丘为、翁卷、汉乐府、曾几、查慎行），去重后 **77 首**已重录替换（女声 21 / 男声 56），无缺失、无重复
+- 标题读音异常 61 首、作者读音异常 8 位（陈子昂、李峤、刘长卿、丘为、翁卷、汉乐府、曾几、查慎行），去重后 **77 首**已重录替换（女声 21 / 男声 56，当时仍分男女轨），无缺失、无重复
 - 典型修正：泊 bó（泊船瓜洲）、柴 zhài（鹿柴）、姥 mǔ（梦游天姥）、相 xiàng（蜀相）、将 qiāng（将进酒）、塞 sài（出塞）、燕 yān（燕歌行）、华 huà（行经华阴）、降 xiáng（夜上受降城）
 - `gen-audio-long.py` 同批修掉分段缓存 bug：`_parts` 原先全局共享，一次传多首会复用第一首的音频，现按 `_parts/{slug}/` 分目录
 
 ## 五、批量补齐（脚本与结果）
 
-- 单首：`python scripts/gen-audio-long.py --ids <slug> --voice female|male`
-  - `--voice` 读 `VOICE_PROFILES`（female=英语教学女声/1.0，male=一直偏男/0.85），其余参数沿用（标题 0.75、段间 320ms 静音、loudnorm I=-16）
+- 单首：`python scripts/gen-audio-long.py --ids <slug> --voice female`
+  - `--voice` 目前只有 `female`（英语教学女声/1.0）；`male` 为兼容别名，实际同样出女声
   - 缺省复用同目录 `_parts`，改音色或语速必须加 `--force` 或换 `--out`
 - 批量：`python scripts/batch-audio.py`（`--dry` 只看清单，`--only` 指定 slug，`--force` 重跑）
-  - 女声集合写死在脚本 `FEMALE`（jiaren / changganxing-zhiyi / luoyangnverxing / lirenxing / mulanshi），其余全部男声；新增篇目按第一节规则补进该集合
+  - 不再分男女声，全部走 `female`；新增篇目无需再登记音色
   - 流程：合成到 `audio-samples/_batch/{slug}/` → 校验时长与音量 → 复制到 `public/assets/audio/poems/{slug}.mp3` → 写 `audio-samples/_batch/report.csv`
 - 2026-12-01 补齐结果：39 首全部成功（0 失败），男 34 / 女 5，合计 51.4 分钟、23.6MB；节奏 2.30 字/秒（2.01–2.68），mean -18.1~-17.2 dB，峰值 -2.4~-1.7 dB。全站 467/467 首音频齐备。

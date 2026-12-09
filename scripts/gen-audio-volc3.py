@@ -30,9 +30,9 @@ AUTHORS_DIR = ROOT / "src" / "data" / "authors"
 CONFIG_FILE = ROOT / "scripts" / "volc-config.local.json"
 DEFAULT_OUT = ROOT / "public" / "assets" / "audio" / "poems"
 
-DEFAULT_SPEAKER = "multi_female_zhixingnv_v3_uranus_bigtts"
+DEFAULT_SPEAKER = "multi_female_yingyujiaoxue_v3_uranus_bigtts"  # 站内定稿音色
 DEFAULT_MODEL = "doubao-seed-tts-3.0"
-DEFAULT_SPEED = 0.8  # 朗诵宜放慢（0.8 实测定稿）
+DEFAULT_SPEED = 1.0  # 站内定稿语速
 
 
 def load_config() -> dict:

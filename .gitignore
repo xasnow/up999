@@ -9,6 +9,9 @@ dist/
 # 音频样例与本地试听文件
 audio-samples/
 
+# 本地预览产物（改图/改音试稿）
+preview/
+
 # 火山引擎本地密钥（勿提交）
 scripts/volc-config.local.json
 

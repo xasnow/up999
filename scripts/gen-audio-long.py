@@ -12,6 +12,7 @@ import aiohttp
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from pron_fix import fix_line  # noqa: E402
+from ssml_pinyin import line_to_ssml  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 POEMS_DIR = ROOT / "src" / "data" / "poems"
@@ -70,10 +71,12 @@ def build_text(poem, author_name, fix_pronunciation=True) -> str:
     return f"{poem['title']}。\n{author_name}。\n{raw}"
 
 
-async def synth(session, api_key, speaker, speed, text, out_file: Path):
+async def synth(session, api_key, speaker, speed, text, out_file: Path, text_type="text"):
     url = f"https://voice.cn-beijing.volces.com/api/v3/text-to-speech/{speaker}/streaming"
     payload = {"text": text, "model_id": MODEL, "enable_subtitle": False,
                "voice_settings": {"speed": speed}}
+    if text_type == "ssml":
+        payload["text_type"] = "ssml"
     headers = {"X-Api-Key": api_key, "X-Api-Request-Id": str(uuid.uuid4()),
                "Content-Type": "application/json", "Accept": "text/event-stream"}
     chunks = []
@@ -161,7 +164,9 @@ async def main():
     ap.add_argument("--title-gap-ms", type=int, default=400, help="标题与作者之间静音")
     ap.add_argument("--head-gap-ms", type=int, default=1200, help="作者与正文之间静音")
     ap.add_argument("--out", required=True)
-    ap.add_argument("--no-fix", action="store_true", help="不做多音字校正（对比用）")
+    ap.add_argument("--no-fix", action="store_true", help="不做多音字处理（对比用）")
+    ap.add_argument("--no-ssml", action="store_true",
+                    help="退回旧的「换同音字」方案（默认走 SSML <phoneme> 标拼音）")
     ap.add_argument("--force", action="store_true", help="强制重生成分段（缺省复用已存在的分段）")
     args = ap.parse_args()
     voice = VOICE_ALIASES.get(args.voice, args.voice)
@@ -192,6 +197,7 @@ async def main():
 async def gen_one(session, api_key, slug, out_dir: Path, speaker, speed, args) -> Path:
     poem, author_name, author_pinyin = load_poem(slug)
     out_dir.mkdir(parents=True, exist_ok=True)
+    use_ssml = not args.no_ssml
 
     # 标题、作者同样按 json 拼音校正（T/A 前缀写在 pron-fix.log 里）
     title_txt = poem["title"]
@@ -200,16 +206,34 @@ async def gen_one(session, api_key, slug, out_dir: Path, speaker, speed, args) -
         title_txt, author_name, head_log = head_text(poem, author_name, author_pinyin)
 
     # 标题、作者各自单独成段（短文本合在一起读容易被赶快），正文再按 chunk_lines 分组
-    chunks = [
-        {"text": f"{title_txt}。", "speed": args.head_speed, "gap": args.title_gap_ms},
-        {"text": f"{author_name}。", "speed": args.head_speed, "gap": args.head_gap_ms},
-    ]
+    if use_ssml:
+        chunks = [
+            {"text": f"<speak>{title_txt}。</speak>", "speed": args.head_speed,
+             "gap": args.title_gap_ms, "type": "ssml"},
+            {"text": f"<speak>{author_name}。</speak>", "speed": args.head_speed,
+             "gap": args.head_gap_ms, "type": "ssml"},
+        ]
+    else:
+        chunks = [
+            {"text": f"{title_txt}。", "speed": args.head_speed, "gap": args.title_gap_ms, "type": "text"},
+            {"text": f"{author_name}。", "speed": args.head_speed, "gap": args.head_gap_ms, "type": "text"},
+        ]
 
     body_lines = []
     fix_log = list(head_log)
     for ln in poem["lines"]:
         txt = ln["text"].strip()
         if not txt:
+            continue
+        if use_ssml:
+            # SSML 方案：拼音直接进 <phoneme>，不再换同音字
+            if args.no_fix:
+                body_lines.append(txt)
+            else:
+                ann = line_to_ssml(txt, ln.get("pinyin") or [])
+                body_lines.append(ann)
+                if ann != txt:
+                    fix_log.append(f"L{len(body_lines)} SSML 已标注")
             continue
         if args.no_fix:
             body_lines.append(txt)
@@ -219,21 +243,26 @@ async def gen_one(session, api_key, slug, out_dir: Path, speaker, speed, args) -
         fix_log.extend(f"L{len(body_lines)} {x}" for x in log)
     if fix_log:
         (out_dir / "pron-fix.log").write_text("\n".join(fix_log), encoding="utf-8")
-        print(f"  {slug}: 读音校正 {len(fix_log)} 处")
+        print(f"  {slug}: 读音处理 {len(fix_log)} 处")
     for i in range(0, len(body_lines), args.chunk_lines):
-        seg = "\n".join(body_lines[i:i + args.chunk_lines])
-        chunks.append({"text": seg, "speed": speed, "gap": args.gap_ms})
+        # SSML 模式下换行会被当成硬停顿（实测时长翻倍），诗句之间直接拼接（每句自带标点）
+        seg = ("".join(body_lines[i:i + args.chunk_lines]) if use_ssml
+               else "\n".join(body_lines[i:i + args.chunk_lines]))
+        if use_ssml and seg and not seg.startswith("<speak>"):
+            seg = f"<speak>{seg}</speak>"
+        chunks.append({"text": seg, "speed": speed, "gap": args.gap_ms,
+                       "type": "ssml" if use_ssml else "text"})
 
     part_dir = out_dir / "_parts" / poem["slug"]
     part_dir.mkdir(parents=True, exist_ok=True)
 
     parts = []
     for idx, ck in enumerate(chunks):
-        p = part_dir / f"p{idx:02d}.mp3"
+        p = part_dir / f"p{idx:02d}{'-ssml' if ck['type'] == 'ssml' else ''}.mp3"
         if p.exists() and not args.force:
             parts.append(p)
             continue
-        await synth(session, api_key, speaker, ck["speed"], ck["text"], p)
+        await synth(session, api_key, speaker, ck["speed"], ck["text"], p, ck["type"])
         parts.append(p)
     final = out_dir / f"{poem['slug']}.mp3"
     concat_with_gap(parts, final, [ck["gap"] for ck in chunks])

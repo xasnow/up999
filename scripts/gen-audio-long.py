@@ -36,6 +36,11 @@ SKIP_TITLE_FIX = set()
 
 
 def load_config():
+    if not CONFIG_FILE.exists():
+        raise SystemExit(
+            "未找到 scripts/volc-config.local.json。\n"
+            "付费 TTS 已于 2026-12-10 停用（API Key 已删除），本脚本不再使用。\n"
+            "如需免费合成，用 scripts/gen-audio-edge.py；现有音频请勿重录。")
     return json.loads(CONFIG_FILE.read_text(encoding="utf-8"))
 
 

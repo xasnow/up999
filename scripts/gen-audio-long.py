@@ -245,9 +245,13 @@ async def gen_one(session, api_key, slug, out_dir: Path, speaker, speed, args) -
         (out_dir / "pron-fix.log").write_text("\n".join(fix_log), encoding="utf-8")
         print(f"  {slug}: 读音处理 {len(fix_log)} 处")
     for i in range(0, len(body_lines), args.chunk_lines):
-        # SSML 模式下换行会被当成硬停顿（实测时长翻倍），诗句之间直接拼接（每句自带标点）
-        seg = ("".join(body_lines[i:i + args.chunk_lines]) if use_ssml
-               else "\n".join(body_lines[i:i + args.chunk_lines]))
+        # SSML 模式下换行会被当成硬停顿（实测时长翻倍），改用 <break> 控制句间停顿；
+        # 多句合段时每句后面加 500ms（古诗一句一停，节奏才不赶）
+        seg_lines = body_lines[i:i + args.chunk_lines]
+        if use_ssml:
+            seg = '<break time="500ms"/>'.join(seg_lines) if len(seg_lines) > 1 else seg_lines[0]
+        else:
+            seg = "\n".join(seg_lines)
         if use_ssml and seg and not seg.startswith("<speak>"):
             seg = f"<speak>{seg}</speak>"
         chunks.append({"text": seg, "speed": speed, "gap": args.gap_ms,

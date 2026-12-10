@@ -41,6 +41,8 @@ def main():
     ap.add_argument("--ids", required=True)
     ap.add_argument("--dry", action="store_true")
     ap.add_argument("--no-copy", action="store_true", help="只生成，不覆盖站点文件")
+    ap.add_argument("--force", action="store_true",
+                    help="强制重合成全部分段（默认按内容哈希复用缓存，只重跑改动过的段）")
     a = ap.parse_args()
     slugs = [s.strip() for s in a.ids.split(",") if s.strip()]
 
@@ -54,10 +56,13 @@ def main():
     rows = []
     for s in slugs:
         raw_dir = STAGE / s
-        if raw_dir.exists():
+        # 保留 _parts 缓存：只重跑改动过的分段（--force 时才清空）
+        if a.force and raw_dir.exists():
             shutil.rmtree(raw_dir)
-        r = subprocess.run([sys.executable, str(GEN), "--ids", s, "--out", str(raw_dir), "--force"],
-                           capture_output=True, text=True, encoding="utf-8")
+        cmd = [sys.executable, str(GEN), "--ids", s, "--out", str(raw_dir)]
+        if a.force:
+            cmd.append("--force")
+        r = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8")
         if r.returncode != 0:
             print(f"✗ {s} 生成失败：{(r.stdout or '')[-300:]}")
             continue

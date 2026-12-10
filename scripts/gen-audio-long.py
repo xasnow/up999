@@ -5,7 +5,7 @@
   python scripts/gen-audio-long.py --ids changhenge \
       --out D:\\tmp\\audio-test --chunk-lines 12 --gap-ms 500
 """
-import argparse, asyncio, base64, json, re, subprocess, sys, tempfile, uuid
+import argparse, asyncio, base64, hashlib, json, re, subprocess, sys, tempfile, uuid
 from pathlib import Path
 
 import aiohttp
@@ -167,6 +167,8 @@ async def main():
     ap.add_argument("--no-fix", action="store_true", help="不做多音字处理（对比用）")
     ap.add_argument("--no-ssml", action="store_true",
                     help="退回旧的「换同音字」方案（默认走 SSML <phoneme> 标拼音）")
+    ap.add_argument("--probe", action="store_true",
+                    help="预检：只合成带拼音标注的行做小样，不生成整篇（省费用）")
     ap.add_argument("--force", action="store_true", help="强制重生成分段（缺省复用已存在的分段）")
     args = ap.parse_args()
     voice = VOICE_ALIASES.get(args.voice, args.voice)
@@ -185,6 +187,8 @@ async def main():
             try:
                 out = await gen_one(s, api_key, slug, Path(args.out), speaker, speed, args)
                 ok.append(slug)
+                if out is None:
+                    continue
                 print(f"完成 -> {out}（{out.stat().st_size//1024} KB）")
             except Exception as e:
                 fail.append((slug, str(e)))
@@ -244,6 +248,23 @@ async def gen_one(session, api_key, slug, out_dir: Path, speaker, speed, args) -
     if fix_log:
         (out_dir / "pron-fix.log").write_text("\n".join(fix_log), encoding="utf-8")
         print(f"  {slug}: 读音处理 {len(fix_log)} 处")
+
+    # 预检模式：只把「带拼音标注的行」单独合成小样，先试听/验收，再决定要不要整篇重录
+    if args.probe:
+        probe_dir = out_dir / "probe"
+        probe_dir.mkdir(parents=True, exist_ok=True)
+        hits = [(i + 1, t) for i, t in enumerate(body_lines) if "<phoneme" in t]
+        if not hits:
+            print("  无需标注的行，不必重录")
+            return None
+        for n, t in hits:
+            seg = f"<speak>{t}</speak>" if use_ssml else t
+            p = probe_dir / f"line{n:02d}.mp3"
+            await synth(session, api_key, speaker, speed, seg, p,
+                        "ssml" if use_ssml else "text")
+            print(f"  小样 L{n}: {p.name}")
+        print(f"  {slug}: {len(hits)} 行需标注，小样在 {probe_dir}")
+        return None
     for i in range(0, len(body_lines), args.chunk_lines):
         # SSML 模式下换行会被当成硬停顿（实测时长翻倍），改用 <break> 控制句间停顿；
         # 多句合段时每句后面加 500ms（古诗一句一停，节奏才不赶）
@@ -260,16 +281,23 @@ async def gen_one(session, api_key, slug, out_dir: Path, speaker, speed, args) -
     part_dir = out_dir / "_parts" / poem["slug"]
     part_dir.mkdir(parents=True, exist_ok=True)
 
-    parts = []
+    # 分段缓存键 = 文本 + 语速 + 音色 + 模型 的哈希：
+    # 只改动其中一行，只有包含该行的那一段会失效重跑，其余分段直接复用，不重复付费
+    parts, synth_n, reuse_n = [], 0, 0
     for idx, ck in enumerate(chunks):
-        p = part_dir / f"p{idx:02d}{'-ssml' if ck['type'] == 'ssml' else ''}.mp3"
+        key = hashlib.sha1(
+            f"{ck['text']}|{ck['speed']}|{speaker}|{MODEL}".encode("utf-8")).hexdigest()[:10]
+        p = part_dir / f"p{idx:02d}-{key}.mp3"
         if p.exists() and not args.force:
+            reuse_n += 1
             parts.append(p)
             continue
         await synth(session, api_key, speaker, ck["speed"], ck["text"], p, ck["type"])
+        synth_n += 1
         parts.append(p)
     final = out_dir / f"{poem['slug']}.mp3"
     concat_with_gap(parts, final, [ck["gap"] for ck in chunks])
+    print(f"  分段 {len(chunks)} 个：新合成 {synth_n}，复用缓存 {reuse_n}")
     return final
 
 

@@ -1,21 +1,35 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { getDynasty, getCover, gradeLabel, poems, poemsOfEra, eraPath, todayPoem, poemPath, getAuthor, STAGE_BANDS, coverAlt } from '../lib/content';
+import { dynasties, getCover, gradeLabel, poems, poemsOfEra, eraPath, todayPoem, poemPath, getAuthor, STAGE_BANDS, coverAlt } from '../lib/content';
 import { pageKeywords, siteJsonLd } from '../lib/seo';
 
 const today = todayPoem();
 const todayAuthor = getAuthor(today.authorId);
-// 主入口突出唐诗宋词（占全站 92.7%），其余朝代按时代顺序铺开，只列有内容的
-const mainCats = ['tangshi', 'songci'].map((id) => ({
-  ...getDynasty(id),
-  count: poems.filter((p) => p.dynasty === id).length
-}));
-const otherDynasty = getDynasty('qita');
-const otherEras = otherDynasty.eras
-  .map((era) => ({ ...era, count: poemsOfEra('qita', era.id).length }))
-  .filter((era) => era.count > 0)
-  .sort((a, b) => a.sortOrder - b.sortOrder);
-const otherCount = poems.filter((p) => p.dynasty === 'qita').length;
+// 不设「其他朝代」大类：全部有内容的时代按先后排成一列，唐宋加宽突出。
+// 顺序/配色/跨列固定，篇数与链接由 dynasties.json + poems/*.json 构建期算出。
+const CHRONO_META: Record<string, { order: number; color: string; span: 2 | 4; major?: boolean }> = {
+  xianqin:  { order: 1, color: '#6b5b3e', span: 2 },
+  hanwei:   { order: 2, color: '#5c4a6b', span: 2 },
+  tangshi:  { order: 3, color: '#b4532a', span: 4, major: true },
+  songci:   { order: 4, color: '#2f6e5a', span: 4, major: true },
+  yuandai:  { order: 5, color: '#6b4f5b', span: 4 },
+  mingqing: { order: 6, color: '#4a5568', span: 4 },
+  xiandai:  { order: 7, color: '#3e5a6b', span: 4 }
+};
+const chronoCats = dynasties.flatMap((d) => {
+  const items = d.id === 'tangshi' || d.id === 'songci'
+    ? [{ id: d.id, label: d.label, intro: d.intro, href: `/${d.id}/`, count: poems.filter((p) => p.dynasty === d.id).length }]
+    : d.eras.map((era: any) => ({
+        id: era.id,
+        label: era.label,
+        intro: era.intro,
+        href: eraPath(d.id, era.id),
+        count: poemsOfEra(d.id, era.id).length
+      }));
+  return items
+    .filter((item) => item.count > 0 && CHRONO_META[item.id])
+    .map((item) => ({ ...item, ...CHRONO_META[item.id] }));
+}).sort((a, b) => a.order - b.order);
 const STAGES = STAGE_BANDS.map((g) => ({
   g,
   count: poems.filter((p) => p.gradeBand === g).length
@@ -82,13 +96,17 @@ const STAGES = STAGE_BANDS.map((g) => ({
 
     <section class="section">
       <div class="section-title">
-        <h2>从哪里开始？</h2>
-        <small>先看唐诗宋词，其他朝代按时代顺序</small>
+        <h2>按朝代读诗</h2>
+        <small>从先秦到现代 · 重点读唐诗宋词</small>
       </div>
-      <div class="cat-grid">
+      <div class="chrono-grid">
         {
-          mainCats.map((d) => (
-            <a class={`cat-card cat-${d.id}`} href={`/${d.id}/`}>
+          chronoCats.map((d) => (
+            <a
+              class={`chrono-card span-${d.span}${d.major ? ' major' : ''}`}
+              style={`--cat-bg:${d.color}`}
+              href={d.href}
+            >
               <div class="cat-head">
                 <h3>{d.label}</h3>
                 <span class="cat-count">{d.count} 首</span>
@@ -97,23 +115,6 @@ const STAGES = STAGE_BANDS.map((g) => ({
             </a>
           ))
         }
-      </div>
-      <div class="more-eras">
-        <div class="more-eras-head">
-          <h3>其他朝代 · 按时代顺序</h3>
-          <a class="more-eras-all" href="/qita/">全部 {otherCount} 首 →</a>
-        </div>
-        <div class="era-mini-grid">
-          {
-            otherEras.map((era) => (
-              <a class="era-mini" href={eraPath('qita', era.id)}>
-                <span class="era-mini-label">{era.label}</span>
-                <span class="era-mini-count">{era.count} 首</span>
-                <small>{era.range}</small>
-              </a>
-            ))
-          }
-        </div>
       </div>
     </section>
 

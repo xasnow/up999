@@ -273,28 +273,46 @@ h1, h2, h3, h4 {
   color: var(--ink-soft);
 }
 
-/* 大类入口卡（唐诗 / 宋词主入口） */
-.cat-grid {
+/* 按朝代读诗：全部有内容的时代按先后排两行，唐宋加宽突出，每张卡带背景色 */
+.chrono-grid {
   display: grid;
   grid-template-columns: 1fr;
   gap: 12px;
 }
 
-@media (min-width: 560px) {
-  .cat-grid {
-    grid-template-columns: repeat(2, 1fr);
+@media (min-width: 720px) {
+  .chrono-grid {
+    grid-template-columns: repeat(12, 1fr);
   }
 }
 
-.cat-card {
+.chrono-card {
+  background: var(--cat-bg, var(--qita));
   border-radius: var(--radius);
-  padding: 20px 18px;
+  padding: 18px 18px;
   color: #fff;
   display: flex;
   flex-direction: column;
+  justify-content: center;
   gap: 6px;
-  min-height: 108px;
+  min-height: 112px;
   box-shadow: var(--shadow);
+  text-decoration: none;
+  transition: transform 0.15s ease;
+}
+
+.chrono-card:hover {
+  transform: translateY(-2px);
+}
+
+@media (min-width: 720px) {
+  .chrono-card.span-2 { grid-column: span 2; }
+  .chrono-card.span-4 { grid-column: span 4; }
+}
+
+.chrono-card.major {
+  min-height: 132px;
+  padding: 22px 20px;
 }
 
 .cat-head {
@@ -304,9 +322,13 @@ h1, h2, h3, h4 {
   gap: 8px;
 }
 
-.cat-card h3 {
+.chrono-card h3 {
   margin: 0;
-  font-size: 20px;
+  font-size: 18px;
+}
+
+.chrono-card.major h3 {
+  font-size: 22px;
 }
 
 .cat-count {
@@ -317,87 +339,14 @@ h1, h2, h3, h4 {
   white-space: nowrap;
 }
 
-.cat-card p {
+.chrono-card p {
   margin: 0;
   font-size: 13px;
   opacity: 0.92;
 }
 
-.cat-tangshi { background: var(--tang); }
-.cat-songci { background: var(--song); }
-
-/* 其他朝代：按时代顺序的具体朝代小卡 */
-.more-eras {
-  margin-top: 14px;
-}
-
-.more-eras-head {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  gap: 8px;
-  margin-bottom: 8px;
-}
-
-.more-eras-head h3 {
-  margin: 0;
-  font-size: 15px;
-  font-weight: 600;
-  color: var(--ink-soft);
-}
-
-.more-eras-all {
-  font-size: 13px;
-  color: var(--ink-soft);
-  text-decoration: none;
-}
-
-.more-eras-all:hover {
-  color: var(--ink);
-}
-
-.era-mini-grid {
-  display: grid;
-  grid-template-columns: repeat(2, 1fr);
-  gap: 8px;
-}
-
-@media (min-width: 560px) {
-  .era-mini-grid {
-    grid-template-columns: repeat(5, 1fr);
-  }
-}
-
-.era-mini {
-  background: var(--card);
-  border: 1px solid var(--line);
-  border-radius: 10px;
-  padding: 10px 12px;
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-  text-decoration: none;
-  color: var(--ink);
-  box-shadow: var(--shadow);
-}
-
-.era-mini:hover {
-  border-color: var(--ink-soft);
-}
-
-.era-mini-label {
-  font-size: 15px;
-  font-weight: 600;
-}
-
-.era-mini-count {
+.chrono-card.span-2 p {
   font-size: 12px;
-  color: var(--ink-soft);
-}
-
-.era-mini small {
-  font-size: 11px;
-  color: var(--ink-soft);
 }
 
 /* ========= 诗词专题 ========= */

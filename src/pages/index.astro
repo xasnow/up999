@@ -1,11 +1,21 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import { getDynasty, getCover, gradeLabel, poems, todayPoem, poemPath, getAuthor, STAGE_BANDS, coverAlt } from '../lib/content';
+import { getDynasty, getCover, gradeLabel, poems, poemsOfEra, eraPath, todayPoem, poemPath, getAuthor, STAGE_BANDS, coverAlt } from '../lib/content';
 import { pageKeywords, siteJsonLd } from '../lib/seo';
 
 const today = todayPoem();
 const todayAuthor = getAuthor(today.authorId);
-const catList = ['tangshi', 'songci', 'qita'].map((id) => getDynasty(id));
+// 主入口突出唐诗宋词（占全站 92.7%），其余朝代按时代顺序铺开，只列有内容的
+const mainCats = ['tangshi', 'songci'].map((id) => ({
+  ...getDynasty(id),
+  count: poems.filter((p) => p.dynasty === id).length
+}));
+const otherDynasty = getDynasty('qita');
+const otherEras = otherDynasty.eras
+  .map((era) => ({ ...era, count: poemsOfEra('qita', era.id).length }))
+  .filter((era) => era.count > 0)
+  .sort((a, b) => a.sortOrder - b.sortOrder);
+const otherCount = poems.filter((p) => p.dynasty === 'qita').length;
 const STAGES = STAGE_BANDS.map((g) => ({
   g,
   count: poems.filter((p) => p.gradeBand === g).length
@@ -73,16 +83,37 @@ const STAGES = STAGE_BANDS.map((g) => ({
     <section class="section">
       <div class="section-title">
         <h2>从哪里开始？</h2>
+        <small>先看唐诗宋词，其他朝代按时代顺序</small>
       </div>
       <div class="cat-grid">
         {
-          catList.map((d) => (
-            <a class={`cat-card cat-${d.id}`} href={d.status === 'coming' ? `/${d.id}/` : `/${d.id}/`}>
-              <h3>{d.label}</h3>
+          mainCats.map((d) => (
+            <a class={`cat-card cat-${d.id}`} href={`/${d.id}/`}>
+              <div class="cat-head">
+                <h3>{d.label}</h3>
+                <span class="cat-count">{d.count} 首</span>
+              </div>
               <p>{d.intro}</p>
             </a>
           ))
         }
+      </div>
+      <div class="more-eras">
+        <div class="more-eras-head">
+          <h3>其他朝代 · 按时代顺序</h3>
+          <a class="more-eras-all" href="/qita/">全部 {otherCount} 首 →</a>
+        </div>
+        <div class="era-mini-grid">
+          {
+            otherEras.map((era) => (
+              <a class="era-mini" href={eraPath('qita', era.id)}>
+                <span class="era-mini-label">{era.label}</span>
+                <span class="era-mini-count">{era.count} 首</span>
+                <small>{era.range}</small>
+              </a>
+            ))
+          }
+        </div>
       </div>
     </section>
 

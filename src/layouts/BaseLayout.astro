@@ -5,6 +5,7 @@ import SiteTree from '../components/SiteTree.astro';
 import PageToc from '../components/PageToc.astro';
 import MobileNav from '../components/MobileNav.astro';
 import { SITE_KEYWORDS } from '../lib/seo';
+import { SIBLING_SITES } from '../lib/content';
 
 interface Props {
   title: string;
@@ -111,6 +112,18 @@ const jsonLdList = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
         <a href="/topics/">专题</a>
         <a href="/about/">关于</a>
       </nav>
+      {
+        SIBLING_SITES.length > 0 && (
+          <div class="footer-sites">
+            <span class="footer-sites-label">旗下站点：</span>
+            {SIBLING_SITES.map((s) => (
+              <a href={s.url} target="_blank" rel="noopener" title={s.desc || s.name}>
+                {s.name}
+              </a>
+            ))}
+          </div>
+        )
+      }
       <p class="footer-note">每首诗配一幅画，逐字拼音，四步时间线一句一句读懂 · 内容人工逐字校对 · © 小诗虫 up999.cn</p>
     </footer>
     <script>

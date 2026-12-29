@@ -7,6 +7,9 @@ import path from 'node:path';
 /** 全站配图开关（src/data/site-config.json）：false 隐藏封面/分镜，代码与数据保留 */
 export const IMAGES_ENABLED = siteConfig.imagesEnabled !== false;
 
+/** 旗下站点外链（顶栏右侧 + 页脚「旗下站点」区块）：src/data/site-config.json siblingSites */
+export const SIBLING_SITES = siteConfig.siblingSites ?? [];
+
 /** 取作品封面；配图关闭时返回 null，页面自动退回文字占位 */
 export function getCover(poem: any): any {
   return IMAGES_ENABLED ? (poem.images?.cover ?? null) : null;

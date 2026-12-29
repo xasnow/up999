@@ -10,27 +10,39 @@ const links = [
   { href: '/search/', label: '搜索' }
 ];
 const current = links.find((l) => (l.href === '/' ? path === '/' : path.startsWith(l.href)))?.href;
+import { SIBLING_SITES } from '../lib/content';
 ---
 
 <header class="site-header">
   <div class="container header-inner">
-    <a class="brand" href="/">
-      <img class="brand-mark" src="/logo-worm.svg" alt="" width="34" height="23" aria-hidden="true" />
-      <span class="brand-name">小诗虫</span>
-      <span class="brand-tag">看图读诗</span>
-    </a>
-    <nav class="site-nav" aria-label="主导航">
+    <div class="header-left">
+      <a class="brand" href="/">
+        <img class="brand-mark" src="/logo-worm.svg" alt="" width="34" height="23" aria-hidden="true" />
+        <span class="brand-name">小诗虫</span>
+        <span class="brand-tag">看图读诗</span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        {
+          links.map((l) => (
+            <a href={l.href} class:list={[{ active: current === l.href }]}>
+              {l.label}
+            </a>
+          ))
+        }
+      </nav>
+    </div>
+    <div class="header-right">
       {
-        links.map((l) => (
-          <a href={l.href} class:list={[{ active: current === l.href }]}>
-            {l.label}
+        SIBLING_SITES.map((s) => (
+          <a class="header-ext" href={s.url} target="_blank" rel="noopener" title={s.desc || s.name}>
+            {s.name}
           </a>
         ))
       }
-    </nav>
-    <button type="button" id="theme-toggle" class="theme-btn" aria-label="切换主题" title="切换主题">
-      🌙
-    </button>
+      <button type="button" id="theme-toggle" class="theme-btn" aria-label="切换主题" title="切换主题">
+        🌙
+      </button>
+    </div>
   </div>
 </header>
 

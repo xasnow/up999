@@ -34,6 +34,22 @@ const STAGES = STAGE_BANDS.map((g) => ({
   g,
   count: poems.filter((p) => p.gradeBand === g).length
 }));
+// 精选名篇：每个学段挑几首最经典的（首页瘦身：全量列表在 /grade/ 各学段页）
+const FEATURED_SLUGS = [
+  'jingyesi',
+  'yonge',
+  'chunxiao',
+  'dengguanquelou',
+  'minnong-qier',
+  'wanglushanpubu',
+  'jiangxue',
+  'youziyin',
+  'xiangsi',
+  'jiuyuejiu',
+  'shuidiaogetou',
+  'qingming'
+];
+const featured = FEATURED_SLUGS.map((s) => poems.find((p) => p.slug === s)).filter(Boolean);
 
 // 今日一诗：构建期快照（SEO / 无 JS 兜底）。运行时由 /today.json + 当天日期覆盖，
 // 不依赖 GitHub Actions 定时构建——即使长期不重新部署，也会每天自动换诗。
@@ -123,13 +139,26 @@ const STAGES = STAGE_BANDS.map((g) => ({
         <h2>按学段找</h2>
         <small>小学分年级、初中部编篇目、高中名篇与拓展</small>
       </div>
-      <div class="grade-pills" id="grade-filter">
-        <button type="button" class="grade-pill active" data-grade="all">全部</button>
-        {STAGES.map(({ g, count }) => <button type="button" class="grade-pill" data-grade={g}>{gradeLabel(g)} <small>({count})</small></button>)}
-      </div>
-      <div class="poem-grid" id="poem-grid">
+      <div class="stage-grid">
         {
-          poems.map((p) => (
+          STAGES.map(({ g, count }) => (
+            <a class="stage-entry" href={`/grade/${g}/`}>
+              <span class="stage-entry-label">{gradeLabel(g)}</span>
+              <span class="stage-entry-count">{count} 首 →</span>
+            </a>
+          ))
+        }
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="section-title">
+        <h2>精选名篇</h2>
+        <small>每个学段挑几首最经典的</small>
+      </div>
+      <div class="poem-grid">
+        {
+          featured.map((p) => (
             <a class="poem-card" href={poemPath(p)} data-grade={p.gradeBand}>
               <span class="grade-tag">{gradeLabel(p.gradeBand)}</span>
               <h3>{p.title}</h3>
@@ -139,6 +168,9 @@ const STAGES = STAGE_BANDS.map((g) => ({
           ))
         }
       </div>
+      <p class="section-more">
+        <a href="/grade/">查看全部 467 首 →</a>
+      </p>
     </section>
   </div>
 </BaseLayout>
@@ -194,21 +226,4 @@ const STAGES = STAGE_BANDS.map((g) => ({
       root.classList.remove('today-pending');
     }
   })();
-</script>
-
-<script>
-  // 学段筛选：小学分年级 → 初中 → 高中名篇 → 拓展，本地过滤无网络请求
-  const pills = document.querySelectorAll('#grade-filter .grade-pill');
-  const cards = document.querySelectorAll('#poem-grid .poem-card');
-  pills.forEach((pill) => {
-    pill.addEventListener('click', () => {
-      pills.forEach((p) => p.classList.remove('active'));
-      pill.classList.add('active');
-      const grade = pill.dataset.grade;
-      cards.forEach((card) => {
-        const show = grade === 'all' || card.dataset.grade === grade;
-        card.style.display = show ? '' : 'none';
-      });
-    });
-  });
 </script>

@@ -148,6 +148,42 @@ h1, h2, h3, h4 {
   overflow-x: auto;
 }
 
+/* 顶栏左右分组：站内品牌+导航居左，旗下站点外链+主题按钮居右 */
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  min-width: 0;
+  flex: 1;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.header-ext {
+  color: #d7e0ea;
+  font-size: 13px;
+  padding: 4px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 999px;
+  white-space: nowrap;
+}
+
+.header-ext:hover {
+  color: var(--moon);
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+@media (max-width: 560px) {
+  .header-ext {
+    font-size: 12px;
+    padding: 3px 9px;
+  }
+}
+
 .site-nav a {
   color: #d7e0ea;
   padding: 8px 12px;
@@ -1335,6 +1371,84 @@ html.hide-pinyin .poem-title-pinyin {
   font-size: 12px;
   color: #8fa0b0;
   margin: 0;
+}
+
+/* 旗下站点：页脚外链区块（site-config.json siblingSites） */
+.footer-sites {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 12px;
+  justify-content: center;
+  align-items: baseline;
+  margin-bottom: 10px;
+}
+
+.footer-sites-label {
+  font-size: 12px;
+  color: #8fa0b0;
+}
+
+.footer-sites a {
+  color: #d7e0ea;
+  font-size: 14px;
+}
+
+.footer-sites a:hover {
+  color: var(--moon);
+}
+
+/* 按学段找：6 张入口卡，链到 /grade/ 各学段页 */
+.stage-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+@media (min-width: 720px) {
+  .stage-grid {
+    grid-template-columns: repeat(6, 1fr);
+  }
+}
+
+.stage-entry {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-decoration: none;
+  color: var(--ink);
+  box-shadow: var(--shadow);
+}
+
+.stage-entry:hover {
+  border-color: var(--ink-soft);
+}
+
+.stage-entry-label {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.stage-entry-count {
+  font-size: 12px;
+  color: var(--ink-soft);
+}
+
+.section-more {
+  margin: 14px 0 0;
+  text-align: center;
+}
+
+.section-more a {
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+
+.section-more a:hover {
+  color: var(--ink);
 }
 
 /* ========= 404 ========= */

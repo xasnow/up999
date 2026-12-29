@@ -1,4 +1,7 @@
 {
   "imagesEnabled": true,
-  "_comment": "全站配图开关：false 时隐藏封面/分镜图（数据与代码保留），改 false 恢复隐藏"
+  "_comment": "全站配图开关：false 时隐藏封面/分镜图（数据与代码保留），改 false 恢复隐藏",
+  "siblingSites": [
+    { "name": "地图学习", "url": "https://map.up999.cn/", "desc": "跟着地图学知识" }
+  ]
 }

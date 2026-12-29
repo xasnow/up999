@@ -1391,6 +1391,8 @@ html.hide-pinyin .poem-title-pinyin {
 .footer-sites a {
   color: #d7e0ea;
   font-size: 14px;
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .footer-sites a:hover {
